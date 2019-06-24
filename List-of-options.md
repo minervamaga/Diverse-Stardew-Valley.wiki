@@ -35,7 +35,7 @@ Choices: "vanilla", "samoan", "hispanic"
 
 | | |
 |:-----:|:-----:|
-| ![Alex vanilla portrait](https://via.placeholder.com/192) ![Alex vanilla sprite](https://via.placeholder.com/80x160) | ![Alex Samoan portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Alex_Variant_Samoan.png) ![Alex Samoan sprite](https://via.placeholder.com/80x160) | ![Alex Hispanic portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Alex_Variant_Hispanic.png) ![Alex Hispanic sprite](https://via.placeholder.com/80x160) |
+| ![Alex vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Alex_Variant_Vanilla.png) ![Alex vanilla sprite](https://via.placeholder.com/80x160) | ![Alex Samoan portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Alex_Variant_Samoan.png) ![Alex Samoan sprite](https://via.placeholder.com/80x160) | ![Alex Hispanic portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Alex_Variant_Hispanic.png) ![Alex Hispanic sprite](https://via.placeholder.com/80x160) |
 | `vanilla` | `samoan` | `hispanic` |
 
 ### Character-specific options
