@@ -16,7 +16,7 @@ Choices: `"vanilla", "modded"`
 {| align="center"
 | <img src="https://via.placeholder.com/150" alt="Abigail vanilla portrait"> <img src="http://via.placeholder.com/64x128" alt="Abigail vanilla sprite">
 | <img src="https://via.placeholder.com/150" alt="Abigail modded portrait"> <img src="http://via.placeholder.com/64x128" alt="Abigail modded sprite"">
-| align="center" | Use this option to disable this mod for Abigail entirely (i.e., to use another mod for her)
+| align="center" | Use this option to <br> disable this mod for Abigail <br> entirely (i.e., to use <br> another mod for her)
 |- align="center" style="font-style:italic; font-size:8"
 | <code>vanilla</code>
 | <code>modded</code>
