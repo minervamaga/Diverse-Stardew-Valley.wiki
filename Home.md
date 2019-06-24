@@ -1,5 +1,3 @@
-# MAIN PAGE
-
 ## Welcome to Seasonal Outfits for Diverse Stardew Valley!
 
 This mod combines the **Seasonal Villager Outfits**, created by Tanpoponoko, ParadigmNomad and a large community of artists, with the ongoing **Diverse Stardew Valley** project, created by notsnufffie, and continued by a large community of artists of its own. The seasonal variant outfits, portraits and sprites for this content pack were created in large part by tenthousandcats, Airyn, leilacrystal, brontitall, and hugbeam; a full list of artist credits is included in the download.
