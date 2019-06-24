@@ -1,4 +1,4 @@
-CREDITS
+## Artist Credits
 
 notsnufffie: 
 
