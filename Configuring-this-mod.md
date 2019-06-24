@@ -12,6 +12,5 @@ Some options in the **config.json** only apply to certain variants of characters
 
 If for some reason you delete, rename or corrupt the config.json file, it will be recreated automatically the next time the game launches, with default options selected. 
 
-## List of Options
-
+## Options Navigation
 
