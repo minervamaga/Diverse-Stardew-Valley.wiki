@@ -13,12 +13,12 @@ NOTE: The images given here are meant to broadly represent each config choice, a
 ==== AbigailVariant ====
 
 Choices: `"vanilla", "modded"`
-{|
+{| align="center"
 | <img src="https://via.placeholder.com/150" alt="Abigail vanilla portrait"> <img src="http://via.placeholder.com/64x128" alt="Abigail vanilla sprite">
 | <img src="https://via.placeholder.com/150" alt="Abigail modded portrait"> <img src="http://via.placeholder.com/64x128" alt="Abigail modded sprite"">
 |-
-| vanilla
-| modded
+| `vanilla`
+| `modded`
 |}
 
 [https://github.com/minervamaga/SVO-for-DSV/wiki/Config-options Back to top]
