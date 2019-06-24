@@ -9,6 +9,7 @@ The "Character-specific options" section contains detailed explanations of the o
 ## Table of contents
 * [Individual toggle options](#individual-toggle-options)
   * [Abigail](#abigailvariant)
+  * [Alex](#alexvariant)
 * [Character-specific options](#character-specific-options)
   * [Abigail](#abigail)
 
@@ -19,9 +20,7 @@ NOTE: The images given here are meant to broadly represent each config choice, a
 
 #### AbigailVariant
 
-Choices: `"vanilla", "modded, disable"`
-
-Use the `disable`option to disable the mod for Abigail (i.e., to use another mod).
+Choices: "vanilla", "modded"
 
 | | |
 |:-----:|:-----:|
@@ -30,6 +29,14 @@ Use the `disable`option to disable the mod for Abigail (i.e., to use another mod
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 
+#### AlexVariant
+
+Choices: "vanilla", "samoan", "hispanic"
+
+| | |
+|:-----:|:-----:|
+| ![Alex vanilla portrait](https://via.placeholder.com/192) ![Alex vanilla sprite](https://via.placeholder.com/80x160) | ![Alex Samoan portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Alex_Variant_Samoan.png) ![Alex Samoan sprite](https://via.placeholder.com/80x160) | ![Alex Hispanic portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Alex_Variant_Hispanic.png) ![Alex Hispanic sprite](https://via.placeholder.com/80x160) |
+| `vanilla` | `samoan` | `hispanic` |
 
 ### Character-specific options
 
