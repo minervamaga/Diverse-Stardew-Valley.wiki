@@ -2,10 +2,15 @@
 
 This page contains the full list of options provided in the **config.json** of this mod. To navigate, use the table of contents below.
 
+The "Individual toggle options" section lets you choose between the vanilla or Diverse Stardew Valley variants of each character, or disable this mod for a character entirely (i.e., to use a separate mod instead of this one).
+
+The "Character-specific options" section contains detailed explanations of the options this mod includes for each character.
+
 ## Table of contents
 * [Individual toggle options](#individual-toggle-options)
   * [Abigail](#abigailvariant)
-
+* [Character-specific options](#character-specific-options)
+  * [Abigail](#abigail)
 
 
 ### Individual toggle options
@@ -25,3 +30,7 @@ Use the `disable`option to disable the mod for Abigail (i.e., to use another mod
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 
+
+### Character-specific options
+
+#### Abigail
