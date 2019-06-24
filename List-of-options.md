@@ -9,6 +9,5 @@ NOTE: The images given here are meant to broadly represent each config choice, a
 #### AbigailVariant
 
 Choices: `"vanilla", "modded"`
-
-(Back to top)[https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options]
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 
