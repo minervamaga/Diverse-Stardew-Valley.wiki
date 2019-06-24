@@ -2,6 +2,12 @@
 
 This page contains the full list of options provided in the **config.json** of this mod. To navigate, use the table of contents below.
 
+## Table of contents
+* [Individual toggle options](#individual-toggle-options)
+  * [Abigail](#abigailvariant)
+
+
+
 ### Individual toggle options
 
 NOTE: The images given here are meant to broadly represent each config choice, and many characters' appearances can be further tweaked by choosing art styles, outfits, and more in the Character-specific options section below.
