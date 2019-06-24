@@ -1,5 +1,7 @@
 ## Welcome to Seasonal Outfits for Diverse Stardew Valley!
 
+![SODSV Banner image](https://media.discordapp.net/attachments/494683272627093516/553271948558336003/SODSV_banner.png?width=1005&height=538)
+
 This mod combines the **Seasonal Villager Outfits**, created by Tanpoponoko, ParadigmNomad and a large community of artists, with the ongoing **Diverse Stardew Valley** project, created by notsnufffie, and continued by a large community of artists of its own. The seasonal variant outfits, portraits and sprites for this content pack were created in large part by tenthousandcats, Airyn, leilacrystal, brontitall, and hugbeam; a full list of artist credits is included in the download.
 
 In this content pack, both vanilla and modded versions of nearly every character are included — only Clint, Linus, and Pam currently have just vanilla versions. The mod is configurable to toggle each character between complete sets of vanilla and modded variants, each with seasonal outfits; some characters even have multiple modded versions! This toggle functionality is provided by the **config.json** file, which is included with the download with sample options set. 
