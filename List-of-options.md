@@ -8,12 +8,13 @@ NOTE: The images given here are meant to broadly represent each config choice, a
 
 #### AbigailVariant
 
-Choices: `"vanilla", "modded"`
+Choices: `"vanilla", "modded, disable"`
+Use the `disable`option to disable the mod for Abigail (i.e., to use another mod).
 
-| | | |
-|:-----:|:-----:|:-----:|
-| ![Abigail vanilla portrait](https://via.placeholder.com/192) ![Abigail vanilla sprite](https://via.placeholder.com/80x160) | ![Abigail modded portrait](https://via.placeholder.com/192) ![Abigail modded sprite](https://via.placeholder.com/80x160) | Use this option to disable the mod for Abigail (i.e., to use another mod)
-| `vanilla` | `modded` | `disable` |
+| | |
+|:-----:|:-----:|
+| ![Abigail vanilla portrait](https://via.placeholder.com/192) ![Abigail vanilla sprite](https://via.placeholder.com/80x160) | ![Abigail modded portrait](https://via.placeholder.com/192) ![Abigail modded sprite](https://via.placeholder.com/80x160) |
+| `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 
