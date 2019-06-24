@@ -9,6 +9,7 @@ NOTE: The images given here are meant to broadly represent each config choice, a
 #### AbigailVariant
 
 Choices: `"vanilla", "modded, disable"`
+
 Use the `disable`option to disable the mod for Abigail (i.e., to use another mod).
 
 | | |
