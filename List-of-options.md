@@ -39,7 +39,6 @@ The "Character-specific options" section contains detailed explanations of the o
 * [Shane](#shanevariant)
 * [Vincent](#vincentvariant)
 * [Willy](#willyvariant)
-* [Wizard](#wizardvariant)
 
 </details>
 
@@ -47,6 +46,36 @@ The "Character-specific options" section contains detailed explanations of the o
 <summary> <b> <a href="https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options#character-specific-options">Character-specific options</a> </b> </summary>
 
 * [Abigail](#abigail)
+* [Alex](#alex)
+* [Caroline](#caroline)
+* [Clint](#clint)
+* [Demetrius](#demetrius)
+* [Elliott](#elliott)
+* [Emily](#emilyvariant)
+* [Evelyn](#evelyn)
+* [George](#george)
+* [Gunther](#gunther)
+* [Gus](#gus)
+* [Haley](#haley)
+* [Harvey](#harvey)
+* [Jas](#jas)
+* [Jodi](#jodi)
+* [Kent](#kent)
+* [Leah](#leah)
+* [Lewis](#lewis)
+* [Linus](#linus)
+* [Marnie](#marnie)
+* [Maru](#maru)
+* [Pam](#pam)
+* [Pierre](#pierre)
+* [Robin](#robin)
+* [Sam](#sam)
+* [Sandy](#sandy)
+* [Sebastian](#sebastian)
+* [Shane](#shane)
+* [Vincent](#vincent)
+* [Willy](#willy)
+* [Wizard](#wizard)
 
 </details>
 
@@ -456,13 +485,12 @@ Choices: `"vanilla", "modded", "disable"`
 </details>
 
 
-
+***
 
 ### Character-specific options
 
 #### Abigail
 
 
-***
 
-`<script src="https://gist.github.com/citrusui/07978f14b11adada364ff901e27c7f61.js"></script>` 
+***
