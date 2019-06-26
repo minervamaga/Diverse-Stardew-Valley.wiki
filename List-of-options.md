@@ -1,7 +1,7 @@
 
 ## List of CONFIG.JSON options for this mod
 
-<script src="https://gist.github.com/citrusui/07978f14b11adada364ff901e27c7f61.js"></script> 
+
 
 This page contains the full list of options provided in the **config.json** of this mod. To navigate, use the table of contents below.
 
@@ -138,3 +138,8 @@ Choices: `"vanilla", "samoan", "hispanic", "disable"`
 ### Character-specific options
 
 #### Abigail
+
+
+***
+
+`<script src="https://gist.github.com/citrusui/07978f14b11adada364ff901e27c7f61.js"></script>` 
