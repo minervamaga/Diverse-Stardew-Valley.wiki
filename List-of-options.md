@@ -30,7 +30,10 @@ The "Character-specific options" section contains detailed explanations of the o
 
 ### Individual toggle options
 
-* **Note**: The images given here are meant to broadly represent each config choice, and many characters' appearances can be further tweaked by choosing art styles, outfits, and more in the [Character-specific options](#character-specific-options) section below.
+* The images given here are meant to broadly represent each choice, and many characters' appearances can be further tweaked by choosing art styles, outfits, and more in the [Character-specific options](#character-specific-options) section below. Additionally, every variant (except for characters you choose to `disable`) has a full set of seasonal outfits.
+* For all characters except **Alex, Evelyn, George, and Leah**, the toggle options are `vanilla`, `modded`, or `disable` to switch between the vanilla seasonal outfits, Diverse Stardew Valley seasonal outfits, or to disable the mod for that character.
+  * For **Alex, Evelyn, and George**, the toggle options are `vanilla`, `hispanic`, `samoan`, or `disable`.
+  * For **Leah**, the toggle options are `vanilla`, `native`, `butch`, or `disable`.
 
 #### AbigailVariant
 <details>
