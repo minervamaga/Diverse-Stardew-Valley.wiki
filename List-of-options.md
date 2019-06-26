@@ -1,16 +1,11 @@
 
 ## List of CONFIG.JSON options for this mod
 
-
-
 This page contains the full list of options provided in the **config.json** of this mod. To navigate, use the table of contents below.
 
 The "Individual toggle options" section lets you choose between the vanilla or Diverse Stardew Valley variants of each character, or disable this mod for a character entirely (i.e., to use a separate mod instead of this one).
 
 The "Character-specific options" section contains detailed explanations of the options this mod includes for each character.
-
-<details open>
-<summary> <i>show/hide Table of Contents</i> </summary>
 
 ## Table of contents
 
@@ -56,7 +51,6 @@ The "Character-specific options" section contains detailed explanations of the o
 </details>
 
 
-</details>
 
 
 
@@ -165,6 +159,303 @@ Choices: `"vanilla", "samoan", "hispanic", "disable"`
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
+
+#### GeorgeVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "samoan", "hispanic", "disable"`
+
+| | | |
+|:-----:|:-----:| :-----: |
+| ![Vanilla portrait](https://via.placeholder.com/192) | ![Samoan portrait](https://via.placeholder.com/192) | ![Hispanic portrait](https://via.placeholder.com/192) |
+| `vanilla` | `samoan` | `hispanic` |
+
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### GuntherVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### GusVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### HaleyVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### HarveyVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### JasVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### JodiVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### KentVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### LeahVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "native", "butch, "disable"`
+
+| | | |
+|:-----:|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Native Am. portrait](https://via.placeholder.com/192) | ![Butch portrait](https://via.placeholder.com/192) |
+| `vanilla` | `native` | `butch` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### LewisVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### MarnieVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### MaruVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### PierreVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### RobinVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### SamVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### SandyVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### SebastianVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### ShaneVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### VincentVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### WillyVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### WizardVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+
 
 
 ### Character-specific options
