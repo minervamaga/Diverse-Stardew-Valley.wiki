@@ -13,16 +13,48 @@ The "Character-specific options" section contains detailed explanations of the o
 <summary> <i>show/hide Table of Contents</i> </summary>
 
 ## Table of contents
-* [Individual toggle options](#individual-toggle-options)
-  * [Abigail](#abigailvariant)
-  * [Alex](#alexvariant)
-  * [Caroline](#carolinevariant)
-  * [Demetrius](#demetriusvariant)
-  * [Elliott](#elliottvariant)
-  * [Emily](#emilyvariant)
-  * [Evelyn](#evelynvariant)
-* [Character-specific options](#character-specific-options)
-  * [Abigail](#abigail)
+
+<details>
+<summary> <b> <a href="https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options#individual-toggle-options">Individual toggle options</a> </b> </summary>
+
+* [Abigail](#abigailvariant)
+* [Alex](#alexvariant)
+* [Caroline](#carolinevariant)
+* [Demetrius](#demetriusvariant)
+* [Elliott](#elliottvariant)
+* [Emily](#emilyvariant)
+* [Evelyn](#evelynvariant)
+* [George](#georgevariant)
+* [Gunther](#gunthervariant)
+* [Gus](#gusvariant)
+* [Haley](#haleyvariant)
+* [Harvey](#harveyvariant)
+* [Jas](#jasvariant)
+* [Jodi](#jodivariant)
+* [Kent](#kentvariant)
+* [Leah](#leahvariant)
+* [Lewis](#lewisvariant)
+* [Marnie](#marnievariant)
+* [Maru](#maruvariant)
+* [Pierre](#pierrevariant)
+* [Robin](#robinvariant)
+* [Sam](#samvariant)
+* [Sandy](#sandyvariant)
+* [Sebastian](#sebastianvariant)
+* [Shane](#shanevariant)
+* [Vincent](#vincentvariant)
+* [Willy](#willyvariant)
+* [Wizard](#wizardvariant)
+
+</details>
+
+<details>
+<summary> <b> <a href="https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options#character-specific-options">Character-specific options</a> </b> </summary>
+
+* [Abigail](#abigail)
+
+</details>
+
 
 </details>
 
