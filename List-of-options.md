@@ -573,7 +573,7 @@ Choices: `"true", "false"`
 <summary> <i> Show/hide all Abigail options <i> </summary>
 <p>
 
-<details open>
+<details>
 <summary> <b> AbigailSpringJacketColor </b> </summary>
 
 Choices: `"blue"`, `"red"`
@@ -584,7 +584,8 @@ Choices: `"blue"`, `"red"`
 | `blue` | `red` |
 
 </details>
-<details open>
+
+<details>
 <summary> <b> AbigailRainHat </b> </summary>
 
 Choices: `"hat"`, `"nohat"`
@@ -598,8 +599,85 @@ Choices: `"hat"`, `"nohat"`
 
 </details>
 
+<details>
+<summary> <b> AbigailBodyType </b> </summary>
+
+Choices: `"vanilla"`, `"plussize"`
+
+|  |  |
+|:---:|:---:|
+| ![Vanilla-size vanilla portrait](http://via.placeholder.com/196) | ![Plus-size vanilla portrait](http://via.placeholder.com/196) |
+| ![Vanilla-size modded portrait](http://via.placeholder.com/196) | ![Plus-size modded portrait](http://via.placeholder.com/196) |
+| `vanilla` | `plussize` |
+
+</details>
+
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
+
+
+### Caroline
+
+<details open>
+<summary> <i> Show/hide all Caroline options <i> </summary>
+<p>
+
+<details>
+<summary> <b> CarolineHairColor </b> </summary>
+
+Choices: `"black"`, `"green"`
+
+|  |  |
+|:---:|:---:|
+| ![Black hair](http://via.placeholder.com/196) ![Black hair sprite](http://via.placeholder.com/64x128) | ![Green hair](http://via.placeholder.com/196) ![Green hair sprite](http://via.placeholder.com/64x128) |
+| `black` | `green` |
+
+</details>
+
+<details>
+<summary> <b> CarolineSpringVariant </b> </summary>
+
+Choices: `"sweatercollar"`, `"stripedknit"`
+
+|  |  |
+|:---:|:---:|
+| ![Vanilla sweatercollar](http://via.placeholder.com/196) | ![Vanilla stripedknit](http://via.placeholder.com/196) |
+| ![Modded sweatercollar](http://via.placeholder.com/196) | ![Modded stripedknit](http://via.placeholder.com/196) |
+| `sweatercollar` | `stripedknit` |
+
+</details>
+
+<details>
+<summary> <b> CarolineSummerVariant </b> </summary>
+
+Choices: `"hat"`, `"nohat"`
+
+|  |  |
+|:---:|:---:|
+| ![Vanilla hat](http://via.placeholder.com/196) | ![Vanilla no hat](http://via.placeholder.com/196) |
+| ![Modded hat](http://via.placeholder.com/196) | ![Modded no hat](http://via.placeholder.com/196) |
+| `hat` | `nohat` |
+
+</details>
+
+<details>
+<summary> <b> CarolineFallVariant </b> </summary>
+
+Choices: `"indoor"`, `"outdoor"`
+
+|  |  |
+|:---:|:---:|
+| ![Vanilla indoor](http://via.placeholder.com/196) | ![Vanilla outdoor] (http://via.placeholder.com/196) |
+| ![Modded indoor](http://via.placeholder.com/196) | ![Modded outdoor](http://via.placeholder.com/196) |
+| `indoor` | `outdoor` |
+
+</details>
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+
+
 
 ***
