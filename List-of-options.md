@@ -49,6 +49,7 @@ The "Character-specific options" section contains detailed explanations of the o
 <details>
 <summary> <b> <a href="https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options#character-specific-options">Character-specific options</a> </b> </summary>
 
+* [Maternity sprites](#maternitysprites)
 * [Abigail](#abigail)
 * [Alex](#alex)
 * [Caroline](#caroline)
@@ -550,6 +551,21 @@ Choices: `"vanilla", "modded", "disable"`
 ***
 
 ### Character-specific options
+
+#### MaternitySprites
+<details open>
+<summary> Description, options and preview</summary>
+
+Choices: `"true", "false"`
+
+| | | | | | | |
+|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
+| vanilla, `true`: | ![Abigail vanilla](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Abigail_Maternity_Vanilla.png) | ![Emily vanilla](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Emily_Maternity_Vanilla.png) | ![Haley vanilla](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Haley_Maternity_Vanilla.png) | ![Leah vanilla](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Leah_Maternity_Vanilla.png) | ![Maru vanilla](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Maru_Maternity_Vanilla.png) | ![Penny vanilla](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Penny_Maternity_Vanilla.png) |
+| modded, `true`: | ![Abigail modded](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Abigail_maternity_modded.png) | ![Emily modded](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Emily_Maternity.png) | ![Haley modded](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Haley_Maternity_Modded.png) | ![Leah Native](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Leah_Maternity_Modded.png) ![Leah butch](http://via.placeholder.com/64x128) | ![Maru modded](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Maru_Maternity_Modded.png) | (n/a) |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
 
 #### Abigail
 
