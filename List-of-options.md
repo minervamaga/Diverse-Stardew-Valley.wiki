@@ -89,7 +89,7 @@ The "Character-specific options" section contains detailed explanations of the o
 
 
 
-### Individual toggle options
+## Individual toggle options
 
 * The images given here are meant to broadly represent each choice, and many characters' appearances can be further tweaked by choosing art styles, outfits, and more in the [Character-specific options](#character-specific-options) section below. Additionally, every variant (except for characters you choose to `disable`) has a full set of seasonal outfits.
 * For all characters except **Alex, Evelyn, George, and Leah**, the toggle options are `vanilla`, `modded`, or `disable` to switch between the vanilla seasonal outfits, Diverse Stardew Valley seasonal outfits, or to disable the mod for that character.
@@ -550,7 +550,7 @@ Choices: `"vanilla", "modded", "disable"`
 
 ***
 
-### Character-specific options
+## Character-specific options
 
 #### MaternitySprites
 <details>
@@ -567,10 +567,10 @@ Choices: `"true", "false"`
 </details>
 
 
-#### Abigail
+### Abigail
 
 <details open>
-<summary> Show/hide all Abigail options </summary>
+<summary> <i> Show/hide all Abigail options <i> </summary>
 <p>
 
 <details open>
@@ -581,7 +581,7 @@ Choices: `"blue"`, `"red"`
 |  |  |
 |:---:|:---:|
 | ![Blue jacket](http://via.placeholder.com/196) | ![Red jacket](http://via.placeholder.com/196) |
-| `"blue` | `red` |
+| `blue` | `red` |
 
 </details>
 <details open>
@@ -594,7 +594,7 @@ Choices: `"hat"`, `"nohat"`
 | ![Spring Hat](http://via.placeholder.com/196) | Spring rain | ![Spring No hat](http://via.placeholder.com/196) |
 | ![Summer Hat](http://via.placeholder.com/196) | Summer rain | ![Summer No hat](http://via.placeholder.com/196) |
 | ![Fall Hat](http://via.placeholder.com/196) | Fall rain | ![Fall No hat](http://via.placeholder.com/196) |
-| `"hat` | | `nohat` |
+| `hat` | | `nohat` |
 
 </details>
 
