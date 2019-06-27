@@ -15,6 +15,7 @@ The "Character-specific options" section contains detailed explanations of the o
 * [Abigail](#abigailvariant)
 * [Alex](#alexvariant)
 * [Caroline](#carolinevariant)
+* [Clint](#clintvariant)
 * [Demetrius](#demetriusvariant)
 * [Elliott](#elliottvariant)
 * [Emily](#emilyvariant)
@@ -126,8 +127,22 @@ Choices: `"vanilla", "modded", "disable"`
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Caroline_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Caroline_Variant_Modded.png) |
 | `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### ClintVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "disable"`
+
+| |
+|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Clint_Variant_Vanilla.png)| 
+| `vanilla` | 
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
@@ -140,7 +155,7 @@ Choices: `"vanilla", "modded", "disable"`
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Demetrius_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Demetrius_Variant_Modded.png) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
