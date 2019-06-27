@@ -3,7 +3,7 @@
 
 This page contains the full list of options provided in the **config.json** of this mod. To navigate, use the table of contents below.
 
-The "Individual toggle options" section lets you choose between the vanilla or Diverse Stardew Valley variants of each character, or disable this mod for a character entirely (i.e., to use a separate mod instead of this one).
+The "Individual toggle options" section lets you choose between the vanilla or Diverse Stardew Valley variants of each character, or `disable` this mod for a character entirely (i.e., to use a separate mod instead of this one).
 
 The "Character-specific options" section contains detailed explanations of the options this mod includes for each character.
 
@@ -169,7 +169,7 @@ Choices: `"vanilla", "modded", "disable"`
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Elliott_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Elliott_Variant_Modded.png) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -183,7 +183,7 @@ Choices: `"vanilla", "modded", "disable"`
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Emily_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Emily_Variant_Modded.png) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -197,7 +197,7 @@ Choices: `"vanilla", "samoan", "hispanic", "disable"`
 
 | | | |
 |:-----:|:-----:| :-----: |
-| ![Vanilla portrait](https://via.placeholder.com/192) | ![Samoan portrait](https://via.placeholder.com/192) | ![Hispanic portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Evelyn_Variant_Vanilla.png) | ![Samoan portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Evelyn_Variant_Samoan.png) | ![Hispanic portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Evelyn_Variant_Hispanic.png) |
 | `vanilla` | `samoan` | `hispanic` |
 
 
@@ -212,7 +212,7 @@ Choices: `"vanilla", "samoan", "hispanic", "disable"`
 
 | | | |
 |:-----:|:-----:| :-----: |
-| ![Vanilla portrait](https://via.placeholder.com/192) | ![Samoan portrait](https://via.placeholder.com/192) | ![Hispanic portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/George_Variant_Vanilla.png) | ![Samoan portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/George_Variant_Samoan.png) | ![Hispanic portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/George_Variant_Hispanic.png) |
 | `vanilla` | `samoan` | `hispanic` |
 
 
