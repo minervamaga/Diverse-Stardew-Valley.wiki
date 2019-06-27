@@ -571,8 +571,9 @@ Choices: `"true", "false"`
 
 <details open>
 <summary> Show/hide all Abigail options </summary>
+<p>
 
-<details>
+<details open>
 <summary> <b> AbigailSpringJacketColor </b> </summary>
 
 Choices: `"blue"`, `"red"`
@@ -583,6 +584,20 @@ Choices: `"blue"`, `"red"`
 | `"blue` | `red` |
 
 </details>
+<details open>
+<summary> <b> AbigailRainHat </b> </summary>
+
+Choices: `"hat"`, `"nohat"`
+
+|  |  |   |
+|:---:|:---:|:---:|
+| ![Spring Hat](http://via.placeholder.com/196) | Spring rain | ![Spring No hat](http://via.placeholder.com/196) |
+| ![Summer Hat](http://via.placeholder.com/196) | Summer rain | ![Summer No hat](http://via.placeholder.com/196) |
+| ![Fall Hat](http://via.placeholder.com/196) | Fall rain | ![Fall No hat](http://via.placeholder.com/196) |
+| `"hat` | | `nohat` |
+
+</details>
+
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
