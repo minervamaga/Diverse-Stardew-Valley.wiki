@@ -30,8 +30,11 @@ The "Character-specific options" section contains detailed explanations of the o
 * [Kent](#kentvariant)
 * [Leah](#leahvariant)
 * [Lewis](#lewisvariant)
+* [Linus](#linusvariant)
 * [Marnie](#marnievariant)
 * [Maru](#maruvariant)
+* [Pam](#pamvariant)
+* [Penny](#pennyvariant)
 * [Pierre](#pierrevariant)
 * [Robin](#robinvariant)
 * [Sam](#samvariant)
@@ -68,6 +71,7 @@ The "Character-specific options" section contains detailed explanations of the o
 * [Marnie](#marnie)
 * [Maru](#maru)
 * [Pam](#pam)
+* [Penny](#penny)
 * [Pierre](#pierre)
 * [Robin](#robin)
 * [Sam](#sam)
@@ -325,7 +329,7 @@ Choices: `"vanilla", "native", "butch, "disable"`
 
 | | | |
 |:-----:|:-----:|:-----:|
-| ![Vanilla portrait](https://via.placeholder.com/192)| ![Native Am. portrait](https://via.placeholder.com/192) | ![Butch portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Leah_Variant_Vanilla.png)| ![Native Am. portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Leah_variant_Modded.png) | ![Butch portrait](https://via.placeholder.com/192) |
 | `vanilla` | `native` | `butch` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -339,8 +343,22 @@ Choices: `"vanilla", "modded", "disable"`
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Lewis_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Lewis_Variant_Modded.png) |
 | `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### LinusVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "disable"`
+
+| |
+|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Linus_Variant_Vanilla.png)|
+| `vanilla` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
@@ -353,7 +371,7 @@ Choices: `"vanilla", "modded", "disable"`
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Marnie_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Marnie_Variant_Modded.png) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -367,11 +385,40 @@ Choices: `"vanilla", "modded", "disable"`
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Maru_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Maru_Variant_Modded.png) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
+
+#### PamVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "disable"`
+
+| |
+|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Pam_Variant_Vanilla.png)|
+| `vanilla` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+#### PennyVariant
+<details>
+<summary> Show options and preview</summary>
+
+Choices: `"vanilla", "modded", "disable"`
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Penny_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Penny_Variant_Modded.png) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
 
 #### PierreVariant
 <details>
@@ -381,7 +428,7 @@ Choices: `"vanilla", "modded", "disable"`
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Pierre_Variant_Vanilla.png)| ![Modded portrait](https://via.placeholder.com/192) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -395,7 +442,7 @@ Choices: `"vanilla", "modded", "disable"`
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Robin_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Robin_Variant_Modded.png) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -409,7 +456,7 @@ Choices: `"vanilla", "modded", "disable"`
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Sam_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Sam_Variant_Modded.png) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -423,7 +470,7 @@ Choices: `"vanilla", "modded", "disable"`
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Sandy_Variant_Vanilla.png)| ![Modded portrait](https://via.placeholder.com/192) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -437,7 +484,7 @@ Choices: `"vanilla", "modded", "disable"`
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Sebastian_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Sebastian_Variant_Modded.png) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -451,7 +498,7 @@ Choices: `"vanilla", "modded", "disable"`
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Shane_Variant_Vanilla.png) | ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Shane_Variant_Modded.png) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -465,7 +512,7 @@ Choices: `"vanilla", "modded", "disable"`
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Vincent_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Vincent_Variant_Modded.png) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -479,7 +526,7 @@ Choices: `"vanilla", "modded", "disable"`
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Willy_Variant_Vanilla.png) ![Vanilla sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Willy_Variant_VanillaSprite.png) | ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Willy_Variant_Modded.png) ![Modded sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Willy_Variant_ModdedSprite.png) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
