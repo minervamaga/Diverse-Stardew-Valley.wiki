@@ -51,7 +51,6 @@ The "Character-specific options" section contains detailed explanations of the o
 
 * [Maternity sprites](#maternitysprites)
 * [Abigail](#abigail)
-* [Alex](#alex)
 * [Caroline](#caroline)
 * [Clint](#clint)
 * [Demetrius](#demetrius)
@@ -678,6 +677,54 @@ Choices: `"indoor"`, `"outdoor"`
 </details>
 
 
+### Clint
+
+<details open>
+<summary> <i> Show/hide all Clint options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> ClintStyle </b> </summary>
+
+Choices: `"apron"`, `"noapron"`
+
+|  |  |
+|:---:|:---:|
+| ![Apron portrait](http://via.placeholder.com/196) ![Apron sprite](http://via.placeholder.com/64x128) | ![Noapron portrait](http://via.placeholder.com/196) ![Noapron sprite](http://via.placeholder.com/64x128) |
+| `apron` | `noapron` |
+
+</details>
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+
 
 
 ***
+
+Options templates:
+
+### NPC
+
+<details open>
+<summary> <i> Show/hide all NPC options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b>  </b> </summary>
+
+Choices: `""`, `""`
+
+|  |  |
+|:---:|:---:|
+| ![]() | ![]() |
+| `` | `` |
+
+</details>
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
