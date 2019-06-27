@@ -569,6 +569,22 @@ Choices: `"true", "false"`
 
 #### Abigail
 
+<details open>
+<summary> Show/hide all Abigail options </summary>
 
+<details>
+<summary> <b> AbigailSpringJacketColor </b> </summary>
+
+Choices: `"blue"`, `"red"`
+
+|  |  |
+|:---:|:---:|
+| ![Blue jacket](http://via.placeholder.com/196) | ![Red jacket](http://via.placeholder.com/196) |
+| `"blue` | `red` |
+
+</details>
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
 
 ***
