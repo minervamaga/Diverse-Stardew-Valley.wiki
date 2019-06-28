@@ -817,13 +817,11 @@ Choices: `"dress"`, `"shirt"`
 </details>
 
 <details>
-<summary> <b> EmilyWinterHat </b> </summary>
+<summary> <b> EmilyWinterHat </b> and <b> EmilyWinterScarf </b> </summary>
 
 Choices: `"hat"`, `"nohat"`
 
-<b> EmilyWinterScarf </b>
-
-Choices: `"scarf"`, "noscarf"`
+Choices: `"scarf"`, '"noscarf"`
 
 |  |  |
 |:---:|:---:|
@@ -834,6 +832,53 @@ Choices: `"scarf"`, "noscarf"`
 
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+
+### Evelyn
+
+<details open>
+<summary> <i> Show/hide all Evelyn options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> EvelynSpringOutfit </b> </summary>
+
+Choices: `"green"`, `"pink"`
+
+|  |  |
+|:---:|:---:|
+| ![Green portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Evelyn/Evelyn_Spring_Indoor_Green.png) | ![Pink portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Evelyn/Evelyn_Spring_Indoor_Pink.png) |
+| `green` | `pink` |
+
+</details>
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+<details>
+<summary> <b> EvelynSummerOutfit </b> </summary>
+
+Choices: `"blue"`, `"pink"`
+
+|  |  |
+|:---:|:---:|
+| ![Vanilla blue](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Evelyn/Evelyn_Summer_Indoor_VanillaBlue.png) | ![Vanilla pink](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Evelyn/Evelyn_Summer_Indoor_VanillaPink.png) |
+| `blue` | `pink` |
+
+</details>
+
+<details>
+<summary> <b> EvelynWinterOutfit </b> </summary>
+
+Choices: `"blue"`, `"pink"`
+
+|  |  |
+|:---:|:---:|
+| ![Hispanic blue](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Evelyn/Evelyn_Winter_Indoor_HispanicBlue.png) | ![Hispanic pink](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Evelyn/Evelyn_Winter_Indoor_HispanicPink.png) |
+| `blue` | `pink` |
+
 </details>
 
 
