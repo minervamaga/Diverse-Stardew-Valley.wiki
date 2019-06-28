@@ -1,121 +1,30 @@
 ## Artist Credits
 
-notsnufffie: 
-
-Black Haley, Black Emily, SE Asian Robin, Maru, SE Asian Sebastian, Darker & Albino Demetrius, Sikh Harvey, Native American Leah, Black Elliott, Transgender Penny, Samoan Alex, Filipino Caroline, Chinese/Filipino Abigail
-
-
-
-SarahSyna:
-
-Hispanic Marnie, Afro-Hispanic Jas, Hispanic Shane, Disabled Kent
-
-
-
-tenthousandcats:
-
-Darker Jodi and Vincent, Samoan George, Afro-Latina Jas; Seasonal edits for Abigail, Caroline, Emily, George, Haley, Jas, Jodi, Robin, Sebastian
-
-
-
-brontitall:
-
-Seasonal edits for Elliott, Emily, Maru, and Penny
-
-
-
-leilacrystal:
-
-Seasonal edits for Alex, Caroline, Elliott, Harvey, Kent, and Sebastian
-
-
-
-Airyn:
-
-Turkish Gus, Hispanic George & Evelyn, darker skin tone Sandy; Seasonal edits for Abigail, Caroline, Kent, Clint, Demetrius, Evelyn, George, Gus, Harvey, Leah, Lewis, Pierre, Robin, Sandy, Shane, Vincent, and Willy
-
-
-
-Tofuffalo:
-
-Black Elliott with dreadlocks cuffs and helix piercing
-
-
-
-Acerbicon:
-
-Non-Sikh and Rounded Beard Harvey; darker Maru; blue afro Emily
-
-
-
-JadeJackalope:
-
-Trans Sam
-
-
-
-HopefulFox: 
-
-Darker skintone for Trans Sam
-
-
-
-.Lavender.: 
-
-Hispanic Alex, Black Haley alternate versions
-
-
-
-Alkanthe:
-
-Blue jacket for Chinese/Filipino Abigail, green hair for Filipino Caroline
-
-
-
-hugbeam:
-
-Hispanic Marnie and Shane
-
-
-
-Eemiestardew:
-
-Front facing Elliott
-
-
-
-Wererat2000:
-
-Redesigned Willy with prosthetic
-
-
-
-Juelsy:
-
-Samoan Evelyn & George
-
-
-
-flameofnight:
-
-Maru light scrubs hospital sprite
-
-
-
-HanNimble:
-
-Black Lewis
-
-
-
-daeranilen:
-
-Base for 10KCats redesign of Jas & Vincent
-
-
-
-ktruong:
-
-Base for 10KCats short-haired redesign of Sebastian
-
-
+|        |        |        |        |
+|:-------|:-------|:------:|:------:|
+| Artist Name | Contact / Website | DSV Variants | DSV Edits |
+| Acerbicon |       | Non-Sikh Harvey | darker-skinned Maru, blue afro for black Emily |
+| Airyn | Nexus: AirynS | Turkish Gus, Hispanic George, Hispanic Evelyn, Afghani Gunther, +Size Abigail (from Lavender’s base) | Abigail, Alex, Caroline, Clint, Demetrius, Elliott, Emily, Evelyn, George, Gunther, Gus, Haley, Harvey, Jas, Jodi, Kent, Leah, Lewis, Linus, Marnie, Maru, Pam, Penny, Pierre, Robin, Sam, Sandy, Sebastian, Shane, Vincent, Willy, Wizard |
+| Alkanthe |        |                | Blue jacket for Chinese/Filipino Abigail, green hair for Filipino Caroline |
+| brontitall |             |              | Elliott, Emily, Maru, Penny |
+| daeranilen |             | Jas, Vincent (Base for tenthousandcats' Jas and Vincent) |             |
+| Dizor |         |             |   Abigail (base for Lavender's plus-size Abigail), front-facing Sandy |
+| Eemiestardew |        |          | Front-facing Elliott |
+| flameofnight |             |              | Maru light-scrubs hospital sprite, Luau swimsuits |
+| HanNimble |        | Black Lewis |       |
+| HopefulFox |        |           | darker skintone for Trans Sam |
+| hugbeam |            | Hispanic Marnie, Hispanic Shane |             |
+| JadeJackalope |         | Trans Sam |        |
+| Juelsy |            | Samoan Evelyn, Samoan George  |             |
+| ktruong |             | Sebastian (Base for tenthousandcats' Sebastian) |            |
+| Lavender | Nexus: LavenderLight; Chucklefish: .Lavender.; Tumblr: stardew-lavender | Hispanic Alex, Plus Size Abigail (original by Dizor), Alternate Maru, Indian Sandy, base for +Size Abigail | Various edits for black Haley, Butch (Lumberjack) Leah edits and sprite cleanup. |
+| leilacrystal |
+| minervamaga |              |             | Edited outfits for sabreene’s Elliott |
+| notsnufffie |            | Black Haley, Black Emily, SE Asian Robin, Maru, SE Asian Sebastian, Darker & Albino Demetrius, Sikh Harvey, Native American Leah, Black Elliott, Trans Penny, Samoan Alex, Filipino Caroline, Chinese/Filipino Abigail |         |
+| PKpixel |              |               | Various festival sprite outfits (Luau - Abigail, Emily, Elliot, Harvey, Gus, Jodi, Kent, Sebastian; SpiritsEve - Demetrius, Robin, Harvey, Sebastian, Kent, Haley, Vincent; FlowerDance - Kent Military; EggFestival - Evelyn Green Outfit, Emily alt outfit w/ ruffles) |
+| sabreene |              |              | Front facing Elliott original sprite |
+| SarahSyna |             | Hispanic Marnie, Afro-Hispanic Jas, Hispanic Shane, Disabled Kent |              |
+| tenthousandcats |              | Samoan George, Afro-Hispanic Jas, dark-skinned Hijabi Jodi, dark-skinned Vincent,
+Chinese Pierre |  Abigail, Caroline, Emily, George, Haley, Jas, Jodi, Robin, Sebastian, Pierre |
+| Tofuffalo |             |                | dreadlock cuffs and helix piercing for black Elliott |
+| Wererat2000 |           | Disabled Willy |           |
