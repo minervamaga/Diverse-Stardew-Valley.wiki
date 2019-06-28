@@ -821,7 +821,7 @@ Choices: `"dress"`, `"shirt"`
 
 Choices: `"hat"`, `"nohat"`
 
-Choices: `"scarf"`, '"noscarf"`
+Choices: `"scarf"`, `"noscarf"`
 
 |  |  |
 |:---:|:---:|
@@ -854,8 +854,6 @@ Choices: `"green"`, `"pink"`
 
 </details>
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
-</details>
 
 <details>
 <summary> <b> EvelynSummerOutfit </b> </summary>
@@ -879,6 +877,46 @@ Choices: `"blue"`, `"pink"`
 | ![Hispanic blue](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Evelyn/Evelyn_Winter_Indoor_HispanicBlue.png) | ![Hispanic pink](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Evelyn/Evelyn_Winter_Indoor_HispanicPink.png) |
 | `blue` | `pink` |
 
+</details>
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+
+### George
+
+<details open>
+<summary> <i> Show/hide all George options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> GeorgeSamoanVariant </b> </summary>
+
+Choices: `"10kcats"`, `"juelsy"`
+
+|  |  |
+|:---:|:---:|
+| ![10kcats portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/George/George_Spring_Indoor_Clean.png) | ![juelsy portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/George/George_Spring_Indoor%20(2).png) |
+| `10kcats` | `juelsy` |
+
+</details>
+
+<details>
+<summary> <b> George10KCatsShave </b> </summary>
+
+Choices: `"clean"`, `"beard"`
+
+|  |  |
+|:---:|:---:|
+| ![Clean shave portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/George/George_Spring_Indoor_Clean.png) | ![Beard portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/George/George_Spring_Indoor_Beard.png) |
+| `clean` | `beard` |
+
+</details>
+
+
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
 
 
