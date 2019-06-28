@@ -1007,6 +1007,97 @@ Choices: `"grey"`, `"pink"`
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
 
+### Harvey
+
+<details open>
+<summary> <i> Show/hide all Harvey options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> HarveyPunjabiVariant </b> </summary>
+
+Choices: `"sikh"`, `"nonsikh"`, `"nonsikhround"`
+
+|  |  |  |
+|:---:|:---:|:---:|
+| ![Sikh portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Punjabi_Sikh.png) | ![Non-Sikh portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Punjabi_NonSikh.png) | ![Non-Sikh round beard portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Punjabi_NonSikhR.png) |
+| `sikh` | `nonsikh` | `nonsikhround` |
+
+</details>
+
+<details>
+<summary> <b> HarveySpringOutfit </b> </summary>
+
+Choices: `"vest"`, `"novest"`
+
+|  |  |
+|:---:|:---:|
+| ![Vest portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Spring_Indoor_Vest.png) | ![No vest portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Spring_Indoor_NoVest.png) |
+| `vest` | `novest` |
+
+</details>
+
+<details>
+<summary> <b> HarveyFallOutfit </b> </summary>
+
+Choices: `"blackredscarf"`, `"brownnoscarf"`
+
+|  |  |
+|:---:|:---:|
+| ![Black with red scarf](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Fall_Indoor_Rain_BlackRedScarf.png) | ![Brown with no scarf](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Fall_Indoor_Rain_BrownNoScarf.png) |
+| `blackredscarf` | `brownnoscarf` |
+
+</details>
+
+<details>
+<summary> <b> HarveySikhSpringColor </b> </summary>
+
+Choices: `"blue"`, `"orange"`, `"purple"`
+
+|  |  |  |
+|:---:|:---:|:---:|
+| ![Spring rain blue](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Blue/Harvey_Spring_Indoor_Rain.png) | ![Spring rain orange](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Orange/Harvey_Spring_Indoor_Rain.png) | ![Spring rain purple](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Purple/Harvey_Spring_Indoor_Rain.png) |
+| `blue` | `orange` | `purple` |
+
+</details>
+<details>
+<summary> <b> HarveySikhSummerColor </b> </summary>
+
+Choices: `"blue"`, `"orange"`, `"purple"`
+
+|  |  |  |
+|:---:|:---:|:---:|
+| ![Summer rain blue](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Blue/Harvey_Summer_Indoor_Rain.png) | ![Summer rain orange](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Orange/Harvey_Summer_Indoor_Rain.png) | ![Summer rain purple](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Purple/Harvey_Summer_Indoor_Rain.png) |
+| `blue` | `orange` | `purple` |
+
+</details>
+<details>
+<summary> <b> HarveySikhFallColor </b> </summary>
+
+Choices: `"blue"`, `"orange"`, `"purple"`
+
+|  |  |  |
+|:---:|:---:|:---:|
+| ![Fall indoor blue](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Blue/Harvey_Fall_Indoor.png) | ![Fall indoor orange](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Orange/Harvey_Fall_Indoor.png) | ![Fall indoor purple](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Blue/Harvey_Fall_Indoor.png) |
+| `blue` | `orange` | `purple` |
+
+</details>
+<details>
+<summary> <b> HarveySikhWinterColor </b> </summary>
+
+Choices: `"blue"`, `"orange"`, `"purple"`
+
+|  |  |  |
+|:---:|:---:|:---:|
+| ![Winter snow blue](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Blue/Harvey_Winter_Outdoor.png) | ![Winter snow orange](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Orange/Harvey_Winter_Outdoor.png) | ![Winter snow purple](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Blue/Harvey_Winter_Outdoor.png) |
+| `blue` | `orange` | `purple` |
+
+</details>
+
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
 
 
 
