@@ -668,7 +668,7 @@ Choices: `"indoor"`, `"outdoor"`
 |  |  |
 |:---:|:---:|
 | ![Vanilla indoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_FallVariant_VanillaIndoor.png) | ![Vanilla outdoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_FallVariant_VanillaOutdoor.png) |
-| ![Modded indoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_Fall_Indoor.png) | ![Modded outdoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_FallVariant_ModdedOutdoor.png) |
+| ![Modded indoor](https://via.placeholder.com/192) | ![Modded outdoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_FallVariant_ModdedOutdoor.png) |
 | `indoor` | `outdoor` |
 
 </details>
@@ -720,6 +720,55 @@ Choices: `"black"`, `"albino"`
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
+
+### Elliott
+
+<details open>
+<summary> <i> Show/hide all Elliott options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> ElliottFacing </b> </summary>
+
+Choices: `"side"`, `"front"`
+
+|  |  |
+|:---:|:---:|
+| ![Side portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Elliott_Facing_Side.png) | ![Front portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Elliott_Facing_Front.png) |
+| `side` | `front` |
+
+</details>
+
+<details>
+<summary> <b> ElliottSummerVariant </b> </summary>
+
+Choices: `"suspenders"`, `"nosuspenders"`
+
+|  |  |
+|:---:|:---:|
+| ![Suspenders portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Elliott_Summer_Indoor_Suspenders.png) ![Suspenders sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Elliott_Summer_Indoor_Suspenders%20(2).png) | ![Nosuspenders portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Elliott_Summer_Indoor_NoSuspenders.png) ![Nosuspenders sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Elliott_Summer_Indoor_NoSuspenders%20(2).png) |
+| `suspenders` | `nosuspenders` |
+
+</details>
+
+<details>
+<summary> <b> ElliottSummerRainVariant </b> </summary>
+
+Choices: `"vest"`, `"novest"`
+
+|  |  |
+|:---:|:---:|
+| ![Vest portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Eliott_RainVariant_ModdedVest.png) | ![No vest portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Eliott_RainVariant_ModdedNoVest.png) |
+| `vest` | `novest` |
+
+</details>
+
+
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
 
 
 ***
