@@ -1275,7 +1275,7 @@ Choices: `"lightscrubs"`, `"darkscrubs"`, `"white"`
 
 |  |  |  |
 |:---:|:---:|:---:|
-| ![lightscrubs portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_LightScrubs.png) ![lightscrubs sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_LightScrubs%202.png) | ![darkscrubs portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_DarkScrubs.png) ![darkscrubs sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_DarkScrubs%202.png) | ![white portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_White.png) ![white sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_White%202.png) |
+| ![lightscrubs portrait](http://via.placeholder.com/192) ![lightscrubs sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_LightScrubs%202.png) | ![darkscrubs portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_DarkScrubs.png) ![darkscrubs sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_DarkScrubs%202.png) | ![white portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_White.png) ![white sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_White%202.png) |
 | `lightscrubs` | `darkscrubs` | `white` |
 
 </details>
