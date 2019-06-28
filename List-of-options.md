@@ -920,6 +920,96 @@ Choices: `"clean"`, `"beard"`
 </details>
 
 
+### Haley
+
+<details open>
+<summary> <i> Show/hide all Haley options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> HaleySpringAltOutfit </b> </summary>
+
+Choices: `"true"`, `"false"`
+
+|  |  |
+|:---:|:---:|
+| ![Alt true](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Spring_Indoor_AltTrue.png) | ![Alt false](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Spring_Indoor_AltFalse.png) |
+| `true` | `false` |
+
+</details>
+
+<details>
+<summary> <b> HaleySpringIndoorSpriteVariant </b> </summary>
+
+Choices: `"browncam"`, `"blackcam"`, `"nocuffs"`, `"pink"`, `"pinknocuffs"`
+
+|  |  |  |  |  |
+|:---:|:---:|:---:|:---:|:---:|
+| ![browncam](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_spring_indoor_browncam.png) | ![blackcam](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_spring_indoor_blackcam.png) | ![nocuffs](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_spring_indoor_nocuffs.png) | ![pink](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_spring_indoor_pink.png) | ![pinknocuffs](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_spring_indoor_pinknocuffs.png) |
+| `browncam` | `blackcam` | `nocuffs` | `pink` | `pinknocuffs` |
+
+</details>
+
+<details>
+<summary> <b> HaleySummerVariant </b> </summary>
+
+Choices: `"indoor"`, `"beach"`
+
+|  |  |
+|:---:|:---:|
+| ![Vanilla indoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_VanillaIndoor.png) ![Vanilla indoor sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_VanillaIndoorS.png) | ![Vanilla beach](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_VanillaBeach.png) ![Vanilla beach sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_VanillaBeachS.png) |
+| ![Modded indoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_ModdedIndoorPink.png) ![Modded indoor sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_summer_ModdedIndoorS.png) | ![Modded beach](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_ModdedBeach.png) ![Modded beach sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_ModdedBeachS.png) |
+| `indoor` | `beach` |
+
+</details>
+
+<details>
+<summary> <b> HaleySummerIndoorColor </b> </summary>
+
+Choices: `"pink"`, `"purple"`
+
+|  |  |
+|:---:|:---:|
+| ![Pink portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_ModdedIndoorPink.png) ![Pink sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_summer_ModdedIndoorS.png) | ![Purple portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_ModdedIndoorPurple.png) ![Purple sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_Indoor_Purple.png) |
+| `pink` | `purple` |
+
+</details>
+
+<details>
+<summary> <b> HaleyFallPalette </b> </summary>
+
+Choices: `"red"`, `"blue"`
+
+|  |  |
+|:---:|:---:|
+| ![Vanilla red](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Fall_Indoor_Rain_VanillaRed.png) | ![Vanilla blue](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Fall_Indoor_Rain_Vanillablue.png) |
+| ![Modded red](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Fall_Indoor_ModdedRed.png) | ![Modded blue](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Fall_Indoor_ModdedBlue.png) |
+| `red` | `blue` |
+
+</details>
+
+<details>
+<summary> <b> HaleyWinterColor </b> </summary>
+
+Choices: `"grey"`, `"pink"`
+
+|  |  |
+|:---:|:---:|
+| ![Vanilla grey](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Winter_Indoor_VanillaGrey.png) | ![Vanilla pink](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Winter_Indoor_VanillaPink.png) |
+| ![Modded grey](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Winter_Indoor_ModdedGrey.png) | ![Modded pink](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Winter_Indoor_ModdedPink.png) |
+| `grey` | `pink` |
+
+</details>
+
+
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+
+
+
 ***
 
 Options templates:
