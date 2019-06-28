@@ -63,8 +63,6 @@ The "Character-specific options" section contains detailed explanations of the o
 * [Jas](#jas)
 * [Jodi](#jodi)
 * [Leah](#leah)
-* [Lewis](#lewis)
-* [Linus](#linus)
 * [Marnie](#marnie)
 * [Maru](#maru)
 * [Pam](#pam)
