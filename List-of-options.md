@@ -1111,7 +1111,7 @@ Choices: `"10kcats"`, `"sarahsyna"`
 
 |  |  |
 |:---:|:---:|
-| ![Jas 10kcats portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jas/Jas_Spring_Indoor.png) ![Jas 10kcats sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jas/Jas_Spring_Indoor%203.png) | ![Jas SarahSyna portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jas/Jas_Spring_Indoor%202.png) ![Jas SarahSyna sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jas/Jas_Spring_Indoor%204.png) |
+| ![Jas 10kcats portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jas/Jas_Spring_Indoor.png) ![Jas 10kcats sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jas/Jas_spring_indoor%203.png) | ![Jas SarahSyna portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jas/Jas_Spring_Indoor%202.png) ![Jas SarahSyna sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jas/Jas_Spring_Indoor%204.png) |
 | `10kcats` | `sarahsyna` |
 
 </details>
@@ -1119,7 +1119,53 @@ Choices: `"10kcats"`, `"sarahsyna"`
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
 
+### Jodi
 
+<details open>
+<summary> <i> Show/hide all Jodi options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> JodiSkinColor </b> </summary>
+
+Choices: `"lighter"`, `"darker"`
+
+|  |  |
+|:---:|:---:|
+| ![Lighter portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jodi/Jodi_Summer_Indoor%204.png) | ![Darker portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jodi/Jodi_Summer_Indoor%203.png) |
+| `lighter` | `darker` |
+
+</details>
+
+<details>
+<summary> <b> JodiSpringHijabColor </b> </summary>
+
+Choices: `"lavender"`, `"mint"`
+
+|  |  |
+|:---:|:---:|
+| ![Lavender portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jodi/Jodi_Spring_Indoor_Rain_Lavender.png) | ![Mint portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jodi/Jodi_Spring_Indoor_Rain_Mint.png) |
+| `lavender` | `mint` |
+
+</details>
+
+<details>
+<summary> <b> JodiFallShirtColor </b> </summary>
+
+Choices: `"orange"`, `"pink"`
+
+|  |  |
+|:---:|:---:|
+| ![Orange portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jodi/Jodi_Fall_Indoor_Orange.png) | ![Pink portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jodi/Jodi_Fall_Indoor_Pink.png) |
+| `orange` | `pink` |
+
+</details>
+
+
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
 
 ***
 
