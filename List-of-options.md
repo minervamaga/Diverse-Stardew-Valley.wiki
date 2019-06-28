@@ -58,8 +58,6 @@ The "Character-specific options" section contains detailed explanations of the o
 * [Emily](#emilyvariant)
 * [Evelyn](#evelyn)
 * [George](#george)
-* [Gunther](#gunther)
-* [Gus](#gus)
 * [Haley](#haley)
 * [Harvey](#harvey)
 * [Jas](#jas)
@@ -1095,6 +1093,28 @@ Choices: `"blue"`, `"orange"`, `"purple"`
 
 </details>
 
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+### Jas
+
+<details open>
+<summary> <i> Show/hide all Jas options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> JasModdedStyle </b> </summary>
+
+Choices: `"10kcats"`, `"sarahsyna"`
+
+|  |  |
+|:---:|:---:|
+| ![Jas 10kcats portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jas/Jas_Spring_Indoor.png) ![Jas 10kcats sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jas/Jas_Spring_Indoor%203.png) | ![Jas SarahSyna portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jas/Jas_Spring_Indoor%202.png) ![Jas SarahSyna sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jas/Jas_Spring_Indoor%204.png) |
+| `10kcats` | `sarahsyna` |
+
+</details>
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
