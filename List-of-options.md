@@ -1033,7 +1033,7 @@ Choices: `"vest"`, `"novest"`
 
 |  |  |
 |:---:|:---:|
-| ![Vest portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Spring_Indoor_Vest.png) | ![No vest portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Spring_Indoor_NoVest.png) |
+| ![Vest portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Spring_Indoor_Vest%202.png) | ![No vest portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Spring_Indoor_NoVest%202.png) |
 | `vest` | `novest` |
 
 </details>
@@ -1045,7 +1045,7 @@ Choices: `"blackredscarf"`, `"brownnoscarf"`
 
 |  |  |
 |:---:|:---:|
-| ![Black with red scarf](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Fall_Indoor_Rain_BlackRedScarf.png) | ![Brown with no scarf](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Fall_Indoor_Rain_BrownNoScarf.png) |
+| ![Black with red scarf](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Fall_Indoor_Rain_BlackRedScarf%202.png) | ![Brown with no scarf](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Fall_Indoor_Rain_BrownNoScarf%202.png) |
 | `blackredscarf` | `brownnoscarf` |
 
 </details>
