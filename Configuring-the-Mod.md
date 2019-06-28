@@ -16,11 +16,10 @@ If for some reason you delete, rename or corrupt the config.json file, it will b
 
 ### How to use the toggle options
 
-* All of the toggle options ("[NPC]Variant", etc) have three options: `vanilla`, `modded`, and `disable`.
+* Almost all of the toggle options ("[NPC]Variant", etc) have three options: `vanilla`, `modded`, and `disable`. (Alex, Evelyn, and George have `vanilla`, `samoan`, `hispanic`, and `disable`; Leah has `vanilla`, `native`, `butch`, and `disable`.)
   * Choosing `vanilla` will show the vanilla version of the NPC with different outfits for each season. This is equivalent to using the **Seasonal Villager Outfits** mod.
   * Choosing `modded` will show the Diverse Stardew Valley version of the NPC, with different outfits for each season. **IMPORTANT**: Some NPCs have **multiple** Diverse Stardew Valley versions; they are marked on the [List of options](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options) page as such, and you **must** review their [individual options](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options#character-specific-options) to use them correctly.
   * Choosing `disable` will turn off this mod's function entirely for the NPC. They will be in their vanilla style and default outfit all year-round. This option allows you to use other NPC mods (for example, if you prefer another mod for one character) without conflicts.
 
 ### NPC-specific options
-
-* All NPC-specific options will start with a default value selected in the **config.json**. For example, when there is a choice between two different-colored outfits, one color (usually the first alphabetically) will be the starting default. Most of these options work fine without review, if you prefer to just load the mod without spending much time setting options. Certain options *must* be reviewed before using the mod, however, and they are marked as **MUST REVIEW** on the [List of options](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options) page, so they can be easily found.
+* All NPC-specific options will start with a default value selected in the **config.json**. For example, when there is a choice between two different-colored outfits, one color (usually the first alphabetically) will be the starting default. All of these options work fine without review, if you prefer to just load the mod without spending much time setting options.
