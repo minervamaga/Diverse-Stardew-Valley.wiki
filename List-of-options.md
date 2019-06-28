@@ -1275,7 +1275,7 @@ Choices: `"lightscrubs"`, `"darkscrubs"`, `"white"`
 
 |  |  |  |
 |:---:|:---:|:---:|
-| ![lightscrubs portrait](http://via.placeholder.com/192) ![lightscrubs sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_LightScrubs%202.png) | ![darkscrubs portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_DarkScrubs.png) ![darkscrubs sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_DarkScrubs%202.png) | ![white portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_White.png) ![white sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_White%202.png) |
+| ![lightscrubs portrait](http://via.placeholder.com/192) ![lightscrubs sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_LightScrubs.png) | ![darkscrubs portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_DarkScrubs.png) ![darkscrubs sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_DarkScrubs%202.png) | ![white portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_White.png) ![white sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_White%202.png) |
 | `lightscrubs` | `darkscrubs` | `white` |
 
 </details>
@@ -1294,6 +1294,28 @@ Choices: `"overalls"`, `"apron"`
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
+
+### Pam
+
+<details open>
+<summary> <i> Show/hide all Pam options <i> </summary>
+<p>
+
+<details>
+<summary> <b> PamSummerOutfit </b> </summary>
+
+Choices: `"dress"`, `"pants"`
+
+|  |  |
+|:---:|:---:|
+| ![Dress portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Pam/Pam_Summer_Indoor_Dress%202.png) ![Dress sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Pam/Pam_Summer_Indoor_Dress.png) | ![Pants portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Pam/Pam_Summer_Indoor_Pants%202.png) ![Pants sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Pam/Pam_Summer_Indoor_Pants.png) |
+| `dress` | `pants` |
+
+</details>
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
 
 
 ***
