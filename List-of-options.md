@@ -667,7 +667,7 @@ Choices: `"indoor"`, `"outdoor"`
 
 |  |  |
 |:---:|:---:|
-| ![Vanilla indoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_FallVariant_VanillaIndoor.png) | ![Vanilla outdoor] (https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_FallVariant_VanillaOutdoor.png) |
+| ![Vanilla indoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_FallVariant_VanillaIndoor.png) | ![Vanilla outdoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_FallVariant_VanillaOutdoor.png) |
 | ![Modded indoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_Fall_Indoor.png) | ![Modded outdoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_FallVariant_ModdedOutdoor.png) |
 | `indoor` | `outdoor` |
 
