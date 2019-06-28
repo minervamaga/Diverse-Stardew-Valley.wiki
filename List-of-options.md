@@ -1228,6 +1228,27 @@ Choices: `"up"`, `"down"`
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
 
+### Marnie
+
+<details open>
+<summary> <i> Show/hide all Marnie options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> MarnieModdedStyle </b> </summary>
+
+Choices: `"sarahsyna"`, `"hugbeam"`
+
+|  |  |
+|:---:|:---:|
+| ![Sarahsyna portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Marnie/Marnie_Spring_Indoor%203.png) ![SarahSyna sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Marnie/Marnie_Spring_Indoor.png) | ![hugbeam portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Marnie/Marnie_Spring_Indoor%202.png) ![hugbeam sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Marnie/Marnie_Spring.png) |
+| `sarahsyna` | `hugbeam` |
+
+</details>
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
 
 ***
 
