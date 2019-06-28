@@ -629,7 +629,7 @@ Choices: `"black"`, `"green"`
 
 |  |  |
 |:---:|:---:|
-| ![Black hair](http://via.placeholder.com/196) ![Black hair sprite](http://via.placeholder.com/64x128) | ![Green hair](http://via.placeholder.com/196) ![Green hair sprite](http://via.placeholder.com/64x128) |
+| ![Black hair](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_HairColor_Black.png) ![Black hair sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_HairColor_BlackSprite.png) | ![Green hair](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_HairColor_Green.png) ![Green hair sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_HairColor_GreenSprite.png) |
 | `black` | `green` |
 
 </details>
@@ -642,7 +642,7 @@ Choices: `"sweatercollar"`, `"stripedknit"`
 |  |  |
 |:---:|:---:|
 | ![Vanilla sweatercollar](http://via.placeholder.com/196) | ![Vanilla stripedknit](http://via.placeholder.com/196) |
-| ![Modded sweatercollar](http://via.placeholder.com/196) | ![Modded stripedknit](http://via.placeholder.com/196) |
+| ![Modded sweatercollar](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_SpringVariant_SweaterCollar.png) | ![Modded stripedknit](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_SpringVariant_StripedKnit.png) |
 | `sweatercollar` | `stripedknit` |
 
 </details>
@@ -654,8 +654,8 @@ Choices: `"hat"`, `"nohat"`
 
 |  |  |
 |:---:|:---:|
-| ![Vanilla hat](http://via.placeholder.com/196) | ![Vanilla no hat](http://via.placeholder.com/196) |
-| ![Modded hat](http://via.placeholder.com/196) | ![Modded no hat](http://via.placeholder.com/196) |
+| ![Vanilla hat](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_Summervariant_VanillaHat.png) | ![Vanilla no hat](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_Summervariant_VanillaNoHat.png) |
+| ![Modded hat](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_Summervariant_ModdedHat.png) | ![Modded no hat](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_Summervariant_ModdedNoHat.png) |
 | `hat` | `nohat` |
 
 </details>
@@ -667,8 +667,8 @@ Choices: `"indoor"`, `"outdoor"`
 
 |  |  |
 |:---:|:---:|
-| ![Vanilla indoor](http://via.placeholder.com/196) | ![Vanilla outdoor] (http://via.placeholder.com/196) |
-| ![Modded indoor](http://via.placeholder.com/196) | ![Modded outdoor](http://via.placeholder.com/196) |
+| ![Vanilla indoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_FallVariant_VanillaIndoor.png) | ![Vanilla outdoor] (https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_FallVariant_VanillaOutdoor.png) |
+| ![Modded indoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_Fall_Indoor.png) | ![Modded outdoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_FallVariant_ModdedOutdoor.png) |
 | `indoor` | `outdoor` |
 
 </details>
@@ -691,7 +691,7 @@ Choices: `"apron"`, `"noapron"`
 
 |  |  |
 |:---:|:---:|
-| ![Apron portrait](http://via.placeholder.com/196) ![Apron sprite](http://via.placeholder.com/64x128) | ![Noapron portrait](http://via.placeholder.com/196) ![Noapron sprite](http://via.placeholder.com/64x128) |
+| ![Apron portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Clint/Clint_Fall_Indoor_Apron.png) ![Apron sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Clint/Clint_Fall_Indoor_Apron%20(2).png) | ![Noapron portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Clint/Clint_Fall_Indoor_NoApron.png) ![Noapron sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Clint/Clint_Fall_Indoor_NoApron%20(2).png) |
 | `apron` | `noapron` |
 
 </details>
@@ -699,7 +699,27 @@ Choices: `"apron"`, `"noapron"`
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
 
+### Demetrius
 
+<details open>
+<summary> <i> Show/hide all Demetrius options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> DemetriusSkinColor </b> </summary>
+
+Choices: `"black"`, `"albino"`
+
+|  |  |
+|:---:|:---:|
+| ![Black portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Demetrius/Demetrius_SkinColor_Black1.png) ![Black sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Demetrius/Demetrius_SkinColor_Black1sprite.png) | ![Albino portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Demetrius/Demetrius_SkinColor_Albino1.png) ![Albino sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Demetrius/Demetrius_SkinColor_Albino1sprite.png) |
+| `black` | `albino` |
+
+</details>
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
 
 
 ***
