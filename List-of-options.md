@@ -62,7 +62,6 @@ The "Character-specific options" section contains detailed explanations of the o
 * [Harvey](#harvey)
 * [Jas](#jas)
 * [Jodi](#jodi)
-* [Kent](#kent)
 * [Leah](#leah)
 * [Lewis](#lewis)
 * [Linus](#linus)
@@ -1162,10 +1161,75 @@ Choices: `"orange"`, `"pink"`
 
 </details>
 
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+
+### Leah
+
+<details open>
+<summary> <i> Show/hide all Leah options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> LeahSpringOutfit </b> </summary>
+
+Choices: `"dress"`, `"pants"`
+
+|  |  |  |  |
+|:---:|:---:|:---:|:---:|
+| ![Vanilla dress](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Spring_Indoor_Dress%202.png) | ![Native dress](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Spring_Indoor_Dress.png) | ![Vanilla pants](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Spring_Indoor_Pants%202.png) | ![Native pants](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Spring_Indoor_Pants.png) |
+|  | `dress` | `pants` |  |
+
+</details>
+
+<details>
+<summary> <b> LeahSummerSprite </b> </summary>
+
+Choices: `"midriff"`, `"nomidriff"`
+
+|  |  |  |  |  |  |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| ![Vanilla midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_Midriff%202.png) | ![Native midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_Midriff.png) | ![]() | ![Vanilla no midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_NoMidriff%202.png) | ![Native no midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_NoMidriff.png) | ![]() |
+| | `midriff` | | | `nomidriff` | |
+
+</details>
+
+
+<details>
+<summary> <b> LeahFallOutfit </b> </summary>
+
+Choices: `"dress"`, `"pants"`
+
+|  |  |  |  |
+|:---:|:---:|:---:|:---:|
+| ![Vanilla dress](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Fall_Indoor_Dress%202.png) | ![Native dress](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Fall_Indoor_Dress.png) | ![Vanilla pants](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Fall_Indoor_Pants%202.png) | ![Native pants](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Fall_Indoor_Pants.png) |
+| `dress` | `dress` | `pants` | `pants` |
+
+</details>
+
+<details>
+<summary> <b> LeahWinterCoatColor </b> and <b> LeahWinterCoatHood </b> </summary>
+
+Choices: `"blue"`, `"red"`
+
+Choices: `"up"`, `"down"`
+
+
+|  |  |
+|:---:|:---:|
+| ![Blue up portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Blue_Up%202.png) ![Blue up sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Blue_Up.png) | ![Blue down portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Blue_Down%202.png) ![Blue down sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Blue_Down.png) |
+| `blue, up` | `blue, down` |
+| ![Red up portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Red_Up%202.png) ![Red up sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Red_Up.png) | ![Red down portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Red_Down%202.png) ![Red down sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Red_Down.png) |
+| `red, up` | `red, down` |
+
+</details>
 
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
+
 
 ***
 
