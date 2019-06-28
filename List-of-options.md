@@ -1250,6 +1250,52 @@ Choices: `"sarahsyna"`, `"hugbeam"`
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
 
+### Maru
+
+<details open>
+<summary> <i> Show/hide all Maru options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> MaruModdedStyle </b> </summary>
+
+Choices: `"acerbicon"`, `"lavender"`, `"notsnufffie"`
+
+|  |  |  |
+|:---:|:---:|:---:|
+| ![acerbicon portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor%204.png) ![acerbicon sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor%202.png) | ![Lavender portrait](http://via.placeholder.com/192) ![Lavender sprite](http://via.placeholder.com/64x128) | ![notsnufffie portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor%203.png) ![notsnufffie sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor.png) |
+| `acerbicon` | `lavender` | `notsnufffie` |
+
+</details>
+<details>
+<summary> <b> MaruHospitalVariant </b> </summary>
+
+Choices: `"lightscrubs"`, `"darkscrubs"`, `"white"`
+
+|  |  |  |
+|:---:|:---:|:---:|
+| ![lightscrubs portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_LightScrubs.png) ![lightscrubs sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_LightScrubs%202.png) | ![darkscrubs portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_DarkScrubs.png) ![darkscrubs sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_DarkScrubs%202.png) | ![white portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_White.png) ![white sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_White%202.png) |
+| `lightscrubs` | `darkscrubs` | `white` |
+
+</details>
+
+<details>
+<summary> <b> MaruSpringOutfit </b> </summary>
+
+Choices: `"overalls"`, `"apron"`
+
+|  |  |
+|:---:|:---:|
+| ![Overalls portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Spring/Maru_Spring_Indoor_Overalls%203.png) ![Overalls sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Spring/Maru_Spring_Indoor_Overalls%206.png) | ![Apron portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Spring/Maru_Spring_Indoor_Apron%203.png) ![Apron sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Spring/Maru_Spring_Indoor_Apron%206.png) |
+| `overalls` | `apron` |
+
+</details>
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+
 ***
 
 Options templates:
