@@ -770,6 +770,72 @@ Choices: `"vest"`, `"novest"`
 </details>
 
 
+### Emily
+
+<details open>
+<summary> <i> Show/hide all Emily options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> EmilySpringShirt </b> </summary>
+
+Choices: `"sleeves"`, `"nosleeves"`
+
+|  |  |
+|:---:|:---:|
+| ![Vanilla sleeves](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_SpringOutfit_VanillaSleeves.png) | ![Vanilla nosleeves](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_SpringOutfit_VanillaNoSleeves.png) |
+| ![Modded sleeves](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_SpringOutfit_ModdedSleeves.png) | ![Modded nosleeves](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_SpringOutfit_ModdedNoSleeves.png) |
+| `sleeves` | `nosleeves` |
+
+</details>
+
+<details>
+<summary> <b> EmilySpringRainJacket </b> </summary>
+
+Choices: `"pink"`, `"yellow"`
+
+|  |  |
+|:---:|:---:|
+| ![Vanilla pink](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_SpringRain_VanillaPink.png) | ![Vanilla yellow](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_SpringRain_VanillaYellow.png) |
+| ![Modded pink](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_SpringRain_ModdedPink.png) | ![Modded yellow](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_SpringRain_ModdedYellow.png) |
+| `pink` | `yellow` |
+
+</details>
+
+<details>
+<summary> <b> EmilyWinterOutfit </b> </summary>
+
+Choices: `"dress"`, `"shirt"`
+
+|  |  |
+|:---:|:---:|
+| ![Vanilla dress](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_Winter_Dress_NoHat_NoScarf%20(2).png) | ![Vanilla shirt](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_WinterOutfit_VanillaShirt.png) |
+| ![Modded dress](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_Winter_Dress_NoHat_NoScarf.png) | ![Modded shirt](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_WinterOutfit_ModdedShirt.png) |
+| `dress` | `shirt` |
+
+</details>
+
+<details>
+<summary> <b> EmilyWinterHat </b> </summary>
+
+Choices: `"hat"`, `"nohat"`
+
+<b> EmilyWinterScarf </b>
+
+Choices: `"scarf"`, "noscarf"`
+
+|  |  |
+|:---:|:---:|
+| ![Hat scarf](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_Winter_Dress_Hat_Scarf.png) | ![Nohat scarf](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_Winter_Dress_NoHat_Scarf.png) |
+| `hat, scarf` | `nohat, scarf` |
+| ![Hat noscarf](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_Winter_Dress_Hat_NoScarf.png) | ![](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_Winter_Dress_NoHat_NoScarf.png) |
+| `hat, noscarf` | `nohat, noscarf` |
+
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
 
 ***
 
