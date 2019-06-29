@@ -1,3 +1,8 @@
+> **NOTE:** This page is currently under construction! Please refer to the README in the Nexus download for a full and complete list of options.
+
+
+***
+ 
 
 ## List of CONFIG.JSON options for this mod
 
