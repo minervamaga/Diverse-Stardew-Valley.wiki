@@ -1,4 +1,4 @@
-Team members with links to Nexus, etc
+Check out the work of some of our team members!
 
 [minervamaga](https://www.nexusmods.com/users/51777556)
 
