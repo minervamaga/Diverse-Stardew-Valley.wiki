@@ -1,6 +1,7 @@
 ## Welcome to Seasonal Outfits for Diverse Stardew Valley!
 
 ![SODSV Banner image](https://media.discordapp.net/attachments/494683272627093516/553271948558336003/SODSV_banner.png?width=1005&height=538)
+**Diverse Stardew Valley** edits the villagers of Pelican Town to add ethnic, cultural, gender identity and body type diversity. The mod includes a full set of seasonal outfits for every character, and the ability to choose between DSV and vanilla variants — or disable parts of the mod entirely to use other NPC mods instead.
 
 This mod combines the **Seasonal Villager Outfits**, created by Tanpoponoko, ParadigmNomad and a large community of artists, with the ongoing **Diverse Stardew Valley** project, created by notsnufffie, and continued by a large community of artists of its own. The seasonal variant outfits, portraits and sprites for this content pack were created in large part by tenthousandcats, Airyn, leilacrystal, brontitall, and hugbeam; a full list of artist credits is included in the download. The Content Patcher coding and Github hosting has been done by minervamaga and cel10e.
 
