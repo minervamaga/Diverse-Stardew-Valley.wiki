@@ -1,16 +1,16 @@
 Team members with links to Nexus, etc
 
-minervamaga
+[minervamaga](https://www.nexusmods.com/users/51777556)
 
-cel10e
+[cel10e](https://www.nexusmods.com/users/26223429)
 
-paradigmnomad
+[paradigmnomad](https://www.nexusmods.com/stardewvalley/users/26612284)
 
-tenthousandcats
+[tenthousandcats](https://www.nexusmods.com/stardewvalley/users/50579086)
 
-lavenderlight
+[lavenderlight](https://www.nexusmods.com/stardewvalley/users/9156323)
 
-chefrude
+[chefrude](https://www.nexusmods.com/stardewvalley/users/31393530)
 
 desertdove
 
