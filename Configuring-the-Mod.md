@@ -1,6 +1,8 @@
 ## Using the CONFIG.JSON file
 
-To configure the options included in this mod, open the **config.json** file from the mod folder with a text editor on your computer (TextEdit on Mac, Notepad/Notepad++ on Windows, or any code-editing application will work). You will see a long list of options formatted like:
+To configure the options included in this mod, open the **example-config.json** file from the mod folder with a text editor on your computer (TextEdit on Mac, Notepad/Notepad++ on Windows, or any code-editing application will work). If this is your first time using the mod, rename the file to **config.json**.
+
+In the file, you will see a long list of options formatted like:
 
 `"AbigailVariant": "vanilla",`
 
