@@ -329,7 +329,7 @@ Choices: `"vanilla", "native", "butch, "disable"`
 
 | | | |
 |:-----:|:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Leah_Variant_Vanilla.png)| ![Native Am. portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Leah_variant_Modded.png) | ![Butch portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Leah_Variant_Vanilla.png)| ![Native Am. portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Leah_variant_Modded.png) | ![Butch portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Leah_Variant_Butch.png) |
 | `vanilla` | `native` | `butch` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -428,7 +428,7 @@ Choices: `"vanilla", "modded", "disable"`
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Pierre_Variant_Vanilla.png)| ![Modded portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Pierre_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Pierre_Variant_Modded.png) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -470,7 +470,7 @@ Choices: `"vanilla", "modded", "disable"`
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Sandy_Variant_Vanilla.png)| ![Modded portrait](https://via.placeholder.com/192) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Sandy_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Sandy_Variant_Modded.png) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -538,10 +538,10 @@ Choices: `"vanilla", "modded", "disable"`
 
 Choices: `"vanilla", "modded", "disable"`
 
-| | |
-|:-----:|:-----:|
-| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
-| `vanilla` | `modded` |
+| |
+|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Wizard_Variant_Vanilla.png) ![Vanilla sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Wizard_Variant_VanillaS.png) |
+| `vanilla` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
@@ -605,8 +605,8 @@ Choices: `"vanilla"`, `"plussize"`
 
 |  |  |
 |:---:|:---:|
-| ![Vanilla-size vanilla portrait](http://via.placeholder.com/196) | ![Plus-size vanilla portrait](http://via.placeholder.com/196) |
-| ![Vanilla-size modded portrait](http://via.placeholder.com/196) | ![Plus-size modded portrait](http://via.placeholder.com/196) |
+| ![Vanilla-size vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Abigail/Abigail_Vanilla_VanillaSize.png) ![Sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Abigail/Abigail_Vanilla_VanillaSizeS.png) | ![Plus-size vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Abigail/Abigail_Vanilla_PlusSize.png) ![Sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Abigail/Abigail_Vanilla_PlusSizeS.png) |
+| ![Vanilla-size modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Abigail/Abigail_Modded_VanillaSize.png) ![Sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Abigail/Abigail_Modded_VanillaSizeS.png) | ![Plus-size modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Abigail/Abigail_Modded_PlusSize.png) ![Sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Abigail/Abigail_Modded_PlusSizeS.png) |
 | `vanilla` | `plussize` |
 
 </details>
@@ -1269,7 +1269,7 @@ Choices: `"acerbicon"`, `"lavender"`, `"notsnufffie"`
 
 |  |  |  |
 |:---:|:---:|:---:|
-| ![acerbicon portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor%204.png) ![acerbicon sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor%202.png) | ![Lavender portrait](http://via.placeholder.com/192) ![Lavender sprite](http://via.placeholder.com/64x128) | ![notsnufffie portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor%203.png) ![notsnufffie sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor.png) |
+| ![acerbicon portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor%204.png) ![acerbicon sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor%202.png) | ![Lavender portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Maru/Maru_Fall_Indoor.png) ![Lavender sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Maru/Maru_Fall_Indoor.pngS) | ![notsnufffie portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor%203.png) ![notsnufffie sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor.png) |
 | `acerbicon` | `lavender` | `notsnufffie` |
 
 </details>
