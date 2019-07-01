@@ -48,6 +48,7 @@ The "Character-specific options" section contains detailed explanations of the o
 * [Shane](#shanevariant)
 * [Vincent](#vincentvariant)
 * [Willy](#willyvariant)
+* [Wizard](#wizardvariant)
 
 </details>
 
@@ -80,7 +81,7 @@ The "Character-specific options" section contains detailed explanations of the o
 * [Shane](#shane)
 * [Vincent](#vincent)
 * [Willy](#willy)
-* [Wizard](#wizard)
+
 
 </details>
 
@@ -536,7 +537,7 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
-Choices: `"vanilla", "modded", "disable"`
+Choices: `"vanilla", "disable"`
 
 | |
 |:-----:|
@@ -1194,7 +1195,7 @@ Choices: `"midriff"`, `"nomidriff"`
 
 |  |  |  |  |  |  |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| ![Vanilla midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_Midriff%202.png) | ![Native midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_Midriff.png) | ![]() | ![Vanilla no midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_NoMidriff%202.png) | ![Native no midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_NoMidriff.png) | ![]() |
+| ![Vanilla midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_Midriff%202.png) | ![Native midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_Midriff.png) | ![Butch midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Leah/Leah_Summer_Indoor_Midriff.png) | ![Vanilla no midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_NoMidriff%202.png) | ![Native no midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_NoMidriff.png) | ![Butch no midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Leah/Leah_Summer_Indoor_NoMidriff.png) |
 | | `midriff` | | | `nomidriff` | |
 
 </details>
