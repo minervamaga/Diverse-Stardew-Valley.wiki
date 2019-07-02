@@ -1506,6 +1506,71 @@ Choices: `"jacket"`, `"nojacket"`
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
 
+### Shane
+
+<details open>
+<summary> <i> Show/hide all Shane options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> ShaneModdedStyle </b> </summary>
+
+Choices: `"hugbeam"`, `"sarahsyna"`
+
+|  |  |
+|:---:|:---:|
+| ![Hugbeam portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor%203.png) ![Hugbeam sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor.png) | ![SarahSyna portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor%204.png) ![SarahSyna sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor%202.png) |
+| `hugbeam` | `SarahSyna` |
+
+</details>
+
+<details>
+<summary> <b> ShaneSelfCare </b> </summary>
+
+Choices: `"neat"`, `"messy"`, `"dynamic"`
+
+Description: Chooses how much care Shane takes in his appearance. 
+* `'neat'` Shane wears a variety of tidy outfits; 
+* `'messy'` Shane mostly wears his worn-out Joja hoodie; and
+* `'dynamic'` Shane changes from his 'messy' appearance to his 'neat' appearance over time depending on story events. 
+
+> (To read a spoiler about when the `dynamic` change takes place, paste the following text into https://rot13.com: `Vs gur 'qlanzvp' bcgvba vf fryrpgrq, gur qnl nsgre Funar pbzrf gb lbhe snezubhfr va gur zbeavat nsgre uvf fvk-urneg pyvss rirag, ur jvyy fgneg hfvat uvf 'arng' bhgsvgf vafgrnq bs uvf 'zrffl' bhgsvgf.`)
+
+
+|  |  | 
+|:---:|:---:|
+| ![Neat summer rain portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor_Rain%202.png) ![Neat sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor_Rain%204.png) | ![Messy summer rain portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor_Rain.png) ![Messy sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor_Rain%203.png) |
+| ![Neat winter portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Winter_Indoor%202.png) ![Neat sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Winter_Indoor%204.png) | ![Messy winter portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Winter_Indoor.png) ![Messy sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Winter_Indoor%203.png) |
+| `neat` | `messy` |
+
+</details>
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
+### Willy
+
+<details open>
+<summary> <i> Show/hide all Willy options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> WillyWinterHat </b> </summary>
+
+Choices: `"cap"`, `"beanie"`
+
+|  |  |
+|:---:|:---:|
+| ![Cap portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Willy/Willy_Winter_Cap%202.png) ![Cap sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Willy/Willy_Winter_Cap.png) | ![Beanie portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Willy/Willy_Winter_Beanie%202.png) ![Beanie sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Willy/Willy_Winter_Beanie.png) |
+| `cap` | `beanie` |
+
+</details>
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
 
 ***
 
