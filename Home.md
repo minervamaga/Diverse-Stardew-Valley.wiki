@@ -13,3 +13,7 @@ This mod requires the **SMAPI** modding framework; if you have not installed SMA
 This mod also requires Content Patcher, a mod framework that allows sprites and portraits to be changed in-game without actually replacing game files; be sure to [download Content Patcher from Nexus](https://www.nexusmods.com/stardewvalley/mods/1915) and install it before using this mod.
 If those two dependency mods are installed, then download the file for this mod, extract it, and move it to the /Mods folder in your game files to install it. Open the pre-made **config.json** file, which will allow you to set options to see the version of each character that you prefer.  If you accidentally delete the config, SMAPI will generate a new one on the next launch.
 To uninstall the mod, simply move it out of the /Mods folder in your game files.
+
+## Suggestions and Joining the Team
+
+Anyone is welcome to join our [discord server](https://discord.gg/N9FqKZg)!  Please introduce yourself, I promise we don't bite.  For anyone who just wants to leave a suggestion, please leave it via the [issues](https://github.com/minervamaga/SVO-for-DSV/issues) page.  Our current goal is to have all of the characters have a diverse option, but we need some ideas for the remaining ones.
