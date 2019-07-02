@@ -73,13 +73,11 @@ The "Character-specific options" section contains detailed explanations of the o
 * [Maru](#maru)
 * [Pam](#pam)
 * [Penny](#penny)
-* [Pierre](#pierre)
 * [Robin](#robin)
 * [Sam](#sam)
 * [Sandy](#sandy)
 * [Sebastian](#sebastian)
 * [Shane](#shane)
-* [Vincent](#vincent)
 * [Willy](#willy)
 
 
@@ -1321,6 +1319,43 @@ Choices: `"dress"`, `"pants"`
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
+
+
+### Penny
+
+<details open>
+<summary> <i> Show/hide all Penny options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> PennySummerHat </b> </summary>
+
+Choices: `"hat"`, `"nohat"`
+
+|  |  |
+|:---:|:---:|
+| ![Hat portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Penny/Penny_Summer_Indoor_Hat.png) | ![No hat portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Penny/Penny_Summer_Indoor_NoHat.png) |
+| `hat` | `nohat` |
+
+</details>
+
+<details>
+<summary> <b> PennyFallHat </b> </summary>
+
+Choices: `"hat"`, `"nohat"`
+
+|  |  |
+|:---:|:---:|
+| ![Hat portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Penny/Penny_Fall_Indoor_Hat.png) | ![No hat portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Penny/Penny_Fall_Indoor_NoHat.png) |
+| `hat` | `nohat` |
+
+</details>
+
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
 
 
 
