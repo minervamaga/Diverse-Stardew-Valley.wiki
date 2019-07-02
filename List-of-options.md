@@ -1448,6 +1448,64 @@ Choices: `"side"`, `"front"`
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
 
+### Sebastian
+
+<details open>
+<summary> <i> Show/hide all NPC options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> SebastianHairColor </b> </summary>
+
+Choices: `"black"`, `"purple"`
+
+|  |  |
+|:---:|:---:|
+| ![Black hair portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Spring_Indoor.png) ![Black hair sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Spring_Indoor%203.png) | ![Purple hair portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Spring_Indoor%202.png) ![Purple hair sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Spring_Indoor%204.png) |
+| `black` | `purple` |
+
+</details>
+
+<details>
+<summary> <b> SebastianSpringAltHoodie </b> </summary>
+
+Choices: `"true"`, `"false"`
+
+|  |  |
+|:---:|:---:|
+| ![Alt hoodie portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Spring_Indoor_Alt.png) | ![Regular hoodie portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Spring_Indoor%205.png) |
+| `true` | `false` |
+
+</details>
+
+<details>
+<summary> <b> SebastianSummerPonytail </b> </summary>
+
+Choices: `"true"`, `"false"`
+
+|  |  |
+|:---:|:---:|
+| ![Ponytail portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Summer_Indoor_Ponytail.png) | ![No ponytail portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Summer_Indoor.png) |
+| `true` | `false` |
+
+</details>
+
+<details>
+<summary> <b> SebastianWinterOutfit </b> </summary>
+
+Choices: `"jacket"`, `"nojacket"`
+
+|  |  |
+|:---:|:---:|
+| ![Jacket portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Winter_Indoor_Jacket.png) | ![No jacket portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Winter_Indoor_NoJacket.png) |
+| `jacket` | `nojacket` |
+
+</details>
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
 
 ***
 
