@@ -1426,6 +1426,27 @@ Choices: `"true"`, `"false"`
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
 
+### Sandy
+
+<details open>
+<summary> <i> Show/hide all Sandy options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> SandyVanillaFacing </b> </summary>
+
+Choices: `"side"`, `"front"`
+
+|  |  |
+|:---:|:---:|
+| ![Side facing portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sandy/Sandy_Fall%204.png) | ![Front facing portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sandy/Sandy_Fall%202.png) |
+| `side` | `front` |
+
+</details>
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
 
 
 ***
