@@ -1379,6 +1379,53 @@ Choices: `"down"`, `"up"`
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
 
+### Sam
+
+<details open>
+<summary> <i> Show/hide all Sam options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> SamSkinColor </b> </summary>
+
+Choices: `"lighter"`, `"darker"`
+
+|  |  |
+|:---:|:---:|
+| ![Lighter portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sam/Sam_Fall_Indoor.png) | ![Darker portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sam/Sam_Fall_Indoor%202.png) |
+| `lighter` | `darker` |
+
+</details>
+
+<details>
+<summary> <b> SamSummerRainJacket </b> </summary>
+
+Choices: `"lightred"`, `"darkred"`
+
+|  |  |
+|:---:|:---:|
+| ![Light red portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sam/Sam_Summer_Indoor_Rain_LightRed.png) | ![Dark red portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sam/Sam_Summer_Indoor_Rain_DarkRed.png) |
+| `lightred` | `darkred` |
+
+</details>
+
+<details>
+<summary> <b> SamWinterAltHat </b> </summary>
+
+Choices: `"true"`, `"false"`
+
+|  |  |
+|:---:|:---:|
+| ![Alt hat portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sam/Sam_Winter_Outdoor_AltHat%203.png) | ![Regular hat portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sam/Sam_Winter_Outdoor%206.png) |
+| `true` | `false` |
+
+</details>
+
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
+
 
 
 ***
