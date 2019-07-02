@@ -1356,6 +1356,28 @@ Choices: `"hat"`, `"nohat"`
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
 
+### Robin
+
+<details open>
+<summary> <i> Show/hide all Robin options <i> </summary>
+<p>
+
+
+<details>
+<summary> <b> RobinSpringHairstyle </b> </summary>
+
+Choices: `"down"`, `"up"`
+
+|  |  |
+|:---:|:---:|
+| ![Vanilla down portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Robin/Robin_Spring_Indoor_Rain_Down%203.png) | ![Vanilla up portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Robin/Robin_Spring_Indoor_Rain_Up%203.png) |
+| ![Modded down portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Robin/Robin_Spring_Indoor_Rain_Down%204.png) | ![Modded up portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Robin/Robin_Spring_Indoor_Rain_Up%204.png) |
+| `down` | `up` |
+
+</details>
+
+[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+</details>
 
 
 
