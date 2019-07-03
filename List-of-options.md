@@ -93,6 +93,8 @@ The "Character-specific options" section contains detailed explanations of the o
 <details>
 <summary> Show options and preview</summary>
 
+The Diverse Stardew Valley version of Abigail was created by **notsnufffie**. Abigail is mixed Chinese-Filipino; her mother Caroline is Filipino, and her father Pierre is Chinese.
+
 Choices: `"vanilla", "modded", "disable"`
 
 | | |
@@ -106,6 +108,8 @@ Choices: `"vanilla", "modded", "disable"`
 #### AlexVariant
 <details>
 <summary> Show options and preview</summary>
+
+Alex has two Diverse Stardew Valley variants, along with his grandparents, George and Evelyn. The Samoan version of Alex was created by **notsnufffie**; the Hispanic version was created by **Lavender**.
 
 Choices: `"vanilla", "samoan", "hispanic", "disable"`
 
@@ -121,6 +125,8 @@ Choices: `"vanilla", "samoan", "hispanic", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
+The Diverse Stardew Valley version of Caroline was created by **notsnufffie**. Caroline is of Filipino descent.
+
 Choices: `"vanilla", "modded", "disable"`
 
 | | |
@@ -134,6 +140,8 @@ Choices: `"vanilla", "modded", "disable"`
 #### ClintVariant
 <details>
 <summary> Show options and preview</summary>
+
+Clint does not currently have a Diverse Stardew Valley variant.
 
 Choices: `"vanilla", "disable"`
 
@@ -149,6 +157,8 @@ Choices: `"vanilla", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
+The Diverse Stardew Valley version of Demetrius was created by **notsnufffie**. Demetrius is redesigned with a darker skintone and curly black hair. 
+
 Choices: `"vanilla", "modded", "disable"`
 
 | | |
@@ -162,6 +172,8 @@ Choices: `"vanilla", "modded", "disable"`
 #### ElliottVariant
 <details>
 <summary> Show options and preview</summary>
+
+The Diverse Stardew Valley version of Elliott was created by **notsnufffie**. Elliott is black with long, cuffed dreadlocks and an ear piercing.
 
 Choices: `"vanilla", "modded", "disable"`
 
@@ -177,6 +189,8 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
+The Diverse Stardew Valley variant of Emily was created by **notsnufffie** and **Acerbicon**. Emily is black, along with her sister Haley; she has natural black hair dyed blue.
+
 Choices: `"vanilla", "modded", "disable"`
 
 | | |
@@ -190,6 +204,8 @@ Choices: `"vanilla", "modded", "disable"`
 #### EvelynVariant
 <details>
 <summary> Show options and preview</summary>
+
+Evelyn has two Diverse Stardew Valley variants, along with her husband George and grandson Alex. The Samoan version of Evelyn was created by **Juelsy**; the Hispanic version was created by **Airyn**.
 
 Choices: `"vanilla", "samoan", "hispanic", "disable"`
 
@@ -206,6 +222,8 @@ Choices: `"vanilla", "samoan", "hispanic", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
+George has two Diverse Stardew Valley variants, along with his wife Evelyn and grandson Alex. The Samoan version of George previewed here was created by **tenthousandcats**, and another variant available in the options below was created by **Juelsy**; the Hispanic version was created by **Airyn**.
+
 Choices: `"vanilla", "samoan", "hispanic", "disable"`
 
 | | | |
@@ -221,6 +239,8 @@ Choices: `"vanilla", "samoan", "hispanic", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
+The Diverse Stardew Valley version of Gunther was created by **Airyn**; Gunther is of Afghani descent.
+
 Choices: `"vanilla", "modded", "disable"`
 
 | | |
@@ -235,6 +255,8 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
+The Diverse Stardew Valley version of Gus was created by **Airyn**; Gus is of Turkish descent.
+
 Choices: `"vanilla", "modded", "disable"`
 
 | | |
@@ -248,6 +270,8 @@ Choices: `"vanilla", "modded", "disable"`
 #### HaleyVariant
 <details>
 <summary> Show options and preview</summary>
+
+The Diverse Stardew Valley variant of Haley was created by **notsnufffie**. Haley is black, along with her sister Emily.
 
 Choices: `"vanilla", "modded", "disable"`
 
@@ -265,6 +289,8 @@ Choices: `"vanilla", "modded", "disable"`
 
 Choices: `"vanilla", "modded", "disable"`
 
+The Diverse Stardew Valley version of Harvey was created by **notsnufffie**, with variants by **Acerbicon** (see Harvey's options below). Harvey is Punjabi and Sikh.
+
 | | |
 |:-----:|:-----:|
 | ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Harvey_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Harvey_Variant_Modded.png) |
@@ -276,6 +302,8 @@ Choices: `"vanilla", "modded", "disable"`
 #### JasVariant
 <details>
 <summary> Show options and preview</summary>
+
+The Diverse Stardew Valley variant of Jas previewed here was created by **tenthousandcats**; another variant by **SarahSyna** is available in the options section below. Jas is Afro-Hispanic and lives with her aunt Marnie and cousin Shane, who are both Hispanic.
 
 Choices: `"vanilla", "modded", "disable"`
 
@@ -291,6 +319,8 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
+The Diverse Stardew Valley variant of Jodi was created by **HopefulFox**. Jodi is Middle Eastern and wears a hijab. A darker-skinned variant created by **tenthousandcats** is available in Jodi's options below.
+
 Choices: `"vanilla", "modded", "disable"`
 
 | | |
@@ -304,6 +334,8 @@ Choices: `"vanilla", "modded", "disable"`
 #### KentVariant
 <details>
 <summary> Show options and preview</summary>
+
+The Diverse Stardew Valley version of Kent was created by **SarahSyna**. Kent wears a hearing aid and has a prosthetic leg. 
 
 Choices: `"vanilla", "modded", "disable"`
 
@@ -319,6 +351,8 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
+Leah has two variants in Diverse Stardew Valley. The Native American version of Leah was created by **notsnufffie**; the darker-skinned butch version of Leah was created by **rubyquester** and **Lavender**.
+
 Choices: `"vanilla", "native", "butch, "disable"`
 
 | | | |
@@ -332,6 +366,8 @@ Choices: `"vanilla", "native", "butch, "disable"`
 #### LewisVariant
 <details>
 <summary> Show options and preview</summary>
+
+The Diverse Stardew Valley version of Lewis was created by **HanNimble**; Lewis is black.
 
 Choices: `"vanilla", "modded", "disable"`
 
@@ -347,6 +383,8 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
+Linus does not currently have a Diverse Stardew Valley variant.
+
 Choices: `"vanilla", "disable"`
 
 | |
@@ -360,6 +398,8 @@ Choices: `"vanilla", "disable"`
 #### MarnieVariant
 <details>
 <summary> Show options and preview</summary>
+
+The Diverse Stardew Valley version of Marnie is Hispanic, along with her nephew Shane; her niece Jas is Afro-Hispanic. The variant previewed here was created by **hugbeam**; another variant by **SarahSyna** is available in Marnie's options section below.
 
 Choices: `"vanilla", "modded", "disable"`
 
@@ -375,6 +415,8 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
+The Diverse Stardew Valley version of Maru is mixed-race black. The variant previewed here was created by **Acerbicon**; two other variants by **notsnufffie** and **Lavender** are available in Maru's options section below.
+
 Choices: `"vanilla", "modded", "disable"`
 
 | | |
@@ -389,7 +431,10 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
+Pam does not currently have a Diverse Stardew Valley variant.
+
 Choices: `"vanilla", "disable"`
+
 
 | |
 |:-----:|
@@ -402,6 +447,8 @@ Choices: `"vanilla", "disable"`
 #### PennyVariant
 <details>
 <summary> Show options and preview</summary>
+
+The Diverse Stardew Valley version of Penny was created by **notsnufffie**. Penny is a transgender woman.
 
 Choices: `"vanilla", "modded", "disable"`
 
@@ -418,6 +465,8 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
+The Diverse Stardew Valley version of Pierre was created by **tenthousandcats**; Pierre is Chinese.
+
 Choices: `"vanilla", "modded", "disable"`
 
 | | |
@@ -431,6 +480,8 @@ Choices: `"vanilla", "modded", "disable"`
 #### RobinVariant
 <details>
 <summary> Show options and preview</summary>
+
+The Diverse Stardew Valley version of Robin was created by **notsnufffie**. Robin is Vietnamese along with her son Sebastian.
 
 Choices: `"vanilla", "modded", "disable"`
 
@@ -446,6 +497,8 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
+The Diverse Stardew Valley version of Sam previewed here was created by **JadeJackalope**; a dark-skinned variant to match his mother Jodi was created by **HopefulFox** and is available in Sam's options below. Sam is a transgender man.
+
 Choices: `"vanilla", "modded", "disable"`
 
 | | |
@@ -459,6 +512,8 @@ Choices: `"vanilla", "modded", "disable"`
 #### SandyVariant
 <details>
 <summary> Show options and preview</summary>
+
+The Diverse Stardew Valley version of Sandy was created by **Lavender**. Sandy is from India and wears a hijab.
 
 Choices: `"vanilla", "modded", "disable"`
 
@@ -474,6 +529,8 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
+The Diverse Stardew Valley version of Sebastian previewed here was created by **notsnufffie**. A black-haired variant by **tenthousandcats** is available in Sebastian's options section below. Sebastian is Vietnamese along with his mother Robin.
+
 Choices: `"vanilla", "modded", "disable"`
 
 | | |
@@ -487,6 +544,8 @@ Choices: `"vanilla", "modded", "disable"`
 #### ShaneVariant
 <details>
 <summary> Show options and preview</summary>
+
+The Diverse Stardew Valley version of Shane is Hispanic, along with his aunt Marnie; his cousin Jas is Afro-Hispanic. The variant of Shane previewed here was created by **hugbeam**; another variant by **SarahSyna** is available in Shane's options section below.
 
 Choices: `"vanilla", "modded", "disable"`
 
@@ -502,6 +561,8 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
+The Diverse Stardew Valley version of Vincent is Middle Eastern, along with his mother Jodi and brother Sam, and was created by **tenthousandcats**.
+
 Choices: `"vanilla", "modded", "disable"`
 
 | | |
@@ -516,6 +577,8 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
+The Diverse Stardew Valley version of Willy was created by **Wererat2000**. Willy has a prosthetic leg and arm.
+
 Choices: `"vanilla", "modded", "disable"`
 
 | | |
@@ -529,6 +592,8 @@ Choices: `"vanilla", "modded", "disable"`
 #### WizardVariant
 <details>
 <summary> Show options and preview</summary>
+
+The Wizard does not currently have a Diverse Stardew Valley variant.
 
 Choices: `"vanilla", "disable"`
 
