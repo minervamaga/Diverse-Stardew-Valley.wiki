@@ -634,6 +634,8 @@ Choices: `"true", "false"`
 <details>
 <summary> <b> AbigailSpringJacketColor </b> </summary>
 
+Description: Changes the color of Abigail’s spring jacket in sunny weather between red and blue.
+
 Choices: `"blue"`, `"red"`
 
 |  |  |
@@ -646,7 +648,11 @@ Choices: `"blue"`, `"red"`
 <details>
 <summary> <b> AbigailRainHat </b> </summary>
 
+Description: Chooses whether Abigail wears hats in rainy weather or not.
+
 Choices: `"hat"`, `"nohat"`
+
+Note: The modded version of Abigail is displayed here for reference, but the choice appears for both versions.
 
 |  |  |   |
 |:---:|:---:|:---:|
@@ -659,6 +665,8 @@ Choices: `"hat"`, `"nohat"`
 
 <details>
 <summary> <b> AbigailBodyType </b> </summary>
+
+Description: Chooses between vanilla and plus-size body type for Abigail.
 
 Choices: `"vanilla"`, `"plussize"`
 
@@ -684,6 +692,8 @@ Choices: `"vanilla"`, `"plussize"`
 <details>
 <summary> <b> CarolineHairColor </b> </summary>
 
+Description: Selects either black or green hair for modded Caroline.
+
 Choices: `"black"`, `"green"`
 
 |  |  |
@@ -695,6 +705,8 @@ Choices: `"black"`, `"green"`
 
 <details>
 <summary> <b> CarolineSpringVariant </b> </summary>
+
+Description: Changes Caroline’s outfit in spring.
 
 Choices: `"sweatercollar"`, `"stripedknit"`
 
@@ -709,6 +721,8 @@ Choices: `"sweatercollar"`, `"stripedknit"`
 <details>
 <summary> <b> CarolineSummerVariant </b> </summary>
 
+Description: Choose whether Caroline wears a hat in summer.
+
 Choices: `"hat"`, `"nohat"`
 
 |  |  |
@@ -721,6 +735,8 @@ Choices: `"hat"`, `"nohat"`
 
 <details>
 <summary> <b> CarolineFallVariant </b> </summary>
+
+Description: Choose what outfit Caroline wears in fall: ‘indoor’ for a red shirt and necklace, ‘outdoor’ for a brown jacket.
 
 Choices: `"indoor"`, `"outdoor"`
 
@@ -746,6 +762,8 @@ Choices: `"indoor"`, `"outdoor"`
 <details>
 <summary> <b> ClintStyle </b> </summary>
 
+Description: Changes whether Clint wears an apron or not for all seasons.
+
 Choices: `"apron"`, `"noapron"`
 
 |  |  |
@@ -767,6 +785,8 @@ Choices: `"apron"`, `"noapron"`
 
 <details>
 <summary> <b> DemetriusSkinColor </b> </summary>
+
+Description: Selects the skin tone of modded Demetrius between black and albino.
 
 Choices: `"black"`, `"albino"`
 
@@ -802,6 +822,8 @@ Choices: `"side"`, `"front"`
 <details>
 <summary> <b> ElliottSummerVariant </b> </summary>
 
+Description: Changes whether Elliott wears suspenders or not with his summer outfit.
+
 Choices: `"suspenders"`, `"nosuspenders"`
 
 |  |  |
@@ -813,6 +835,8 @@ Choices: `"suspenders"`, `"nosuspenders"`
 
 <details>
 <summary> <b> ElliottSummerRainVariant </b> </summary>
+
+Description: Chooses whether Elliott wears a vest or not over his shirt in summer rainy weather.
 
 Choices: `"vest"`, `"novest"`
 
@@ -839,6 +863,8 @@ Choices: `"vest"`, `"novest"`
 <details>
 <summary> <b> EmilySpringShirt </b> </summary>
 
+Description: Changes whether Emily’s spring shirt is sleeveless or not.
+
 Choices: `"sleeves"`, `"nosleeves"`
 
 |  |  |
@@ -854,6 +880,8 @@ Choices: `"sleeves"`, `"nosleeves"`
 
 Choices: `"pink"`, `"yellow"`
 
+Description: Chooses the color of Emily’s rain jacket in spring.
+
 |  |  |
 |:---:|:---:|
 | ![Vanilla pink](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_SpringRain_VanillaPink.png) | ![Vanilla yellow](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_SpringRain_VanillaYellow.png) |
@@ -864,6 +892,8 @@ Choices: `"pink"`, `"yellow"`
 
 <details>
 <summary> <b> EmilyWinterOutfit </b> </summary>
+
+Description: Chooses whether Emily wears a dress blouse or a collared shirt in her winter portrait.
 
 Choices: `"dress"`, `"shirt"`
 
@@ -878,9 +908,15 @@ Choices: `"dress"`, `"shirt"`
 <details>
 <summary> <b> EmilyWinterHat </b> and <b> EmilyWinterScarf </b> </summary>
 
+Description: Chooses whether Emily wears a hat or not in winter snowy weather.
+
 Choices: `"hat"`, `"nohat"`
 
+Description: Chooses whether Emily wears a scarf or not in winter snowy weather.
+
 Choices: `"scarf"`, `"noscarf"`
+
+Note: The modded version of Emily wearing the "dress" outfit is shown here for reference, but these choices apply to the vanilla version and shirt outfit as well.
 
 |  |  |
 |:---:|:---:|
@@ -904,6 +940,8 @@ Choices: `"scarf"`, `"noscarf"`
 <details>
 <summary> <b> EvelynSpringOutfit </b> </summary>
 
+Description: Chooses between a green and pink outfit for Evelyn in spring. Only the Samoan variant of Evelyn is affected by this choice.
+
 Choices: `"green"`, `"pink"`
 
 |  |  |
@@ -917,6 +955,8 @@ Choices: `"green"`, `"pink"`
 <details>
 <summary> <b> EvelynSummerOutfit </b> </summary>
 
+Description: Chooses between a blue and pink outfit for Evelyn in summer.
+
 Choices: `"blue"`, `"pink"`
 
 |  |  |
@@ -928,6 +968,8 @@ Choices: `"blue"`, `"pink"`
 
 <details>
 <summary> <b> EvelynWinterOutfit </b> </summary>
+
+Description: Chooses between a blue and pink outfit for Evelyn in winter.
 
 Choices: `"blue"`, `"pink"`
 
@@ -952,6 +994,8 @@ Choices: `"blue"`, `"pink"`
 <details>
 <summary> <b> GeorgeSamoanVariant </b> </summary>
 
+Description: Chooses between 10kCats' or Juelsy's art style for Samoan George.
+
 Choices: `"10kcats"`, `"juelsy"`
 
 |  |  |
@@ -963,6 +1007,8 @@ Choices: `"10kcats"`, `"juelsy"`
 
 <details>
 <summary> <b> George10KCatsShave </b> </summary>
+
+Description: Chooses whether 10kCats' Samoan George is clean-shaven or bearded.
 
 Choices: `"clean"`, `"beard"`
 
@@ -989,6 +1035,10 @@ Choices: `"clean"`, `"beard"`
 <details>
 <summary> <b> HaleySpringAltOutfit </b> </summary>
 
+Description: Enables an alternate outfit in Haley's spring portrait. 
+
+NOTE: To use one of Lavender's alternate black Haley portraits, set this option to "false", navigate to "Portraits/Haley/Modded/Alternate Spring Portraits" in this mod's files, rename the portrait you prefer to "Haley_Spring_Indoor.png", and switch it with the existing file in the parent folder.
+
 Choices: `"true"`, `"false"`
 
 |  |  |
@@ -1001,6 +1051,10 @@ Choices: `"true"`, `"false"`
 <details>
 <summary> <b> HaleySpringIndoorSpriteVariant </b> </summary>
 
+Description: Chooses between five variants of Haley's spring sprite varying her skirt color, camera color, and whether or not she wears dreadlock cuffs. 
+
+Note: All variants except "browncam" have a black camera.
+
 Choices: `"browncam"`, `"blackcam"`, `"nocuffs"`, `"pink"`, `"pinknocuffs"`
 
 |  |  |  |  |  |
@@ -1012,6 +1066,8 @@ Choices: `"browncam"`, `"blackcam"`, `"nocuffs"`, `"pink"`, `"pinknocuffs"`
 
 <details>
 <summary> <b> HaleySummerVariant </b> </summary>
+
+Description: Choose the style of Haley's summer sunny-weather outfit.
 
 Choices: `"indoor"`, `"beach"`
 
@@ -1026,6 +1082,8 @@ Choices: `"indoor"`, `"beach"`
 <details>
 <summary> <b> HaleySummerIndoorColor </b> </summary>
 
+Description: Choose the color of Haley's summer "indoor" and rainy-weather outfit.
+
 Choices: `"pink"`, `"purple"`
 
 |  |  |
@@ -1037,6 +1095,8 @@ Choices: `"pink"`, `"purple"`
 
 <details>
 <summary> <b> HaleyFallPalette </b> </summary>
+
+Description: Changes the color palette of Haley's fall outfits.
 
 Choices: `"red"`, `"blue"`
 
@@ -1050,6 +1110,8 @@ Choices: `"red"`, `"blue"`
 
 <details>
 <summary> <b> HaleyWinterColor </b> </summary>
+
+Description: Changes the color of Haley's winter coat.
 
 Choices: `"grey"`, `"pink"`
 
@@ -1076,6 +1138,8 @@ Choices: `"grey"`, `"pink"`
 <details>
 <summary> <b> HarveyPunjabiVariant </b> </summary>
 
+Description: Changes which variant of Punjabi Harvey to use: Sikh, non-Sikh, or non-Sikh with a more rounded beard.
+
 Choices: `"sikh"`, `"nonsikh"`, `"nonsikhround"`
 
 |  |  |  |
@@ -1087,6 +1151,8 @@ Choices: `"sikh"`, `"nonsikh"`, `"nonsikhround"`
 
 <details>
 <summary> <b> HarveySpringOutfit </b> </summary>
+
+Description: Chooses whether Harvey wears a vest or not over his shirt in spring.
 
 Choices: `"vest"`, `"novest"`
 
@@ -1100,6 +1166,8 @@ Choices: `"vest"`, `"novest"`
 <details>
 <summary> <b> HarveyFallOutfit </b> </summary>
 
+Description: Chooses Harvey's outfit in fall rainy weather between a black jacket and red scarf, or a brown jacket with no scarf.
+
 Choices: `"blackredscarf"`, `"brownnoscarf"`
 
 |  |  |
@@ -1112,6 +1180,8 @@ Choices: `"blackredscarf"`, `"brownnoscarf"`
 <details>
 <summary> <b> HarveySikhSpringColor </b> </summary>
 
+Description: Chooses Sikh Harvey's turban color in spring.
+
 Choices: `"blue"`, `"orange"`, `"purple"`
 
 |  |  |  |
@@ -1122,6 +1192,8 @@ Choices: `"blue"`, `"orange"`, `"purple"`
 </details>
 <details>
 <summary> <b> HarveySikhSummerColor </b> </summary>
+
+Description: Chooses Sikh Harvey's turban color in summer.
 
 Choices: `"blue"`, `"orange"`, `"purple"`
 
@@ -1134,6 +1206,8 @@ Choices: `"blue"`, `"orange"`, `"purple"`
 <details>
 <summary> <b> HarveySikhFallColor </b> </summary>
 
+Description: Chooses Sikh Harvey's turban color in fall.
+
 Choices: `"blue"`, `"orange"`, `"purple"`
 
 |  |  |  |
@@ -1144,6 +1218,8 @@ Choices: `"blue"`, `"orange"`, `"purple"`
 </details>
 <details>
 <summary> <b> HarveySikhWinterColor </b> </summary>
+
+Description: Chooses Sikh Harvey's turban color in winter.
 
 Choices: `"blue"`, `"orange"`, `"purple"`
 
@@ -1168,7 +1244,11 @@ Choices: `"blue"`, `"orange"`, `"purple"`
 <details>
 <summary> <b> JasModdedStyle </b> </summary>
 
+Description: Chooses between 10kCats' or SarahSyna's art style for modded Jas.
+
 Choices: `"10kcats"`, `"sarahsyna"`
+
+Note: Jas's spring and summer sunny-weather outfits are shown here for reference.
 
 |  |  |
 |:---:|:---:|
@@ -1190,7 +1270,11 @@ Choices: `"10kcats"`, `"sarahsyna"`
 <details>
 <summary> <b> JodiSkinColor </b> </summary>
 
+Description: Chooses between a lighter or darker skin tone for modded Jodi.
+
 Choices: `"lighter"`, `"darker"`
+
+Note: Jodi's summer and fall sunny-weather outfits are shown here for reference.
 
 |  |  |
 |:---:|:---:|
@@ -1201,6 +1285,8 @@ Choices: `"lighter"`, `"darker"`
 
 <details>
 <summary> <b> JodiSpringHijabColor </b> </summary>
+
+Description: Chooses the color of modded Jodi's hijab in spring.
 
 Choices: `"lavender"`, `"mint"`
 
@@ -1213,6 +1299,8 @@ Choices: `"lavender"`, `"mint"`
 
 <details>
 <summary> <b> JodiFallShirtColor </b> </summary>
+
+Description: Chooses the color of Jodi's shirt in fall.
 
 Choices: `"orange"`, `"pink"`
 
@@ -1237,7 +1325,11 @@ Choices: `"orange"`, `"pink"`
 <details>
 <summary> <b> LeahSpringOutfit </b> </summary>
 
+Description: Chooses the outfit portrayed on Leah's sprite in spring.
+
 Choices: `"dress"`, `"pants"`
+
+Note: This choice only applies to the vanilla and Native American versions of Leah.
 
 |  |  |  |  |
 |:---:|:---:|:---:|:---:|
@@ -1248,6 +1340,8 @@ Choices: `"dress"`, `"pants"`
 
 <details>
 <summary> <b> LeahSummerSprite </b> </summary>
+
+Description: Chooses whether Leah's summer sprite shows her midriff or not.
 
 Choices: `"midriff"`, `"nomidriff"`
 
@@ -1262,7 +1356,11 @@ Choices: `"midriff"`, `"nomidriff"`
 <details>
 <summary> <b> LeahFallOutfit </b> </summary>
 
+Description: Chooses the outfit portrayed on Leah's sprite in fall.
+
 Choices: `"dress"`, `"pants"`
+
+NOTE: This choice only applies to the vanilla and Native American versions of Leah.
 
 |  |  |  |  |
 |:---:|:---:|:---:|:---:|
@@ -1274,10 +1372,16 @@ Choices: `"dress"`, `"pants"`
 <details>
 <summary> <b> LeahWinterCoatColor </b> and <b> LeahWinterCoatHood </b> </summary>
 
+Description: Chooses the color of Leah's coat in winter snowy weather.
+
 Choices: `"blue"`, `"red"`
+
+Description: Chooses whether Leah wears her hood up or down in winter snowy weather.
 
 Choices: `"up"`, `"down"`
 
+Note: The vanilla version of Leah is shown here for reference, but the options apply to both the vanilla and Native American version.
+The butch version of Leah is not affected by this option.
 
 |  |  |
 |:---:|:---:|
@@ -1302,7 +1406,11 @@ Choices: `"up"`, `"down"`
 <details>
 <summary> <b> MarnieModdedStyle </b> </summary>
 
+Description: Chooses between SarahSyna's or hugbeam's art style for modded Marnie.
+
 Choices: `"sarahsyna"`, `"hugbeam"`
+
+Note: Marnie's spring & summer sunny-weather outfits are shown here for reference.
 
 |  |  |
 |:---:|:---:|
@@ -1324,7 +1432,11 @@ Choices: `"sarahsyna"`, `"hugbeam"`
 <details>
 <summary> <b> MaruModdedStyle </b> </summary>
 
+Description: Chooses between Acerbicon's, Lavender's, or notsnufffie's art style for modded Maru.
+
 Choices: `"acerbicon"`, `"lavender"`, `"notsnufffie"`
+
+Note: Maru's fall sunny-weather outfits are shown here for reference.
 
 |  |  |  |
 |:---:|:---:|:---:|
@@ -1335,7 +1447,11 @@ Choices: `"acerbicon"`, `"lavender"`, `"notsnufffie"`
 <details>
 <summary> <b> MaruHospitalVariant </b> </summary>
 
+Description: Chooses what outfit Maru wears while working in the hospital.
+
 Choices: `"lightscrubs"`, `"darkscrubs"`, `"white"`
+
+Note: The vanilla version of Maru is displayed here for reference, but the choice applies to all versions.
 
 |  |  |  |
 |:---:|:---:|:---:|
@@ -1346,6 +1462,8 @@ Choices: `"lightscrubs"`, `"darkscrubs"`, `"white"`
 
 <details>
 <summary> <b> MaruSpringOutfit </b> </summary>
+
+Description: Chooses Maru's outfit in spring between a white shirt and blue overalls, or a pink shirt and apron.
 
 Choices: `"overalls"`, `"apron"`
 
@@ -1367,6 +1485,8 @@ Choices: `"overalls"`, `"apron"`
 
 <details>
 <summary> <b> PamSummerOutfit </b> </summary>
+
+Description: Chooses Pam's summer outfit between a light pink dress, or purple shirt and pants.
 
 Choices: `"dress"`, `"pants"`
 
@@ -1391,6 +1511,8 @@ Choices: `"dress"`, `"pants"`
 <details>
 <summary> <b> PennySummerHat </b> </summary>
 
+Description: Chooses whether Penny wears a hat in sunny summer weather or not.
+
 Choices: `"hat"`, `"nohat"`
 
 |  |  |
@@ -1402,6 +1524,8 @@ Choices: `"hat"`, `"nohat"`
 
 <details>
 <summary> <b> PennyFallHat </b> </summary>
+
+Description: Chooses whether Penny wears a hat in sunny fall weather or not.
 
 Choices: `"hat"`, `"nohat"`
 
@@ -1426,6 +1550,8 @@ Choices: `"hat"`, `"nohat"`
 <details>
 <summary> <b> RobinSpringHairstyle </b> </summary>
 
+Description: Chooses whether Robin's hair is worn down or up in rainy spring weather.
+
 Choices: `"down"`, `"up"`
 
 |  |  |
@@ -1449,6 +1575,8 @@ Choices: `"down"`, `"up"`
 <details>
 <summary> <b> SamSkinColor </b> </summary>
 
+Description: Chooses between a lighter or darker skintone for modded Sam.
+
 Choices: `"lighter"`, `"darker"`
 
 |  |  |
@@ -1461,6 +1589,8 @@ Choices: `"lighter"`, `"darker"`
 <details>
 <summary> <b> SamSummerRainJacket </b> </summary>
 
+Description: Changes the color of Sam's summer rain jacket.
+
 Choices: `"lightred"`, `"darkred"`
 
 |  |  |
@@ -1472,6 +1602,8 @@ Choices: `"lightred"`, `"darkred"`
 
 <details>
 <summary> <b> SamWinterAltHat </b> </summary>
+
+Description: Chooses whether or not to use an alternative winter hat for Sam.
 
 Choices: `"true"`, `"false"`
 
@@ -1496,6 +1628,8 @@ Choices: `"true"`, `"false"`
 <details>
 <summary> <b> SandyVanillaFacing </b> </summary>
 
+Description: Chooses whether Sandy's vanilla portrait faces to the side or the front.
+
 Choices: `"side"`, `"front"`
 
 |  |  |
@@ -1511,7 +1645,7 @@ Choices: `"side"`, `"front"`
 ### Sebastian
 
 <details open>
-<summary> <i> Show/hide all NPC options <i> </summary>
+<summary> <i> Show/hide all Sebastian options <i> </summary>
 <p>
 
 
@@ -1530,6 +1664,8 @@ Choices: `"black"`, `"purple"`
 <details>
 <summary> <b> SebastianSpringAltHoodie </b> </summary>
 
+Description: Chooses whether or not to use an alternate hoodie for Sebastian in spring.
+
 Choices: `"true"`, `"false"`
 
 |  |  |
@@ -1542,6 +1678,8 @@ Choices: `"true"`, `"false"`
 <details>
 <summary> <b> SebastianSummerPonytail </b> </summary>
 
+Description: Chooses whether Sebastian wears his hair tied back in a ponytail in his summer portrait. Only the vanilla version of Sebastian is affected by this choice.
+
 Choices: `"true"`, `"false"`
 
 |  |  |
@@ -1553,6 +1691,8 @@ Choices: `"true"`, `"false"`
 
 <details>
 <summary> <b> SebastianWinterOutfit </b> </summary>
+
+Description: Chooses whether Sebastian wears a jacket over his sweater in his winter portrait.
 
 Choices: `"jacket"`, `"nojacket"`
 
@@ -1576,7 +1716,11 @@ Choices: `"jacket"`, `"nojacket"`
 <details>
 <summary> <b> ShaneModdedStyle </b> </summary>
 
+Description: Chooses between SarahSyna's or hugbeam's art style for modded Shane.
+
 Choices: `"hugbeam"`, `"sarahsyna"`
+
+NOTE: Shane's summer and fall, `"neat"` version (see below) sunny-weather outfits are shown here for reference.
 
 |  |  |
 |:---:|:---:|
@@ -1619,7 +1763,11 @@ Description: Chooses how much care Shane takes in his appearance.
 <details>
 <summary> <b> WillyWinterHat </b> </summary>
 
+Description: Chooses what style of hat Willy wears in winter.
+
 Choices: `"cap"`, `"beanie"`
+
+NOTE: The vanilla version of Willy is shown here for reference, but the choice applies to both versions.
 
 |  |  |
 |:---:|:---:|
