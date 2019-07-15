@@ -1441,7 +1441,7 @@ Note: Maru's fall sunny-weather outfits are shown here for reference.
 |  |  |  |
 |:---:|:---:|:---:|
 | ![notsnufffie portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor%204.png) ![notsnufffie sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor%202.png) | ![Lavender portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Maru/Maru_Fall_Indoor.png) ![Lavender sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Maru/Maru_Fall_Indoor.pngS) | ![acerbicon portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor%203.png) ![acerbicon sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor.png) |
-| `acerbicon` | `lavender` | `notsnufffie` |
+| `notsnufffie` | `lavender` | `acerbicon` |
 
 </details>
 <details>
