@@ -12,7 +12,7 @@ Check out the work of some of our team members!
 
 [chefrude](https://www.nexusmods.com/stardewvalley/users/31393530)
 
-desertdove
+[desertdove](https://www.nexusmods.com/users/69430783)
 
 airyn
 
