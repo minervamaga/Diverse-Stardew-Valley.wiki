@@ -24,7 +24,6 @@
 | PKpixel |              |               | Various festival sprite outfits (Luau - Abigail, Emily, Elliot, Harvey, Gus, Jodi, Kent, Sebastian; SpiritsEve - Demetrius, Robin, Harvey, Sebastian, Kent, Haley, Vincent; FlowerDance - Kent Military; EggFestival - Evelyn Green Outfit, Emily alt outfit w/ ruffles) |
 | sabreene | Nexus: sabreene |              | Front facing Elliott original sprite |
 | SarahSyna |             | Hispanic Marnie, Afro-Hispanic Jas, Hispanic Shane, Disabled Kent |              |
-| tenthousandcats |              | Samoan George, Afro-Hispanic Jas, dark-skinned Hijabi Jodi, dark-skinned Vincent,
-Chinese Pierre |  Abigail, Caroline, Emily, George, Haley, Jas, Jodi, Robin, Sebastian, Pierre |
+| tenthousandcats |     | Samoan George, Afro-Hispanic Jas, dark-skinned Hijabi Jodi, dark-skinned Vincent, Chinese Pierre |  Abigail, Caroline, Emily, George, Haley, Jas, Jodi, Robin, Sebastian, Pierre |
 | Tofuffalo |             |                | dreadlock cuffs and helix piercing for black Elliott |
 | Wererat2000 |           | Disabled Willy |           |
