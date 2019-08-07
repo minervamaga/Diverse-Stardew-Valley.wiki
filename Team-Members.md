@@ -13,4 +13,4 @@ Check out the work of some of our team members!
 | desertdove | [Nexus](https://www.nexusmods.com/users/69430783) | Artist |
 | airyn | [Nexus](https://www.nexusmods.com/users/70148453) | Artist |
 | pkpixel |  | Artist |
-| leilacrystal |  | Artist |
+| leilacrystal | [Nexus](https://www.nexusmods.com/users/24825439) | Artist |
