@@ -12,5 +12,5 @@ Check out the work of some of our team members!
 | chefrude |[Nexus](https://www.nexusmods.com/stardewvalley/users/31393530) | Artist |
 | desertdove | [Nexus](https://www.nexusmods.com/users/69430783) | Artist |
 | airyn | [Nexus](https://www.nexusmods.com/users/70148453) | Artist |
-| pkpixel |  | Artist |
+| pkpixel | [Nexus](https://www.nexusmods.com/stardewvalley/users/4223470) | Artist |
 | leilacrystal | [Nexus](https://www.nexusmods.com/users/24825439) | Artist |
