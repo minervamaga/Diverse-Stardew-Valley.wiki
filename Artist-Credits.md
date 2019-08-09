@@ -22,6 +22,7 @@
 | minervamaga | Nexus: minervamaga |             | Edited outfits for sabreene’s Elliott |
 | notsnufffie |            | Black Haley, Black Emily, SE Asian Robin, Maru, SE Asian Sebastian, Darker & Albino Demetrius, Sikh Harvey, Native American Leah, Black Elliott, Trans Penny, Samoan Alex, Filipino Caroline, Chinese/Filipino Abigail |         |
 | PKpixel |              |               | Various festival sprite outfits (Luau - Abigail, Emily, Elliot, Harvey, Gus, Jodi, Kent, Sebastian; SpiritsEve - Demetrius, Robin, Harvey, Sebastian, Kent, Haley, Vincent; FlowerDance - Kent Military; EggFestival - Evelyn Green Outfit, Emily alt outfit w/ ruffles) |
+| RoyalySpooky | Nexus: Royalyspooky | Lolita Outfits |
 | sabreene | Nexus: sabreene |              | Front facing Elliott original sprite |
 | SarahSyna |             | Hispanic Marnie, Afro-Hispanic Jas, Hispanic Shane, Disabled Kent |              |
 | tenthousandcats |     | Samoan George, Afro-Hispanic Jas, dark-skinned Hijabi Jodi, dark-skinned Vincent, Chinese Pierre |  Abigail, Caroline, Emily, George, Haley, Jas, Jodi, Robin, Sebastian, Pierre |
