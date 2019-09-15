@@ -4,7 +4,7 @@
 |:-------|:-------|:------:|:------:|
 | Artist Name | Contact / Website | DSV Variants | DSV Edits |
 | Acerbicon |       | Non-Sikh Harvey | darker-skinned Maru, blue afro for black Emily |
-| Airyn | Nexus: AirynS | Turkish Gus, Hispanic George, Hispanic Evelyn, Afghani Gunther, +Size Abigail (from Lavender’s base) | Abigail, Alex, Caroline, Clint, Demetrius, Elliott, Emily, Evelyn, George, Gunther, Gus, Haley, Harvey, Jas, Jodi, Kent, Leah, Lewis, Linus, Marnie, Maru, Pam, Penny, Pierre, Robin, Sam, Sandy, Sebastian, Shane, Vincent, Willy, Wizard |
+| Airyn | Nexus: AirynS | Turkish Gus, Hispanic George, Hispanic Evelyn, Afghani Gunther, +Size Abigail (from Lavender’s base) | Abigail, Alex, Caroline, Clint, Demetrius, Elliott, Emily, Evelyn, George, Gunther, Gus, Haley, Harvey, Jas, Jodi, Kent, Leah, Lewis, Linus, Marnie, Maru, Maru with Twists, Pam, Penny, Pierre, Robin, Sam, Sandy, Sebastian, Shane, Vincent, Willy, Wizard |
 | Alkanthe |        |                | Blue jacket for Chinese/Filipino Abigail, green hair for Filipino Caroline |
 | brontitall |             |              | Elliott, Emily, Maru, Penny |
 | daeranilen |             | Jas, Vincent (Base for tenthousandcats' Jas and Vincent) |             |
