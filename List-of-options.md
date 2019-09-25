@@ -814,8 +814,8 @@ Choices: `"vanilla"`, `"eemiestardew"`, `"sabreene"`
 
 |  |  |
 |:---:|:---:|
-| ![Side portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Elliott_Facing_Side.png) | ![Front portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Elliott_Facing_Front.png) |
-| `side` | `front` |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Elliott_Facing_Side.png) | ![Eemiestardew portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Elliott_Facing_Front.png) |
+| `Vanilla` | `Eemiestardew` |
 
 </details>
 
