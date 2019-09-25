@@ -808,9 +808,9 @@ Choices: `"black"`, `"albino"`
 
 
 <details>
-<summary> <b> ElliottFacing </b> </summary>
+<summary> <b> ElliottVanillaStyle </b> </summary>
 
-Choices: `"side"`, `"front"`
+Choices: `"vanilla"`, `"eemiestardew"`, `"sabreene"`
 
 |  |  |
 |:---:|:---:|
