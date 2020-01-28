@@ -20,6 +20,7 @@
 | Lavender | Nexus: LavenderLight; Chucklefish: .Lavender.; Tumblr: stardew-lavender | Hispanic Alex, Plus Size Abigail (original by Dizor), Alternate Maru, Indian Sandy, base for +Size Abigail | Various edits for black Haley, Butch (Lumberjack) Leah edits and sprite cleanup. |
 | leilacrystal |             |             | Alex, Caroline, Elliott, Harvey, Kent, Sebastian |
 | lezbo.ivy |             |             | New server icon |
+| Liesey |             |             | White coat for Harvey |
 | minervamaga | Nexus: minervamaga, Moddrop: minervamaga |             | Edited outfits for sabreene’s Elliott |
 | notsnufffie |            | Black Haley, Black Emily, SE Asian Robin, Maru, SE Asian Sebastian, Darker & Albino Demetrius, Sikh Harvey, Native American Leah, Black Elliott, Trans Penny, Samoan Alex, Filipino Caroline, Chinese/Filipino Abigail |         |
 | PKpixel |              |               | Various festival sprite outfits (Luau - Abigail, Emily, Elliot, Harvey, Gus, Jodi, Kent, Sebastian; SpiritsEve - Demetrius, Robin, Harvey, Sebastian, Kent, Haley, Vincent; FlowerDance - Kent Military; EggFestival - Evelyn Green Outfit, Emily alt outfit w/ ruffles) |
