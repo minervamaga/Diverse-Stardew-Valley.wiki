@@ -34,3 +34,6 @@
 | tenthousandcats |     | Samoan George, Afro-Hispanic Jas, dark-skinned Hijabi Jodi, dark-skinned Vincent, Chinese Pierre |  Abigail, Caroline, Emily, George, Haley, Jas, Jodi, Robin, Sebastian, Pierre |
 | Tofuffalo |             |                | dreadlock cuffs and helix piercing for black Elliott |
 | Wererat2000 |           | Disabled Willy |           |
+
+
+For a complete and up to date list, see [here](https://docs.google.com/spreadsheets/d/10e0GPMcKTrzAm93Uhn17ElejMpiuwxh2t-utQvrR66M/edit?usp=sharing).  Note that this is a huge project and occasionally things are missed.  If you see your assets in the mod and don't see a credit, please contact our Discord server or open an issue here.  In addition, SVO and DSVO are sister projects, with permissions for assets shared between them.  However, derivative projects that want to use these assets _must_ have explicit written permission from the artists and (D)SVO team.
