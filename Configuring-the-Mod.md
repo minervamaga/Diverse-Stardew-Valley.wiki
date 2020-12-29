@@ -1,27 +1,25 @@
 ## Using the CONFIG.JSON file
 
-To configure the options included in this mod, open the **example-config.json** file from the mod folder with a text editor on your computer (TextEdit on Mac, Notepad/Notepad++ on Windows, or any code-editing application will work). If this is your first time using the mod, rename the file to **config.json**.
+By default, DSV will load the vanilla versions of all characters; this is the equivalent of using the Seasonal Villager Outfits mod and can be left as is if you wish to use DSV as a replacement for SVO. However, if you would like to use any modded variants of characters, you will need to configure the mod. 
+
+If you would rather not select individual character options or would like to jump straight in with modded character variants, DSV includes two `premade_config_1.json` and `premade_config_2.json` sample files with a random selection of non-vanilla character options - simply rename one to `config.json` and play.
+
+If you would like to select particular character options, the easiest way to do this is with the [Generic Mod Config Menu (GMCM)](https://www.nexusmods.com/stardewvalley/mods/5098) mod. GMCM adds a small cog-shaped button to the lower-left corner of the Stardew Valley title screen, which allows you to edit config options in-game via an easy-to-use interface with either check boxes or scrollable drop-down menus. Once GMCM is downloaded and installed, DSV will automatically detect it and become available for configuration from the title screen. Please refer to this readme for a visual guide to the various options available.
+
+**Note: Once you have finished configuring, save your config but do not load your save - instead, quit to desktop, reopen the game, then load your save. This helps to prevent issues.**
+
+Likewise, if you wish to change options mid-game with GMCM, do not use the "quit to title screen" option! It has been known to cause errors with Content Patcher packs. Instead, quit to desktop and reopen the game before changing options with GMCM. 
+
+If you prefer to manually configure the options included in this mod, open the `example_config.json` file from the mod folder with a text editor on your computer (TextEdit on Mac, Notepad/Notepad++ on Windows, or any code-editing application will work). If this is your first time using the mod, rename the file to `config.json`. 
 
 In the file, you will see a long list of options formatted like:
 
-`"AbigailVariant": "vanilla",`
+>"AlexVariant": "vanilla",
 
-The text in the first set of quotes (e.g. "AbigailVariant") is the name of the option, which is used in the code of the mod: do not change this text, or the option won’t work properly!
+The text in the first set of quotes (e.g. "AlexVariant") is the name of the option, which is used in the code of the mod: do not change this text, or the option won’t work properly!
 
-The text in the second set of quotes (e.g. "vanilla") is the option that is currently chosen; this is what you will change to whichever option you prefer for that character. A full list of all the options and their possible choices, with reference images, is provided on this wiki; see the links in the section below, or browse in the sidebar to the right.
+The text in the second set of quotes (e.g. "vanilla") is the option that is currently chosen; this is what you will change to whichever option you prefer for that character. A full list of each option and its possible choices is provided in the [List of Options](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options) page on this wiki.
 
-Some options in the **config.json** only apply to certain variants of characters or depend on the values of other options. Do not delete options from the config file even if they seem irrelevant to your game!
+Some options in the `config.json` only apply to certain variants of characters. Do not delete options from the config file even if they seem irrelevant to your game!
 
-If for some reason you delete, rename or corrupt the config.json file, it will be recreated automatically the next time the game launches, with default options selected. 
-
-## Options FAQ
-
-### How to use the toggle options
-
-* Almost all of the toggle options ("[NPC]Variant", etc) have three options: `vanilla`, `modded`, and `disable`. (Alex, Evelyn, and George have `vanilla`, `samoan`, `hispanic`, and `disable`; Leah has `vanilla`, `native`, `butch`, and `disable`.)
-  * Choosing `vanilla` will show the vanilla version of the NPC with different outfits for each season. This is equivalent to using the **Seasonal Villager Outfits** mod.
-  * Choosing `modded` will show the Diverse Stardew Valley version of the NPC, with different outfits for each season. **IMPORTANT**: Some NPCs have **multiple** Diverse Stardew Valley versions; they are marked on the [List of options](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options) page as such, and you **must** review their [individual options](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options#character-specific-options) to use them correctly.
-  * Choosing `disable` will turn off this mod's function entirely for the NPC. They will be in their vanilla style and default outfit all year-round. This option allows you to use other NPC mods (for example, if you prefer another mod for one character) without conflicts.
-
-### NPC-specific options
-* All NPC-specific options will start with a default value selected in the **config.json**. For example, when there is a choice between two different-colored outfits, one color (usually the first alphabetically) will be the starting default. All of these options work fine without review, if you prefer to just load the mod without spending much time setting options.
+If for some reason you delete, rename or corrupt the `config.json` file, it will be recreated automatically the next time the game launches, with default vanilla options selected. 
