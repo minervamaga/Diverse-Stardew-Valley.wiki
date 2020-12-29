@@ -1,1 +1,1 @@
-### **[Next: Configuring the Mod](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Configuring-the-Mod)**
+### **[Return to Front Page](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Home)**
