@@ -1,1 +1,0 @@
-### **[Return to Front Page](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Home)**
