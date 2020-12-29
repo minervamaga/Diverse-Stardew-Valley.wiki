@@ -1,0 +1,3 @@
+## Credits and Team Info
+
+Diverse Stardew Valley is the product of our team's work and contributions from many other generous artists. **[For a complete and up to date list of credits and attributions or to learn more about our team, see here](https://docs.google.com/spreadsheets/d/10e0GPMcKTrzAm93Uhn17ElejMpiuwxh2t-utQvrR66M/edit?usp=sharing)**.  Note that this is a huge project and occasionally things are missed.  If you see your assets in the mod and don't see a credit, please contact our [Discord server](https://discordapp.com/invite/gYBJ9sc) or open an issue here.  Derivative projects that want to use these assets _must_ have explicit written permission from the artists and DSV team.
