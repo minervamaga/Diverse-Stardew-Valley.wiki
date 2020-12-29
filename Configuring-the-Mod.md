@@ -1,4 +1,4 @@
-## Using the CONFIG.JSON file
+## Configuring the Mod
 
 By default, DSV will load the vanilla versions of all characters; this is the equivalent of using the Seasonal Villager Outfits mod and can be left as is if you wish to use DSV as a replacement for SVO. However, if you would like to use any modded variants of characters, you will need to configure the mod. 
 
