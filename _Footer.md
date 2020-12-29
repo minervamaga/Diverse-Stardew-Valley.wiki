@@ -1,0 +1,1 @@
+**[Next: Configuring the Mod](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Configuring-the-Mod)**
