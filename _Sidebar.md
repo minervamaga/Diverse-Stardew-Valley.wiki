@@ -3,3 +3,4 @@
 ### [Configuring the Mod](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Configuring-the-Mod)
 ### [List of Options](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options)
 ### [Optional Packs](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Optional-Packs)
+### [Recommended Mods](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Recommended-Mods)
