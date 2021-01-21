@@ -1,9 +1,9 @@
 
 ## List of CONFIG.JSON options for this mod
 
-This page contains the full list of options provided in the **config.json** of this mod. To navigate, use the table of contents below.
+This page contains the full list of options provided in the **`config.json`** of this mod. To navigate, use the table of contents below.
 
-The "Individual toggle options" section lets you choose between the vanilla or Diverse Stardew Valley variants of each character, or `disable` this mod for a character entirely (i.e., to use a separate mod instead of this one).
+The "Individual toggle options" section lets you choose between the vanilla or Diverse Stardew Valley variants of each character, or turn `off` this mod for a character entirely (i.e., to use a separate mod instead of this one).
 
 The "Character-specific options" section contains detailed explanations of the options this mod includes for each character.
 
@@ -84,23 +84,26 @@ The "Character-specific options" section contains detailed explanations of the o
 
 ## Individual toggle options
 
-* The images given here are meant to broadly represent each choice, and many characters' appearances can be further tweaked by choosing art styles, outfits, and more in the [Character-specific options](#character-specific-options) section below. Additionally, every variant (except for characters you choose to `disable`) has a full set of seasonal outfits.
-* For all characters except **Alex, Evelyn, George, and Leah**, the toggle options are `vanilla`, `modded`, or `disable` to switch between the vanilla seasonal outfits, Diverse Stardew Valley seasonal outfits, or to disable the mod for that character.
-  * For **Alex, Evelyn, and George**, the toggle options are `vanilla`, `hispanic`, `samoan`, or `disable`.
-  * For **Leah**, the toggle options are `vanilla`, `native`, `butch`, or `disable`.
+* The images given here are meant to broadly represent each choice, and many characters' appearances can be further tweaked by choosing accessories, extra features, and more in the [Character-specific options](#character-specific-options) section below. Additionally, every variant (except for characters you choose to turn `off`) has a full set of seasonal outfits.
 
 #### AbigailVariant
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Abigail was created by **notsnufffie**. Abigail is mixed Chinese-Filipino; her mother Caroline is Filipino, and her father Pierre is Chinese.
+Abigail is mixed Chinese-Filipino; her mother Caroline is Filipino, and her father Pierre is Chinese. Both of her vanilla and modded variants can be either plus-sized or straight-sized.
 
-Choices: `"vanilla", "modded", "disable"`
+The original modded straight-size version of Abigail was created by notsnufffie, the modded plus-size version was created by Lavender, and the vanilla plus-size version was created by Airyn based on Lavender’s work. 
+
+**The vanillastraightsize option is Abigail’s vanilla variant.**
+
+**Choices: `"vanillastraightsize",  "vanillaplussize",   "moddedstraightsize",  "moddedplussize",  "off"`**
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://via.placeholder.com/192)| ![Modded portrait](https://via.placeholder.com/192) |
-| `vanilla` | `modded` |
+| ![Vanilla straight size portrait](https://via.placeholder.com/192) ![Vanilla straight size character](https://via.placeholder.com/64) | ![Modded straight size portrait](https://via.placeholder.com/192) ![Modded straight size character](https://via.placeholder.com/64) |
+| `vanillastraightsize` | `moddedstraightsize` |
+| ![Vanilla plus size portrait](https://via.placeholder.com/192) ![Vanilla plus size character](https://via.placeholder.com/64) | ![Modded plus size portrait](https://via.placeholder.com/192) ![Modded plus size character](https://via.placeholder.com/64) |
+| `vanillaplussize` | `moddedplussize` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details> 
@@ -109,14 +112,16 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
-Alex has two Diverse Stardew Valley variants, along with his grandparents, George and Evelyn. The Samoan version of Alex was created by **notsnufffie**; the Hispanic version was created by **Lavender**.
+Alex has two Diverse Stardew Valley variants, along with his grandparents, George and Evelyn. He is either Samoan or Latino, and his Samoan variant has an option for a traditional Samoan shoulder and chest tattoo in Additional Options.
 
-Choices: `"vanilla", "samoan", "hispanic", "disable"`
+The Samoan version of Alex was created by notsnufffie; the Latino version was created by Lavender; Samoan Alex's tattoos were created by Airyn.
+
+**`Choices: "vanilla",  "latine",  "samoan",  "off"`**
 
 | | | |
 |:-----:|:-----:| :-----: |
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Alex_Variant_Vanilla.png) | ![Samoan portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Alex_Variant_Samoan.png) | ![Hispanic portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Alex_Variant_Hispanic.png) |
-| `vanilla` | `samoan` | `hispanic` |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Alex_Variant_Vanilla.png) ![Vanilla character](https://via.placeholder.com/64) | ![Latine portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Alex_Variant_Hispanic.png) ![Latine character](https://via.placeholder.com/64) | ![Samoan portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Alex_Variant_Samoan.png) ![Samoan character](https://via.placeholder.com/64) |
+| `vanilla` | `latine` | `samoan` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
@@ -125,13 +130,15 @@ Choices: `"vanilla", "samoan", "hispanic", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Caroline was created by **notsnufffie**. Caroline is of Filipino descent.
+Caroline is Filipino; her daughter Abigail is mixed-race Chinese-Filipino.
 
-Choices: `"vanilla", "modded", "disable"`
+The Diverse Stardew Valley version of Caroline was created by notsnufffie.
+
+**`Choices: `"vanilla", "modded", "off"``**
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Caroline_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Caroline_Variant_Modded.png) |
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Caroline_Variant_Vanilla.png) ![Vanilla character](https://via.placeholder.com/64) | ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Caroline_Variant_Modded.png) ![Modded character](https://via.placeholder.com/64) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -141,14 +148,17 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
-Clint does not currently have a Diverse Stardew Valley variant.
+Clint has visual impairment and is legally blind; he uses a white cane and wears protective glasses. His modded variant has the option of facial scarring in Additional Options.
 
-Choices: `"vanilla", "disable"`
+The Diverse Stardew Valley version of Clint was created by Airyn.
 
-| |
-|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Clint_Variant_Vanilla.png)| 
-| `vanilla` | 
+**`Choices: "vanilla", “modded”, "off"`**
+
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Clint_Variant_Vanilla.png) ![Vanilla character](https://via.placeholder.com/64) | ![Modded portrait](https://via.placeholder.com/192) ![Modded character](https://via.placeholder.com/64) |
+| `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
@@ -161,10 +171,10 @@ The Diverse Stardew Valley version of Demetrius was created by **notsnufffie**. 
 
 Choices: `"vanilla", "modded", "disable"`
 
-| | |
-|:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Demetrius_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Demetrius_Variant_Modded.png) |
-| `vanilla` | `modded` |
+| | | |
+|:-----:|:-----:|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Demetrius_Variant_Vanilla.png) ![Vanilla character](https://via.placeholder.com/64) | ![Modded darker portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Demetrius_Variant_Modded.png) ![Modded darker character](https://via.placeholder.com/64) | ![Modded albino portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Demetrius_Variant_Modded.png) ![Modded albino character](https://via.placeholder.com/64) 
+| `vanilla` | `moddeddarker` | `moddedalbino` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
