@@ -10,7 +10,7 @@ The "Character-specific options" section contains detailed explanations of the o
 ## Table of contents
 
 <details>
-<summary> <b> <a href="https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options#individual-toggle-options">Individual toggle options</a> </b> </summary>
+<summary> <b> <a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options#individual-toggle-options">Individual toggle options</a> </b> </summary>
 
 * [Abigail](#abigailvariant)
 * [Alex](#alexvariant)
@@ -28,11 +28,14 @@ The "Character-specific options" section contains detailed explanations of the o
 * [Jas](#jasvariant)
 * [Jodi](#jodivariant)
 * [Kent](#kentvariant)
+* [Krobus](#krobusvariant)
 * [Leah](#leahvariant)
 * [Lewis](#lewisvariant)
 * [Linus](#linusvariant)
+* [Marlon](#marlonvariant)
 * [Marnie](#marnievariant)
 * [Maru](#maruvariant)
+* [Morris](#morrisvariant)
 * [Pam](#pamvariant)
 * [Penny](#pennyvariant)
 * [Pierre](#pierrevariant)
@@ -48,7 +51,7 @@ The "Character-specific options" section contains detailed explanations of the o
 </details>
 
 <details>
-<summary> <b> <a href="https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options#character-specific-options">Character-specific options</a> </b> </summary>
+<summary> <b> <a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options#character-specific-options">Character-specific options</a> </b> </summary>
 
 * [Maternity sprites](#maternitysprites)
 * [Abigail](#abigail)
@@ -105,7 +108,7 @@ The original modded straight-size version of Abigail was created by notsnufffie,
 | ![Vanilla plus size portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail_portrait_vanillaplus.png) ![Vanilla plus size character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail_sprite_vanillaplus.png) | ![Modded plus size portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail_portrait_moddedplus.png) ![Modded plus size character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail_sprite_moddedplus.png) |
 | `vanillaplussize` | `moddedplussize` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details> 
 
 #### AlexVariant
@@ -123,7 +126,7 @@ The Samoan version of Alex was created by notsnufffie; the Latino version was cr
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_sprite_vanilla.png) | ![Latine portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_portrait_latinx.png) ![Latine character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_sprite_latinx.png) | ![Samoan portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_portrait_samoan.png) ![Samoan character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_sprite_samoan.png) |
 | `vanilla` | `latine` | `samoan` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### CarolineVariant
@@ -141,7 +144,7 @@ The Diverse Stardew Valley version of Caroline was created by notsnufffie.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Caroline_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Caroline_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Caroline_portrait_moddednatural.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Caroline_sprite_moddednatural.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### ClintVariant
@@ -160,7 +163,7 @@ The Diverse Stardew Valley version of Clint was created by Airyn.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Clint_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Clint_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Clint_portrait_noscars.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Clint_sprite_noscars.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### DemetriusVariant
@@ -178,7 +181,7 @@ Both Diverse Stardew Valley versions of Demetrius were created by notsnufffie.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Demetrius_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Demetrius_sprite_vanilla.png) | ![Modded darker portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Demetrius_portrait_dark.png) ![Modded darker character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Demetrius_sprite_dark.png) | ![Modded albino portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Demetrius_portrait_albino.png) ![Modded albino character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Demetrius_sprite_albino.png) 
 | `vanilla` | `moddeddarker` | `moddedalbino` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### ElliottVariant
@@ -196,7 +199,7 @@ The Diverse Stardew Valley version of Elliott was created by notsnufffie.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Elliott_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Elliott_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Elliott_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Elliott_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### EmilyVariant
@@ -211,10 +214,10 @@ The Black variant of Emily was created by notsnufffie and Acerbicon, while the R
 
 | | | |
 |:-----:|:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_sprite_vanilla.png)| ![Modded Black portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_portrait_black.png) ![Modded Black character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_sprite_black.png) |  ![Modded Romani portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_portrait_romani.png) ![Modded Romani character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_sprite_romani.png) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_sprite_vanilla.png) | ![Modded Black portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_portrait_black.png) ![Modded Black character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_sprite_black.png) |  ![Modded Romani portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_portrait_romani.png) ![Modded Romani character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_sprite_romani.png) |
 | `vanilla` | `black` | `romani` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### EvelynVariant
@@ -232,7 +235,7 @@ Both the Samoan and the Latina variants were created by Airyn.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Evelyn_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Evelyn_sprite_vanilla.png)| ![Modded Latine portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Evelyn_portrait_latinx.png) ![Modded Latine character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Evelyn_sprite_latinx.png) |  ![Modded Samoan portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Evelyn_portrait_samoan_airyn.png) ![Modded Samoan character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Evelyn_sprite_samoan_airyn.png) |
 | `vanilla` | `latine` | `samoan` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### GeorgeVariant
@@ -250,7 +253,7 @@ His Samoan variant was created by tenthousandcats, while the Latino variant was 
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/George_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/George_sprite_vanilla.png)| ![Modded Latine portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/George_portrait_latinx.png) ![Modded Latine character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/George_sprite_latinx.png) |  ![Modded Samoan portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/George_portrait_samoanclean.png) ![Modded Samoan character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/George_sprite_samoanclean.png) |
 | `vanilla` | `latine` | `samoan` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### GuntherVariant
@@ -270,7 +273,7 @@ Gunther’s modded variant was created by Airyn.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gunther_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gunther_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gunther_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gunther_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### GusVariant
@@ -288,7 +291,7 @@ Gus’s modded variant was created by Airyn.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gus_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gus_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gus_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gus_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### HaleyVariant
@@ -306,184 +309,278 @@ The Black variant of Haley was created by notsnufffie and revised by Corrin, whi
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Haley_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Haley_sprite_vanilla.png)| ![Modded Black portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Haley_portrait_black.png) ![Modded Black character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Haley_sprite_black.png) |  ![Modded Romani portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Haley_portrait_romani.png) ![Modded Romani character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Haley_sprite_romani.png) |
 | `vanilla` | `black` | `romani` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### HarveyVariant
 <details>
 <summary> Show options and preview</summary>
 
-Choices: `"vanilla", "modded", "disable"`
+Harvey is Punjabi; one variant is Sikh and wears a turban and kirpan, while the other is not and has his hair uncovered.
 
-The Diverse Stardew Valley version of Harvey was created by **notsnufffie**, with variants by **Acerbicon** (see Harvey's options below). Harvey is Punjabi and Sikh.
+The Sikh version of Harvey was created by notsnufffie and the non-Sikh variant by Acerbicon.
 
-| | |
-|:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Harvey_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Harvey_Variant_Modded.png) |
-| `vanilla` | `modded` |
+**Choices: `"vanilla",  "moddedsikh",  "moddednonsikh",  "off"`**
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+| | | |
+|:-----:|:-----:|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Harvey_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Harvey_sprite_vanilla.png)| ![Modded Sikh portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Harvey_portrait_sikh.png) ![Modded Sikh character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Harvey_sprite_sikh.png) |  ![Modded Non-Sikh portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Harvey_portrait_round.png) ![Modded Non-Sikh character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Harvey_sprite_round.png) |
+| `vanilla` | `moddedsikh` | `moddednonsikh` |
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### JasVariant
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley variant of Jas previewed here was created by **tenthousandcats**; another variant by **SarahSyna** is available in the options section below. Jas is Afro-Hispanic and lives with her aunt Marnie and cousin Shane, who are both Hispanic.
+Jas is Afro-Latina and lives with her aunt Marnie and godfather Shane, who are both Latine.
 
-Choices: `"vanilla", "modded", "disable"`
+The DSV variant of Jas was created by tenthousandcats based on daeranilen’s work.
+
+**Choices: `"vanilla",  "modded",  "off"`**
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Jas_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Jas_Variant_Modded.png) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Jas_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Jas_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Jas_portrait_10kcats.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Jas_sprite_10kcats.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### JodiVariant
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley variant of Jodi was created by **HopefulFox**. Jodi is Middle Eastern and wears a hijab. A darker-skinned variant created by **tenthousandcats** is available in Jodi's options below.
+Jodi is Iranian and wears a hijab.
 
-Choices: `"vanilla", "modded", "disable"`
+Jodi’s variant was created by tenthousandcats and her hijabs are by HopefulFox.
+
+**Choices: `"vanilla",  "modded",  "off"`**
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Jodi_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Jodi_Variant_Modded.png) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Jodi_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Jodi_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Jodi_portrait_darker.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Jodi_sprite_darker.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### KentVariant
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Kent was created by **SarahSyna**. Kent wears a hearing aid and has a prosthetic leg. 
+Kent is hard-of-hearing and wears a hearing aid; he also has a prosthetic leg.
 
-Choices: `"vanilla", "modded", "disable"`
+The Diverse Stardew Valley version of Kent was created by SarahSyna. 
+
+**Choices: `"vanilla",  "modded",  "off"`**
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Kent_Variant_Vanilla.png) ![Vanilla sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Kent_Variant_VanillaSprite.png) | ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Kent_Variant_Modded.png) ![Modded sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Kent_Variant_ModdedSprite.png) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Kent_portrait_vanilla.png) ![Vanilla sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Kent_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Kent_portrait_modded.png) ![Modded sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Kent_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
+#### KrobusVariant
+<details>
+<summary> Show options and preview</summary>
+
+Krobus is a shadow person who dwells near humans and wears various pieces of human attire. 
+
+**Choices: `"modded",  "off"`**
+
+| |
+|:-----:|
+![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Krobus_portrait.png) ![Modded sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Krobus_sprite.png) |
+| `modded` |
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### LeahVariant
 <details>
 <summary> Show options and preview</summary>
 
-Leah has two variants in Diverse Stardew Valley. The Native American version of Leah was created by **notsnufffie**; the darker-skinned butch version of Leah was created by **rubyquester** and **Lavender**.
+Leah has two Diverse Stardew Valley variants. She is either Native American or a butch, race-unspecified woman of colour. 
 
-Choices: `"vanilla", "native", "butch, "disable"`
+
+> **Note:** The original artist for Indigenous Leah did not specify a particular nation for Leah; the DSV team will be making adjustments in the future for better accuracy.
+
+The Native American version of Leah was created by notsnufffie; the darker-skinned butch version of Leah was created by rubyquester and Lavender.
+
+**Choices: `"vanilla",  "native",  "butch",  "off"`**
 
 | | | |
 |:-----:|:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Leah_Variant_Vanilla.png)| ![Native Am. portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Leah_variant_Modded.png) | ![Butch portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Leah_Variant_Butch.png) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Leah_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Leah_sprite_vanilla.png)| ![Modded indigenous portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Leah_portrait_butch.png) ![Modded indigenous character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Leah_sprite_butch.png) |  ![Modded butch portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Leah_portrait_butch.png) ![Modded butch character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Leah_sprite_native.png) |
 | `vanilla` | `native` | `butch` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### LewisVariant
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Lewis was created by **HanNimble**; Lewis is black.
+The Diverse Stardew Valley version of Lewis is Black.
 
-Choices: `"vanilla", "modded", "disable"`
+Lewis’s modded variant was created by Airyn.
+
+**Choices: `"vanilla",  "modded",  "off"`**
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Lewis_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Lewis_Variant_Modded.png) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Lewis_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Lewis_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Lewis_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Lewis_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### LinusVariant
 <details>
 <summary> Show options and preview</summary>
 
-Linus does not currently have a Diverse Stardew Valley variant.
+The Diverse Stardew Valley version of Linus has a service dog, a golden retriever called Marigold. She is a very good girl. 
 
-Choices: `"vanilla", "disable"`
 
-| |
-|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Linus_Variant_Vanilla.png)|
-| `vanilla` |
+**Note:** Linus doesn’t yet have dialogue about Marigold and she doesn't have festival dialogue. By default, the game will add Marigold as a potential message board requester and Winter Star secret gifter; this can be disabled by installing [Custom NPC Exclusions](https://www.nexusmods.com/stardewvalley/mods/7089) by EscaMMC. As Marigold is a custom NPC, if you remove her from an existing save by removing DSV or changing Linus’s variant to `"off"` or `"vanilla"`, you will get a warning from SMAPI. This can be safely ignored. 
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+Linus’s modded variant makes edits to his heart events so that Marigold is present; if you use other mods that edit the same events, you can disable DSV’s edits for compatibility in Additional Options.
+
+Marigold’s sprites and portrait were created by Airyn, and her dialogue was written by tenthousandcats.
+
+**Note:** Marigold’s schedule may have conflicts with SVE. If you use SVE, you must set Linus to `"off"` or `"vanilla"`.
+
+
+**Choices: `"vanilla",  "modded",  "off"`**
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Linus_portrait.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Linus_Variant_VanillaSprite.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marigold_portrait.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marigold_sprite.png) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
+#### MarlonVariant
+<details>
+<summary> Show options and preview</summary>
+
+The Diverse Stardew Valley version of Marlon is Mongolian.
+
+Marlon’s modded variant was created by Airyn.
+
+**Note:** DSV’s version of Marlon conflicts with SVE. If you use SVE, you must set Marlon to `"off"`.
+
+**Choices: `"vanilla",  "modded",  "off"`**
+
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marlon_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marlon_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marlon_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marlon_sprite_modded.png) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### MarnieVariant
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Marnie is Hispanic, along with her nephew Shane; her niece Jas is Afro-Hispanic. The variant previewed here was created by **hugbeam**; another variant by **SarahSyna** is available in Marnie's options section below.
+The Diverse Stardew Valley version of Marnie is Latina, along with her nephew Shane; her niece Jas is Afro-Latina.
 
-Choices: `"vanilla", "modded", "disable"`
+Marnie’s variant was created by hugbeam.
+
+**Choices: `"vanilla",  "modded",  "off"`**
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Marnie_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Marnie_Variant_Modded.png) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marnie_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marnie_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marnie_portrait_hugbeam.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marnie_sprite_hugbeam.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### MaruVariant
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Maru is mixed-race black. The variant previewed here was created by **Acerbicon**; two other variants by **notsnufffie** and **Lavender** are available in Maru's options section below.
+The Diverse Stardew Valley version of Maru is mixed-race Black and Asian; her father Demetrius is Black and her mother Robin is Vietnamese. She has two artistic styles.
 
-Choices: `"vanilla", "modded", "disable"`
+The original variant for Diverse Stardew Valley was created by notsnufffie; another was created by Lavender. 
 
-| | |
-|:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Maru_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Maru_Variant_Modded.png) |
-| `vanilla` | `modded` |
+If using notsnufffie’s variant, please check your spelling in the config.json! It has three f’s!
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+**Choices: `"vanilla",  "moddedlavender",  "moddednotsnufffie",  "off"`**
+
+| | | |
+|:-----:|:-----:|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Maru_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Maru_sprite_vanilla.png) | ![Lavender's modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Maru_portrait_lavender.png) ![Lavender's modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Maru_sprite_lavender.png) | ![notsnufffie's modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Maru_portrait_notsnufffie.png) ![notsnufffie's modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Maru_sprite_notsnufffie.png) |
+| `vanilla` | `moddedlavender` | `moddednotsnufffie` |
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
+
+
+#### MorrisVariant
+<details>
+<summary>Show options and preview</summary>
+
+Morris does not have a Diverse Stardew Valley variant.
+
+**Note:** DSV’s version of Morris conflicts with SVE. If you use SVE, you must set Morris to `"off"`.
+
+**Choices: `"vanilla",  "off"`**
+
+| |
+|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Morris_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Morris_sprite_vanilla.png) |
+| `vanilla` |
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
 
 #### PamVariant
 <details>
 <summary> Show options and preview</summary>
 
-Pam does not currently have a Diverse Stardew Valley variant.
+The Diverse Stardew Valley version of Pam has a cleft lip and palate that has been surgically repaired.
 
-Choices: `"vanilla", "disable"`
+Pam’s variant was created by fellowclown.
 
+**Choices: `"vanilla",  "modded",  "off"`**
 
-| |
-|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Pam_Variant_Vanilla.png)|
-| `vanilla` |
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Pam_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Pam_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Pam_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Pam_sprite_modded.png) |
+| `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### PennyVariant
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Penny was created by **notsnufffie**. Penny is a transgender woman.
+Penny has multiple variants available: one is mixed-race Black and white with natural coily hair, while the others are white. Penny is a transgender woman in all of her Diverse Stardew Valley variants.
 
-Choices: `"vanilla", "modded", "disable"`
+The mixed-race variant of Penny was created by lezbo.ivy. The two white variants of Penny were created originally by notsnufffie and edited for better representation by Airyn; she has options for either a larger or smaller chest.  
+
+If using Airyn & notsnufffie’s variant, please check your spelling in the config.json! It has three f’s!
+
+**Choices: `"vanilla",  "mixed",  "moddedairynnotsnufffielarge", "moddedairynnotsnufffiesmall",  "off"`**
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Penny_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Penny_Variant_Modded.png) |
-| `vanilla` | `modded` |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Penny_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Penny_sprite_vanilla.png) | ![Modded mixed portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Penny_portrait_mixed.png) ![Modded mixed character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Penny_sprite_mixed.png) |
+| `vanilla` | `mixed` |
+| ![notsnufffie and Airyn's modded portrait with a larger chest](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Penny_portrait_large.png) ![notsnufffie and Airyn's modded character with a larger chest](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Penny_sprite_large.png) | ![notsnufffie and Airyn's modded portrait with a smaller chest](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Penny_portrait_small.png) ![notsnufffie and Airyn's modded character with a smaller chest](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Penny_sprite_small.png) |
+| `moddedairynnotsnufffielarge` | `moddedairynnotsnufffiesmall` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 
@@ -491,144 +588,166 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Pierre was created by **tenthousandcats**; Pierre is Chinese.
+The Diverse Stardew Valley version of Pierre is Chinese; his daughter Abigail is mixed-race Chinese-Filipino.
 
-Choices: `"vanilla", "modded", "disable"`
+Pierre’s variant was created by tenthousandcats.
+
+**Choices: `"vanilla",  "modded",  "off"`**
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Pierre_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Pierre_Variant_Modded.png) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Pierre_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Pierre_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Pierre_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Pierre_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### RobinVariant
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Robin was created by **notsnufffie**. Robin is Vietnamese along with her son Sebastian.
+Robin is Vietnamese, along with her son Sebastian. Her daughter Maru is mixed-race Black and Asian.
+
+The Diverse Stardew Valley version of Robin was created by notsnufffie.
 
 Choices: `"vanilla", "modded", "disable"`
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Robin_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Robin_Variant_Modded.png) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Robin_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Robin_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Robin_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Robin_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### SamVariant
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Sam previewed here was created by **JadeJackalope**; a dark-skinned variant to match his mother Jodi was created by **HopefulFox** and is available in Sam's options below. Sam is a transgender man.
+Sam is mixed-race West Asian and white, like his brother Vincent; he has a lighter or a darker-skinned version to match his mother Jodi, who is Iranian. Sam is a transgender man in all of his Diverse Stardew Valley variants. He has options for a beard, stubble, facial piercings, a binder, and alternate eye colours in Additional Options.
 
-Choices: `"vanilla", "modded", "disable"`
+Both modded versions of Sam were created by Airyn.
 
-| | |
-|:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Sam_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Sam_Variant_Modded.png) |
-| `vanilla` | `modded` |
+**Choices: `"vanilla",  "moddedlighter",  "moddeddarker ",  "off"`**
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+| | | |
+|:-----:|:-----:|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_sprite_vanilla.png) | ![Lavender's modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_portrait_lighter.png) ![Lavender's modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_sprite_lighter.png) | ![notsnufffie's modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_portrait_darker.png) ![notsnufffie's modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_sprite_darker.png) |
+| `vanilla` | `moddedlighter` | `moddeddarker` |
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### SandyVariant
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Sandy was created by **Lavender**. Sandy is from India and wears a hijab.
+The Diverse Stardew Valley version of Sandy is Indian and wears a hijab.
 
-Choices: `"vanilla", "modded", "disable"`
+Sandy’s variant was created by Lavender.
+
+**Note:** DSV’s version of Sandy conflicts with SVE. If you use SVE, you must turn off Sandy’s portraits in SVE’s config.json.
+
+**Choices: `"modded",  "vanilla",  "off"`**
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Sandy_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Sandy_Variant_Modded.png) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sandy_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sandy_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sandy_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sandy_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### SebastianVariant
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Sebastian previewed here was created by **notsnufffie**. A black-haired variant by **tenthousandcats** is available in Sebastian's options section below. Sebastian is Vietnamese along with his mother Robin.
+The Diverse Stardew Valley version of Sebastian is Vietnamese like his mother, Robin. He has either a purple-haired or a black-haired version available. Sebastian has options for glasses and ear piercings available in Additional Options.
 
-Choices: `"vanilla", "modded", "disable"`
+The purple-haired variant of Sebastian was created by notsnufffie, while the black-haired variant was created by tenthousandcats.
 
-| | |
-|:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Sebastian_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Sebastian_Variant_Modded.png) |
-| `vanilla` | `modded` |
+**Choices: `"vanilla",  "moddedblack",  "moddedpurple",  "off"`**
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+| | | |
+|:-----:|:-----:|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sebastian_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sebastian_sprite_vanilla.png) | ![Lavender's modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sebastian_portrait_black.png) ![Lavender's modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sebastian_sprite_black.png) | ![notsnufffie's modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sebastian_portrait_purple.png) ![notsnufffie's modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sebastian_sprite_purple.png) |
+| `vanilla` | `moddedblack` | `moddedpurple` |
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### ShaneVariant
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Shane is Hispanic, along with his aunt Marnie; his cousin Jas is Afro-Hispanic. The variant of Shane previewed here was created by **hugbeam**; another variant by **SarahSyna** is available in Shane's options section below.
+The Diverse Stardew Valley version of Shane is Latine, along with his aunt Marnie. Shane has options for different clothing styles available in Additional Options.
 
-Choices: `"vanilla", "modded", "disable"`
+Shane’s variant was created by hugbeam.
+
+**Choices: `"vanilla", "modded", "off"`**
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Shane_Variant_Vanilla.png) | ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Shane_Variant_Modded.png) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Shane_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Shane_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Shane_portrait_hugbeam.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Shane_sprite_hugbeam.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### VincentVariant
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Vincent is Middle Eastern, along with his mother Jodi and brother Sam, and was created by **tenthousandcats**.
+The Diverse Stardew Valley version of Vincent is mixed-race West Asian and white, along with his brother Sam; his mother Jodi is Iranian.
 
-Choices: `"vanilla", "modded", "disable"`
+Vincent’s modded variant was created by tenthousandcats based on daeranilen’s work.
+
+**Choices: `"vanilla",  "modded",  "off"`**
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Vincent_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Vincent_Variant_Modded.png) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Vincent_Variant_Vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Vincent_Variant_VanillaSprite.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/vincent_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/vincent_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### WillyVariant
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Willy was created by **Wererat2000**. Willy has a prosthetic leg and arm.
+Willy has multiple variants available; he is either Tongan or white, with a prosthetic arm and leg.
 
-Choices: `"vanilla", "modded", "disable"`
+The Tongan versions of Willy were created by Airyn. The prosthetics for Willy’s disabled variants were created by Wererat2000.
+
+**Choices: `"vanilla",  "disabled",  "tongan",  "tongandisabled",  "off"`**
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Willy_Variant_Vanilla.png) ![Vanilla sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Willy_Variant_VanillaSprite.png) | ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Willy_Variant_Modded.png) ![Modded sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Willy_Variant_ModdedSprite.png) |
-| `vanilla` | `modded` |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/willy_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/willy_sprite_vanilla.png) | ![Modded disabled portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/willy_portrait_disabled.png) ![Modded disabled character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/willy_sprite_disabled.png) |
+| `vanilla` | `disabled` |
+| ![Modded Tongan portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/willy_portrait_tonganshort.png) ![Modded Tongan character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/willy_sprite_tonganshort.png) | ![Modded Tongan and disabled portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/willy_portrait_tonganshortdisabled.png) ![Modded Tongan and disabled character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/willy_sprite_tonganshortdisabled.png) |
+| `tongan` | `tongandisabled` |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### WizardVariant
 <details>
 <summary> Show options and preview</summary>
 
-The Wizard does not currently have a Diverse Stardew Valley variant.
+The Diverse Stardew Valley version of Wizard Rasmodius is Chinese. The Wizard has options for various mystical familiars and companions available in Additional Options.
 
-Choices: `"vanilla", "disable"`
+The Wizard’s modded variant was created by DesertDove.
 
-| |
-|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Wizard_Variant_Vanilla.png) ![Vanilla sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Wizard_Variant_VanillaS.png) |
-| `vanilla` |
+**Choices: `"vanilla",  "modded",  "off"`**
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+| | |
+|:-----:|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/wizard_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/wizard_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/wizard_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/wizard_sprite_modded.png) |
+| `vanilla` | `modded` |
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 
@@ -644,10 +763,10 @@ Choices: `"true", "false"`
 
 | | | | | | | |
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-| vanilla, `true`: | ![Abigail vanilla](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Abigail_Maternity_Vanilla.png) | ![Emily vanilla](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Emily_Maternity.png) | ![Haley vanilla](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Haley_Maternity_Vanilla.png) | ![Leah vanilla](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Leah_Maternity_Vanilla.png) | ![Maru vanilla](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Maru_Maternity_Vanilla.png) | ![Penny vanilla](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Penny_Maternity_Vanilla.png) |
-| modded, `true`: | ![Abigail modded](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Abigail_maternity_modded.png) | ![Emily modded](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Emily_Maternity_Vanilla.png) | ![Haley modded](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Haley_Maternity_Modded.png) | ![Leah Native](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Leah_Maternity_Modded.png) | ![Maru modded](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Maternity/Maru_Maternity_Modded.png) | (n/a) |
+| vanilla, `true`: | ![Abigail vanilla](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Abigail_Maternity_Vanilla.png) | ![Emily vanilla](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Emily_Maternity.png) | ![Haley vanilla](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Haley_Maternity_Vanilla.png) | ![Leah vanilla](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Leah_Maternity_Vanilla.png) | ![Maru vanilla](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Maru_Maternity_Vanilla.png) | ![Penny vanilla](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Penny_Maternity_Vanilla.png) |
+| modded, `true`: | ![Abigail modded](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Abigail_maternity_modded.png) | ![Emily modded](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Emily_Maternity_Vanilla.png) | ![Haley modded](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Haley_Maternity_Modded.png) | ![Leah Native](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Leah_Maternity_Modded.png) | ![Maru modded](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Maru_Maternity_Modded.png) | (n/a) |
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 
@@ -698,14 +817,14 @@ Choices: `"vanilla"`, `"plussize"`
 
 |  |  |
 |:---:|:---:|
-| ![Vanilla-size vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Abigail/Abigail_Vanilla_VanillaSize.png) ![Sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Abigail/Abigail_Vanilla_VanillaSizeS.png) | ![Plus-size vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Abigail/Abigail_Vanilla_PlusSize.png) ![Sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Abigail/Abigail_Vanilla_PlusSizeS.png) |
-| ![Vanilla-size modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Abigail/Abigail_Modded_VanillaSize.png) ![Sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Abigail/Abigail_Modded_VanillaSizeS.png) | ![Plus-size modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Abigail/Abigail_Modded_PlusSize.png) ![Sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Abigail/Abigail_Modded_PlusSizeS.png) |
+| ![Vanilla-size vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail/Abigail_Vanilla_VanillaSize.png) ![Sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail/Abigail_Vanilla_VanillaSizeS.png) | ![Plus-size vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail/Abigail_Vanilla_PlusSize.png) ![Sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail/Abigail_Vanilla_PlusSizeS.png) |
+| ![Vanilla-size modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail/Abigail_Modded_VanillaSize.png) ![Sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail/Abigail_Modded_VanillaSizeS.png) | ![Plus-size modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail/Abigail_Modded_PlusSize.png) ![Sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail/Abigail_Modded_PlusSizeS.png) |
 | `vanilla` | `plussize` |
 
 </details>
 
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 
@@ -724,7 +843,7 @@ Choices: `"black"`, `"green"`
 
 |  |  |
 |:---:|:---:|
-| ![Black hair](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_HairColor_Black.png) ![Black hair sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_HairColor_BlackSprite.png) | ![Green hair](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_HairColor_Green.png) ![Green hair sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_HairColor_GreenSprite.png) |
+| ![Black hair](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Caroline/Caroline_HairColor_Black.png) ![Black hair sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Caroline/Caroline_HairColor_BlackSprite.png) | ![Green hair](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Caroline/Caroline_HairColor_Green.png) ![Green hair sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Caroline/Caroline_HairColor_GreenSprite.png) |
 | `black` | `green` |
 
 </details>
@@ -739,7 +858,7 @@ Choices: `"sweatercollar"`, `"stripedknit"`
 |  |  |
 |:---:|:---:|
 | ![Vanilla sweatercollar](http://via.placeholder.com/196) | ![Vanilla stripedknit](http://via.placeholder.com/196) |
-| ![Modded sweatercollar](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_SpringVariant_SweaterCollar.png) | ![Modded stripedknit](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_SpringVariant_StripedKnit.png) |
+| ![Modded sweatercollar](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Caroline/Caroline_SpringVariant_SweaterCollar.png) | ![Modded stripedknit](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Caroline/Caroline_SpringVariant_StripedKnit.png) |
 | `sweatercollar` | `stripedknit` |
 
 </details>
@@ -753,8 +872,8 @@ Choices: `"hat"`, `"nohat"`
 
 |  |  |
 |:---:|:---:|
-| ![Vanilla hat](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_Summervariant_VanillaHat.png) | ![Vanilla no hat](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_Summervariant_VanillaNoHat.png) |
-| ![Modded hat](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_Summervariant_ModdedHat.png) | ![Modded no hat](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_Summervariant_ModdedNoHat.png) |
+| ![Vanilla hat](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Caroline/Caroline_Summervariant_VanillaHat.png) | ![Vanilla no hat](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Caroline/Caroline_Summervariant_VanillaNoHat.png) |
+| ![Modded hat](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Caroline/Caroline_Summervariant_ModdedHat.png) | ![Modded no hat](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Caroline/Caroline_Summervariant_ModdedNoHat.png) |
 | `hat` | `nohat` |
 
 </details>
@@ -768,13 +887,13 @@ Choices: `"indoor"`, `"outdoor"`
 
 |  |  |
 |:---:|:---:|
-| ![Vanilla indoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_FallVariant_VanillaIndoor.png) | ![Vanilla outdoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_FallVariant_VanillaOutdoor.png) |
-| ![Modded indoor](https://via.placeholder.com/192) | ![Modded outdoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Caroline/Caroline_FallVariant_ModdedOutdoor.png) |
+| ![Vanilla indoor](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Caroline/Caroline_FallVariant_VanillaIndoor.png) | ![Vanilla outdoor](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Caroline/Caroline_FallVariant_VanillaOutdoor.png) |
+| ![Modded indoor](https://via.placeholder.com/192) | ![Modded outdoor](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Caroline/Caroline_FallVariant_ModdedOutdoor.png) |
 | `indoor` | `outdoor` |
 
 </details>
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 
@@ -794,12 +913,12 @@ Choices: `"apron"`, `"noapron"`
 
 |  |  |
 |:---:|:---:|
-| ![Apron portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Clint/Clint_Fall_Indoor_Apron.png) ![Apron sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Clint/Clint_Fall_Indoor_Apron%20(2).png) | ![Noapron portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Clint/Clint_Fall_Indoor_NoApron.png) ![Noapron sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Clint/Clint_Fall_Indoor_NoApron%20(2).png) |
+| ![Apron portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Clint/Clint_Fall_Indoor_Apron.png) ![Apron sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Clint/Clint_Fall_Indoor_Apron%20(2).png) | ![Noapron portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Clint/Clint_Fall_Indoor_NoApron.png) ![Noapron sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Clint/Clint_Fall_Indoor_NoApron%20(2).png) |
 | `apron` | `noapron` |
 
 </details>
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 ### Demetrius
@@ -818,12 +937,12 @@ Choices: `"black"`, `"albino"`
 
 |  |  |
 |:---:|:---:|
-| ![Black portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Demetrius/Demetrius_SkinColor_Black1.png) ![Black sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Demetrius/Demetrius_SkinColor_Black1sprite.png) | ![Albino portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Demetrius/Demetrius_SkinColor_Albino1.png) ![Albino sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Demetrius/Demetrius_SkinColor_Albino1sprite.png) |
+| ![Black portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Demetrius/Demetrius_SkinColor_Black1.png) ![Black sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Demetrius/Demetrius_SkinColor_Black1sprite.png) | ![Albino portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Demetrius/Demetrius_SkinColor_Albino1.png) ![Albino sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Demetrius/Demetrius_SkinColor_Albino1sprite.png) |
 | `black` | `albino` |
 
 </details>
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 ### Elliott
@@ -840,7 +959,7 @@ Choices: `"vanilla"`, `"eemiestardew"`, `"sabreene"`
 
 |  |  |
 |:---:|:---:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Elliott_Facing_Side.png) | ![Eemiestardew portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Elliott_Facing_Front.png) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Elliott/Elliott_Facing_Side.png) | ![Eemiestardew portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Elliott/Elliott_Facing_Front.png) |
 | `Vanilla` | `Eemiestardew` |
 
 </details>
@@ -854,7 +973,7 @@ Choices: `"suspenders"`, `"nosuspenders"`
 
 |  |  |
 |:---:|:---:|
-| ![Suspenders portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Elliott_Summer_Indoor_Suspenders.png) ![Suspenders sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Elliott_Summer_Indoor_Suspenders%20(2).png) | ![Nosuspenders portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Elliott_Summer_Indoor_NoSuspenders.png) ![Nosuspenders sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Elliott_Summer_Indoor_NoSuspenders%20(2).png) |
+| ![Suspenders portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Elliott/Elliott_Summer_Indoor_Suspenders.png) ![Suspenders sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Elliott/Elliott_Summer_Indoor_Suspenders%20(2).png) | ![Nosuspenders portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Elliott/Elliott_Summer_Indoor_NoSuspenders.png) ![Nosuspenders sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Elliott/Elliott_Summer_Indoor_NoSuspenders%20(2).png) |
 | `suspenders` | `nosuspenders` |
 
 </details>
@@ -868,14 +987,14 @@ Choices: `"vest"`, `"novest"`
 
 |  |  |
 |:---:|:---:|
-| ![Vest portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Eliott_RainVariant_ModdedVest.png) | ![No vest portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Elliott/Eliott_RainVariant_ModdedNoVest.png) |
+| ![Vest portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Elliott/Eliott_RainVariant_ModdedVest.png) | ![No vest portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Elliott/Eliott_RainVariant_ModdedNoVest.png) |
 | `vest` | `novest` |
 
 </details>
 
 
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 
@@ -895,8 +1014,8 @@ Choices: `"sleeves"`, `"nosleeves"`
 
 |  |  |
 |:---:|:---:|
-| ![Vanilla sleeves](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_SpringOutfit_VanillaSleeves.png) | ![Vanilla nosleeves](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_SpringOutfit_VanillaNoSleeves.png) |
-| ![Modded sleeves](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_SpringOutfit_ModdedSleeves.png) | ![Modded nosleeves](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_SpringOutfit_ModdedNoSleeves.png) |
+| ![Vanilla sleeves](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Emily/Emily_SpringOutfit_VanillaSleeves.png) | ![Vanilla nosleeves](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Emily/Emily_SpringOutfit_VanillaNoSleeves.png) |
+| ![Modded sleeves](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Emily/Emily_SpringOutfit_ModdedSleeves.png) | ![Modded nosleeves](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Emily/Emily_SpringOutfit_ModdedNoSleeves.png) |
 | `sleeves` | `nosleeves` |
 
 </details>
@@ -910,8 +1029,8 @@ Description: Chooses the color of Emily’s rain jacket in spring.
 
 |  |  |
 |:---:|:---:|
-| ![Vanilla pink](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_SpringRain_VanillaPink.png) | ![Vanilla yellow](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_SpringRain_VanillaYellow.png) |
-| ![Modded pink](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_SpringRain_ModdedPink.png) | ![Modded yellow](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_SpringRain_ModdedYellow.png) |
+| ![Vanilla pink](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Emily/Emily_SpringRain_VanillaPink.png) | ![Vanilla yellow](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Emily/Emily_SpringRain_VanillaYellow.png) |
+| ![Modded pink](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Emily/Emily_SpringRain_ModdedPink.png) | ![Modded yellow](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Emily/Emily_SpringRain_ModdedYellow.png) |
 | `pink` | `yellow` |
 
 </details>
@@ -925,8 +1044,8 @@ Choices: `"dress"`, `"shirt"`
 
 |  |  |
 |:---:|:---:|
-| ![Vanilla dress](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_Winter_Dress_NoHat_NoScarf%20(2).png) | ![Vanilla shirt](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_WinterOutfit_VanillaShirt.png) |
-| ![Modded dress](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_Winter_Dress_NoHat_NoScarf.png) | ![Modded shirt](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_WinterOutfit_ModdedShirt.png) |
+| ![Vanilla dress](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Emily/Emily_Winter_Dress_NoHat_NoScarf%20(2).png) | ![Vanilla shirt](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Emily/Emily_WinterOutfit_VanillaShirt.png) |
+| ![Modded dress](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Emily/Emily_Winter_Dress_NoHat_NoScarf.png) | ![Modded shirt](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Emily/Emily_WinterOutfit_ModdedShirt.png) |
 | `dress` | `shirt` |
 
 </details>
@@ -946,13 +1065,13 @@ Note: The modded version of Emily wearing the "dress" outfit is shown here for r
 
 |  |  |
 |:---:|:---:|
-| ![Hat scarf](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_Winter_Dress_Hat_Scarf.png) | ![Nohat scarf](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_Winter_Dress_NoHat_Scarf.png) |
+| ![Hat scarf](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Emily/Emily_Winter_Dress_Hat_Scarf.png) | ![Nohat scarf](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Emily/Emily_Winter_Dress_NoHat_Scarf.png) |
 | `hat, scarf` | `nohat, scarf` |
-| ![Hat noscarf](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_Winter_Dress_Hat_NoScarf.png) | ![](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Emily/Emily_Winter_Dress_NoHat_NoScarf.png) |
+| ![Hat noscarf](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Emily/Emily_Winter_Dress_Hat_NoScarf.png) | ![](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Emily/Emily_Winter_Dress_NoHat_NoScarf.png) |
 | `hat, noscarf` | `nohat, noscarf` |
 
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 
@@ -972,7 +1091,7 @@ Choices: `"green"`, `"pink"`
 
 |  |  |
 |:---:|:---:|
-| ![Green portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Evelyn/Evelyn_Spring_Indoor_Green.png) | ![Pink portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Evelyn/Evelyn_Spring_Indoor_Pink.png) |
+| ![Green portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Evelyn/Evelyn_Spring_Indoor_Green.png) | ![Pink portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Evelyn/Evelyn_Spring_Indoor_Pink.png) |
 | `green` | `pink` |
 
 </details>
@@ -987,7 +1106,7 @@ Choices: `"blue"`, `"pink"`
 
 |  |  |
 |:---:|:---:|
-| ![Vanilla blue](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Evelyn/Evelyn_Summer_Indoor_VanillaBlue.png) | ![Vanilla pink](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Evelyn/Evelyn_Summer_Indoor_VanillaPink.png) |
+| ![Vanilla blue](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Evelyn/Evelyn_Summer_Indoor_VanillaBlue.png) | ![Vanilla pink](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Evelyn/Evelyn_Summer_Indoor_VanillaPink.png) |
 | `blue` | `pink` |
 
 </details>
@@ -1001,12 +1120,12 @@ Choices: `"blue"`, `"pink"`
 
 |  |  |
 |:---:|:---:|
-| ![Hispanic blue](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Evelyn/Evelyn_Winter_Indoor_HispanicBlue.png) | ![Hispanic pink](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Evelyn/Evelyn_Winter_Indoor_HispanicPink.png) |
+| ![Hispanic blue](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Evelyn/Evelyn_Winter_Indoor_HispanicBlue.png) | ![Hispanic pink](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Evelyn/Evelyn_Winter_Indoor_HispanicPink.png) |
 | `blue` | `pink` |
 
 </details>
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 
@@ -1026,7 +1145,7 @@ Choices: `"10kcats"`, `"juelsy"`
 
 |  |  |
 |:---:|:---:|
-| ![10kcats portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/George/George_Spring_Indoor_Clean.png) | ![juelsy portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/George/George_Spring_Indoor%20(2).png) |
+| ![10kcats portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/George/George_Spring_Indoor_Clean.png) | ![juelsy portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/George/George_Spring_Indoor%20(2).png) |
 | `10kcats` | `juelsy` |
 
 </details>
@@ -1040,14 +1159,14 @@ Choices: `"clean"`, `"beard"`
 
 |  |  |
 |:---:|:---:|
-| ![Clean shave portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/George/George_Spring_Indoor_Clean.png) | ![Beard portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/George/George_Spring_Indoor_Beard.png) |
+| ![Clean shave portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/George/George_Spring_Indoor_Clean.png) | ![Beard portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/George/George_Spring_Indoor_Beard.png) |
 | `clean` | `beard` |
 
 </details>
 
 
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 
@@ -1069,7 +1188,7 @@ Choices: `"true"`, `"false"`
 
 |  |  |
 |:---:|:---:|
-| ![Alt true](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Spring_Indoor_AltTrue.png) | ![Alt false](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Spring_Indoor_AltFalse.png) |
+| ![Alt true](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Spring_Indoor_AltTrue.png) | ![Alt false](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Spring_Indoor_AltFalse.png) |
 | `true` | `false` |
 
 </details>
@@ -1085,7 +1204,7 @@ Choices: `"browncam"`, `"blackcam"`, `"nocuffs"`, `"pink"`, `"pinknocuffs"`
 
 |  |  |  |  |  |
 |:---:|:---:|:---:|:---:|:---:|
-| ![browncam](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_spring_indoor_browncam.png) | ![blackcam](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_spring_indoor_blackcam.png) | ![nocuffs](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_spring_indoor_nocuffs.png) | ![pink](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_spring_indoor_pink.png) | ![pinknocuffs](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_spring_indoor_pinknocuffs.png) |
+| ![browncam](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_spring_indoor_browncam.png) | ![blackcam](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_spring_indoor_blackcam.png) | ![nocuffs](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_spring_indoor_nocuffs.png) | ![pink](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_spring_indoor_pink.png) | ![pinknocuffs](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_spring_indoor_pinknocuffs.png) |
 | `browncam` | `blackcam` | `nocuffs` | `pink` | `pinknocuffs` |
 
 </details>
@@ -1099,8 +1218,8 @@ Choices: `"indoor"`, `"beach"`
 
 |  |  |
 |:---:|:---:|
-| ![Vanilla indoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_VanillaIndoor.png) ![Vanilla indoor sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_VanillaIndoorS.png) | ![Vanilla beach](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_VanillaBeach.png) ![Vanilla beach sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_VanillaBeachS.png) |
-| ![Modded indoor](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_ModdedIndoorPink.png) ![Modded indoor sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_summer_ModdedIndoorS.png) | ![Modded beach](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_ModdedBeach.png) ![Modded beach sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_ModdedBeachS.png) |
+| ![Vanilla indoor](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Summer_VanillaIndoor.png) ![Vanilla indoor sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Summer_VanillaIndoorS.png) | ![Vanilla beach](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Summer_VanillaBeach.png) ![Vanilla beach sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Summer_VanillaBeachS.png) |
+| ![Modded indoor](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Summer_ModdedIndoorPink.png) ![Modded indoor sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_summer_ModdedIndoorS.png) | ![Modded beach](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Summer_ModdedBeach.png) ![Modded beach sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Summer_ModdedBeachS.png) |
 | `indoor` | `beach` |
 
 </details>
@@ -1114,7 +1233,7 @@ Choices: `"pink"`, `"purple"`
 
 |  |  |
 |:---:|:---:|
-| ![Pink portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_ModdedIndoorPink.png) ![Pink sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_summer_ModdedIndoorS.png) | ![Purple portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_ModdedIndoorPurple.png) ![Purple sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Summer_Indoor_Purple.png) |
+| ![Pink portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Summer_ModdedIndoorPink.png) ![Pink sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_summer_ModdedIndoorS.png) | ![Purple portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Summer_ModdedIndoorPurple.png) ![Purple sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Summer_Indoor_Purple.png) |
 | `pink` | `purple` |
 
 </details>
@@ -1128,8 +1247,8 @@ Choices: `"red"`, `"blue"`
 
 |  |  |
 |:---:|:---:|
-| ![Vanilla red](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Fall_Indoor_Rain_VanillaRed.png) | ![Vanilla blue](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Fall_Indoor_Rain_Vanillablue.png) |
-| ![Modded red](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Fall_Indoor_ModdedRed.png) | ![Modded blue](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Fall_Indoor_ModdedBlue.png) |
+| ![Vanilla red](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Fall_Indoor_Rain_VanillaRed.png) | ![Vanilla blue](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Fall_Indoor_Rain_Vanillablue.png) |
+| ![Modded red](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Fall_Indoor_ModdedRed.png) | ![Modded blue](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Fall_Indoor_ModdedBlue.png) |
 | `red` | `blue` |
 
 </details>
@@ -1143,15 +1262,15 @@ Choices: `"grey"`, `"pink"`
 
 |  |  |
 |:---:|:---:|
-| ![Vanilla grey](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Winter_Indoor_VanillaGrey.png) | ![Vanilla pink](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Winter_Indoor_VanillaPink.png) |
-| ![Modded grey](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Winter_Indoor_ModdedGrey.png) | ![Modded pink](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Haley/Haley_Winter_Indoor_ModdedPink.png) |
+| ![Vanilla grey](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Winter_Indoor_VanillaGrey.png) | ![Vanilla pink](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Winter_Indoor_VanillaPink.png) |
+| ![Modded grey](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Winter_Indoor_ModdedGrey.png) | ![Modded pink](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Haley/Haley_Winter_Indoor_ModdedPink.png) |
 | `grey` | `pink` |
 
 </details>
 
 
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 ### Harvey
@@ -1170,7 +1289,7 @@ Choices: `"sikh"`, `"nonsikh"`, `"nonsikhround"`
 
 |  |  |  |
 |:---:|:---:|:---:|
-| ![Sikh portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Punjabi_Sikh.png) | ![Non-Sikh portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Punjabi_NonSikh.png) | ![Non-Sikh round beard portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Punjabi_NonSikhR.png) |
+| ![Sikh portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/Harvey_Punjabi_Sikh.png) | ![Non-Sikh portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/Harvey_Punjabi_NonSikh.png) | ![Non-Sikh round beard portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/Harvey_Punjabi_NonSikhR.png) |
 | `sikh` | `nonsikh` | `nonsikhround` |
 
 </details>
@@ -1184,7 +1303,7 @@ Choices: `"vest"`, `"novest"`
 
 |  |  |
 |:---:|:---:|
-| ![Vest portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Spring_Indoor_Vest%202.png) | ![No vest portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Spring_Indoor_NoVest%202.png) |
+| ![Vest portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/Harvey_Spring_Indoor_Vest%202.png) | ![No vest portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/Harvey_Spring_Indoor_NoVest%202.png) |
 | `vest` | `novest` |
 
 </details>
@@ -1198,7 +1317,7 @@ Choices: `"blackredscarf"`, `"brownnoscarf"`
 
 |  |  |
 |:---:|:---:|
-| ![Black with red scarf](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Fall_Indoor_Rain_BlackRedScarf%202.png) | ![Brown with no scarf](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/Harvey_Fall_Indoor_Rain_BrownNoScarf%202.png) |
+| ![Black with red scarf](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/Harvey_Fall_Indoor_Rain_BlackRedScarf%202.png) | ![Brown with no scarf](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/Harvey_Fall_Indoor_Rain_BrownNoScarf%202.png) |
 | `blackredscarf` | `brownnoscarf` |
 
 </details>
@@ -1212,7 +1331,7 @@ Choices: `"blue"`, `"orange"`, `"purple"`
 
 |  |  |  |
 |:---:|:---:|:---:|
-| ![Spring rain blue](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Blue/Harvey_Spring_Indoor_Rain.png) | ![Spring rain orange](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Orange/Harvey_Spring_Indoor_Rain.png) | ![Spring rain purple](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Purple/Harvey_Spring_Indoor_Rain.png) |
+| ![Spring rain blue](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/SikhP/Blue/Harvey_Spring_Indoor_Rain.png) | ![Spring rain orange](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/SikhP/Orange/Harvey_Spring_Indoor_Rain.png) | ![Spring rain purple](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/SikhP/Purple/Harvey_Spring_Indoor_Rain.png) |
 | `blue` | `orange` | `purple` |
 
 </details>
@@ -1225,7 +1344,7 @@ Choices: `"blue"`, `"orange"`, `"purple"`
 
 |  |  |  |
 |:---:|:---:|:---:|
-| ![Summer rain blue](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Blue/Harvey_Summer_Indoor_Rain.png) | ![Summer rain orange](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Orange/Harvey_Summer_Indoor_Rain.png) | ![Summer rain purple](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Purple/Harvey_Summer_Indoor_Rain.png) |
+| ![Summer rain blue](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/SikhP/Blue/Harvey_Summer_Indoor_Rain.png) | ![Summer rain orange](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/SikhP/Orange/Harvey_Summer_Indoor_Rain.png) | ![Summer rain purple](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/SikhP/Purple/Harvey_Summer_Indoor_Rain.png) |
 | `blue` | `orange` | `purple` |
 
 </details>
@@ -1238,7 +1357,7 @@ Choices: `"blue"`, `"orange"`, `"purple"`
 
 |  |  |  |
 |:---:|:---:|:---:|
-| ![Fall indoor blue](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Blue/Harvey_Fall_Indoor.png) | ![Fall indoor orange](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Orange/Harvey_Fall_Indoor.png) | ![Fall indoor purple](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Blue/Harvey_Fall_Indoor.png) |
+| ![Fall indoor blue](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/SikhP/Blue/Harvey_Fall_Indoor.png) | ![Fall indoor orange](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/SikhP/Orange/Harvey_Fall_Indoor.png) | ![Fall indoor purple](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/SikhP/Blue/Harvey_Fall_Indoor.png) |
 | `blue` | `orange` | `purple` |
 
 </details>
@@ -1251,13 +1370,13 @@ Choices: `"blue"`, `"orange"`, `"purple"`
 
 |  |  |  |
 |:---:|:---:|:---:|
-| ![Winter snow blue](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Blue/Harvey_Winter_Outdoor.png) | ![Winter snow orange](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Orange/Harvey_Winter_Outdoor.png) | ![Winter snow purple](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Harvey/SikhP/Blue/Harvey_Winter_Outdoor.png) |
+| ![Winter snow blue](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/SikhP/Blue/Harvey_Winter_Outdoor.png) | ![Winter snow orange](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/SikhP/Orange/Harvey_Winter_Outdoor.png) | ![Winter snow purple](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Harvey/SikhP/Blue/Harvey_Winter_Outdoor.png) |
 | `blue` | `orange` | `purple` |
 
 </details>
 
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 ### Jas
@@ -1278,12 +1397,12 @@ Note: Jas's spring and summer sunny-weather outfits are shown here for reference
 
 |  |  |
 |:---:|:---:|
-| ![Jas 10kcats portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jas/Jas_Spring_Indoor.png) ![Jas 10kcats sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jas/Jas_spring_indoor%203.png) | ![Jas SarahSyna portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jas/Jas_Spring_Indoor%202.png) ![Jas SarahSyna sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jas/Jas_Spring_Indoor%204.png) |
+| ![Jas 10kcats portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Jas/Jas_Spring_Indoor.png) ![Jas 10kcats sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Jas/Jas_spring_indoor%203.png) | ![Jas SarahSyna portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Jas/Jas_Spring_Indoor%202.png) ![Jas SarahSyna sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Jas/Jas_Spring_Indoor%204.png) |
 | `10kcats` | `sarahsyna` |
 
 </details>
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 ### Jodi
@@ -1304,7 +1423,7 @@ Note: Jodi's summer and fall sunny-weather outfits are shown here for reference.
 
 |  |  |
 |:---:|:---:|
-| ![Lighter portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jodi/Jodi_Summer_Indoor%204.png) | ![Darker portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jodi/Jodi_Summer_Indoor%203.png) |
+| ![Lighter portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Jodi/Jodi_Summer_Indoor%204.png) | ![Darker portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Jodi/Jodi_Summer_Indoor%203.png) |
 | `lighter` | `darker` |
 
 </details>
@@ -1318,7 +1437,7 @@ Choices: `"lavender"`, `"mint"`
 
 |  |  |
 |:---:|:---:|
-| ![Lavender portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jodi/Jodi_Spring_Indoor_Rain_Lavender.png) | ![Mint portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jodi/Jodi_Spring_Indoor_Rain_Mint.png) |
+| ![Lavender portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Jodi/Jodi_Spring_Indoor_Rain_Lavender.png) | ![Mint portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Jodi/Jodi_Spring_Indoor_Rain_Mint.png) |
 | `lavender` | `mint` |
 
 </details>
@@ -1332,12 +1451,12 @@ Choices: `"orange"`, `"pink"`
 
 |  |  |
 |:---:|:---:|
-| ![Orange portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jodi/Jodi_Fall_Indoor_Orange.png) | ![Pink portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Jodi/Jodi_Fall_Indoor_Pink.png) |
+| ![Orange portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Jodi/Jodi_Fall_Indoor_Orange.png) | ![Pink portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Jodi/Jodi_Fall_Indoor_Pink.png) |
 | `orange` | `pink` |
 
 </details>
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 
@@ -1359,7 +1478,7 @@ Note: This choice only applies to the vanilla and Native American versions of Le
 
 |  |  |  |  |
 |:---:|:---:|:---:|:---:|
-| ![Vanilla dress](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Spring_Indoor_Dress%202.png) | ![Native dress](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Spring_Indoor_Dress.png) | ![Vanilla pants](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Spring_Indoor_Pants%202.png) | ![Native pants](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Spring_Indoor_Pants.png) |
+| ![Vanilla dress](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Spring_Indoor_Dress%202.png) | ![Native dress](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Spring_Indoor_Dress.png) | ![Vanilla pants](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Spring_Indoor_Pants%202.png) | ![Native pants](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Spring_Indoor_Pants.png) |
 |  | `dress` | `pants` |  |
 
 </details>
@@ -1373,7 +1492,7 @@ Choices: `"midriff"`, `"nomidriff"`
 
 |  |  |  |  |  |  |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| ![Vanilla midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_Midriff%202.png) | ![Native midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_Midriff.png) | ![Butch midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Leah/Leah_Summer_Indoor_Midriff.png) | ![Vanilla no midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_NoMidriff%202.png) | ![Native no midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_NoMidriff.png) | ![Butch no midriff](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Leah/Leah_Summer_Indoor_NoMidriff.png) |
+| ![Vanilla midriff](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_Midriff%202.png) | ![Native midriff](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_Midriff.png) | ![Butch midriff](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Leah/Leah_Summer_Indoor_Midriff.png) | ![Vanilla no midriff](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_NoMidriff%202.png) | ![Native no midriff](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Summer_Indoor_NoMidriff.png) | ![Butch no midriff](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Leah/Leah_Summer_Indoor_NoMidriff.png) |
 | | `midriff` | | | `nomidriff` | |
 
 </details>
@@ -1390,7 +1509,7 @@ NOTE: This choice only applies to the vanilla and Native American versions of Le
 
 |  |  |  |  |
 |:---:|:---:|:---:|:---:|
-| ![Vanilla dress](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Fall_Indoor_Dress%202.png) | ![Native dress](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Fall_Indoor_Dress.png) | ![Vanilla pants](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Fall_Indoor_Pants%202.png) | ![Native pants](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Fall_Indoor_Pants.png) |
+| ![Vanilla dress](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Fall_Indoor_Dress%202.png) | ![Native dress](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Fall_Indoor_Dress.png) | ![Vanilla pants](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Fall_Indoor_Pants%202.png) | ![Native pants](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Fall_Indoor_Pants.png) |
 | `dress` | `dress` | `pants` | `pants` |
 
 </details>
@@ -1411,15 +1530,15 @@ The butch version of Leah is not affected by this option.
 
 |  |  |
 |:---:|:---:|
-| ![Blue up portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Blue_Up%202.png) ![Blue up sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Blue_Up.png) | ![Blue down portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Blue_Down%202.png) ![Blue down sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Blue_Down.png) |
+| ![Blue up portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Blue_Up%202.png) ![Blue up sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Blue_Up.png) | ![Blue down portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Blue_Down%202.png) ![Blue down sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Blue_Down.png) |
 | `blue, up` | `blue, down` |
-| ![Red up portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Red_Up%202.png) ![Red up sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Red_Up.png) | ![Red down portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Red_Down%202.png) ![Red down sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Red_Down.png) |
+| ![Red up portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Red_Up%202.png) ![Red up sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Red_Up.png) | ![Red down portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Red_Down%202.png) ![Red down sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Leah/Leah_Winter_Outdoor_Red_Down.png) |
 | `red, up` | `red, down` |
 
 </details>
 
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 ### Marnie
@@ -1440,12 +1559,12 @@ Note: Marnie's spring & summer sunny-weather outfits are shown here for referenc
 
 |  |  |
 |:---:|:---:|
-| ![Sarahsyna portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Marnie/Marnie_Spring_Indoor%203.png) ![SarahSyna sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Marnie/Marnie_Spring_Indoor.png) | ![hugbeam portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Marnie/Marnie_Spring_Indoor%202.png) ![hugbeam sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Marnie/Marnie_Spring.png) |
+| ![Sarahsyna portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Marnie/Marnie_Spring_Indoor%203.png) ![SarahSyna sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Marnie/Marnie_Spring_Indoor.png) | ![hugbeam portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Marnie/Marnie_Spring_Indoor%202.png) ![hugbeam sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Marnie/Marnie_Spring.png) |
 | `sarahsyna` | `hugbeam` |
 
 </details>
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 ### Maru
@@ -1466,7 +1585,7 @@ Note: Maru's fall sunny-weather outfits are shown here for reference.
 
 |  |  |  |
 |:---:|:---:|:---:|
-| ![notsnufffie portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor%204.png) ![notsnufffie sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor%202.png) | ![Lavender portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Maru/Maru_Fall_Indoor.png) ![Lavender sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Maru/Maru_Fall_Indoor.pngS) | ![acerbicon portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor%203.png) ![acerbicon sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor.png) |
+| ![notsnufffie portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor%204.png) ![notsnufffie sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor%202.png) | ![Lavender portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Maru/Maru_Fall_Indoor.png) ![Lavender sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Maru/Maru_Fall_Indoor.pngS) | ![acerbicon portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor%203.png) ![acerbicon sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Maru/Maru_Fall_Indoor.png) |
 | `notsnufffie` | `lavender` | `acerbicon` |
 
 </details>
@@ -1481,7 +1600,7 @@ Note: The vanilla version of Maru is displayed here for reference, but the choic
 
 |  |  |  |
 |:---:|:---:|:---:|
-| ![lightscrubs portrait](http://via.placeholder.com/192) ![lightscrubs sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_LightScrubs.png) | ![darkscrubs portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_DarkScrubs.png) ![darkscrubs sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_DarkScrubs%202.png) | ![white portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_White.png) ![white sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Maru_Hospital_White%202.png) |
+| ![lightscrubs portrait](http://via.placeholder.com/192) ![lightscrubs sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Maru/Maru_Hospital_LightScrubs.png) | ![darkscrubs portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Maru/Maru_Hospital_DarkScrubs.png) ![darkscrubs sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Maru/Maru_Hospital_DarkScrubs%202.png) | ![white portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Maru/Maru_Hospital_White.png) ![white sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Maru/Maru_Hospital_White%202.png) |
 | `lightscrubs` | `darkscrubs` | `white` |
 
 </details>
@@ -1495,12 +1614,12 @@ Choices: `"overalls"`, `"apron"`
 
 |  |  |
 |:---:|:---:|
-| ![Overalls portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Spring/Maru_Spring_Indoor_Overalls%203.png) ![Overalls sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Spring/Maru_Spring_Indoor_Overalls%206.png) | ![Apron portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Spring/Maru_Spring_Indoor_Apron%203.png) ![Apron sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Maru/Spring/Maru_Spring_Indoor_Apron%206.png) |
+| ![Overalls portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Maru/Spring/Maru_Spring_Indoor_Overalls%203.png) ![Overalls sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Maru/Spring/Maru_Spring_Indoor_Overalls%206.png) | ![Apron portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Maru/Spring/Maru_Spring_Indoor_Apron%203.png) ![Apron sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Maru/Spring/Maru_Spring_Indoor_Apron%206.png) |
 | `overalls` | `apron` |
 
 </details>
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 ### Pam
@@ -1518,12 +1637,12 @@ Choices: `"dress"`, `"pants"`
 
 |  |  |
 |:---:|:---:|
-| ![Dress portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Pam/Pam_Summer_Indoor_Dress%202.png) ![Dress sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Pam/Pam_Summer_Indoor_Dress.png) | ![Pants portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Pam/Pam_Summer_Indoor_Pants%202.png) ![Pants sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Pam/Pam_Summer_Indoor_Pants.png) |
+| ![Dress portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Pam/Pam_Summer_Indoor_Dress%202.png) ![Dress sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Pam/Pam_Summer_Indoor_Dress.png) | ![Pants portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Pam/Pam_Summer_Indoor_Pants%202.png) ![Pants sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Pam/Pam_Summer_Indoor_Pants.png) |
 | `dress` | `pants` |
 
 </details>
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 
@@ -1543,7 +1662,7 @@ Choices: `"hat"`, `"nohat"`
 
 |  |  |
 |:---:|:---:|
-| ![Hat portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Penny/Penny_Summer_Indoor_Hat.png) | ![No hat portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Penny/Penny_Summer_Indoor_NoHat.png) |
+| ![Hat portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Penny/Penny_Summer_Indoor_Hat.png) | ![No hat portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Penny/Penny_Summer_Indoor_NoHat.png) |
 | `hat` | `nohat` |
 
 </details>
@@ -1557,13 +1676,13 @@ Choices: `"hat"`, `"nohat"`
 
 |  |  |
 |:---:|:---:|
-| ![Hat portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Penny/Penny_Fall_Indoor_Hat.png) | ![No hat portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Penny/Penny_Fall_Indoor_NoHat.png) |
+| ![Hat portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Penny/Penny_Fall_Indoor_Hat.png) | ![No hat portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Penny/Penny_Fall_Indoor_NoHat.png) |
 | `hat` | `nohat` |
 
 </details>
 
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 ### Robin
@@ -1582,13 +1701,13 @@ Choices: `"down"`, `"up"`
 
 |  |  |
 |:---:|:---:|
-| ![Vanilla down portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Robin/Robin_Spring_Indoor_Rain_Down%203.png) | ![Vanilla up portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Robin/Robin_Spring_Indoor_Rain_Up%203.png) |
-| ![Modded down portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Robin/Robin_Spring_Indoor_Rain_Down%204.png) | ![Modded up portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Robin/Robin_Spring_Indoor_Rain_Up%204.png) |
+| ![Vanilla down portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Robin/Robin_Spring_Indoor_Rain_Down%203.png) | ![Vanilla up portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Robin/Robin_Spring_Indoor_Rain_Up%203.png) |
+| ![Modded down portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Robin/Robin_Spring_Indoor_Rain_Down%204.png) | ![Modded up portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Robin/Robin_Spring_Indoor_Rain_Up%204.png) |
 | `down` | `up` |
 
 </details>
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 ### Sam
@@ -1607,7 +1726,7 @@ Choices: `"lighter"`, `"darker"`
 
 |  |  |
 |:---:|:---:|
-| ![Lighter portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sam/Sam_Fall_Indoor.png) | ![Darker portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sam/Sam_Fall_Indoor%202.png) |
+| ![Lighter portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Sam/Sam_Fall_Indoor.png) | ![Darker portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Sam/Sam_Fall_Indoor%202.png) |
 | `lighter` | `darker` |
 
 </details>
@@ -1621,7 +1740,7 @@ Choices: `"lightred"`, `"darkred"`
 
 |  |  |
 |:---:|:---:|
-| ![Light red portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sam/Sam_Summer_Indoor_Rain_LightRed.png) | ![Dark red portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sam/Sam_Summer_Indoor_Rain_DarkRed.png) |
+| ![Light red portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Sam/Sam_Summer_Indoor_Rain_LightRed.png) | ![Dark red portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Sam/Sam_Summer_Indoor_Rain_DarkRed.png) |
 | `lightred` | `darkred` |
 
 </details>
@@ -1635,13 +1754,13 @@ Choices: `"true"`, `"false"`
 
 |  |  |
 |:---:|:---:|
-| ![Alt hat portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sam/Sam_Winter_Outdoor_AltHat%203.png) | ![Regular hat portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sam/Sam_Winter_Outdoor%206.png) |
+| ![Alt hat portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Sam/Sam_Winter_Outdoor_AltHat%203.png) | ![Regular hat portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Sam/Sam_Winter_Outdoor%206.png) |
 | `true` | `false` |
 
 </details>
 
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 ### Sandy
@@ -1660,12 +1779,12 @@ Choices: `"side"`, `"front"`
 
 |  |  |
 |:---:|:---:|
-| ![Side facing portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sandy/Sandy_Fall%204.png) | ![Front facing portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sandy/Sandy_Fall%202.png) |
+| ![Side facing portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Sandy/Sandy_Fall%204.png) | ![Front facing portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Sandy/Sandy_Fall%202.png) |
 | `side` | `front` |
 
 </details>
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 ### Sebastian
@@ -1682,7 +1801,7 @@ Choices: `"black"`, `"purple"`
 
 |  |  |
 |:---:|:---:|
-| ![Black hair portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Spring_Indoor.png) ![Black hair sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Spring_Indoor%203.png) | ![Purple hair portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Spring_Indoor%202.png) ![Purple hair sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Spring_Indoor%204.png) |
+| ![Black hair portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Sebastian/Sebastian_Spring_Indoor.png) ![Black hair sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Sebastian/Sebastian_Spring_Indoor%203.png) | ![Purple hair portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Sebastian/Sebastian_Spring_Indoor%202.png) ![Purple hair sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Sebastian/Sebastian_Spring_Indoor%204.png) |
 | `black` | `purple` |
 
 </details>
@@ -1696,7 +1815,7 @@ Choices: `"true"`, `"false"`
 
 |  |  |
 |:---:|:---:|
-| ![Alt hoodie portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Spring_Indoor_Alt.png) | ![Regular hoodie portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Spring_Indoor%205.png) |
+| ![Alt hoodie portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Sebastian/Sebastian_Spring_Indoor_Alt.png) | ![Regular hoodie portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Sebastian/Sebastian_Spring_Indoor%205.png) |
 | `true` | `false` |
 
 </details>
@@ -1710,7 +1829,7 @@ Choices: `"true"`, `"false"`
 
 |  |  |
 |:---:|:---:|
-| ![Ponytail portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Summer_Indoor_Ponytail.png) | ![No ponytail portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Summer_Indoor.png) |
+| ![Ponytail portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Sebastian/Sebastian_Summer_Indoor_Ponytail.png) | ![No ponytail portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Sebastian/Sebastian_Summer_Indoor.png) |
 | `true` | `false` |
 
 </details>
@@ -1724,12 +1843,12 @@ Choices: `"jacket"`, `"nojacket"`
 
 |  |  |
 |:---:|:---:|
-| ![Jacket portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Winter_Indoor_Jacket.png) | ![No jacket portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Sebastian/Sebastian_Winter_Indoor_NoJacket.png) |
+| ![Jacket portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Sebastian/Sebastian_Winter_Indoor_Jacket.png) | ![No jacket portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Sebastian/Sebastian_Winter_Indoor_NoJacket.png) |
 | `jacket` | `nojacket` |
 
 </details>
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 ### Shane
@@ -1750,7 +1869,7 @@ NOTE: Shane's summer and fall, `"neat"` version (see below) sunny-weather outfit
 
 |  |  |
 |:---:|:---:|
-| ![Hugbeam portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor%203.png) ![Hugbeam sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor.png) | ![SarahSyna portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor%204.png) ![SarahSyna sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor%202.png) |
+| ![Hugbeam portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor%203.png) ![Hugbeam sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor.png) | ![SarahSyna portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor%204.png) ![SarahSyna sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor%202.png) |
 | `hugbeam` | `SarahSyna` |
 
 </details>
@@ -1770,13 +1889,13 @@ Description: Chooses how much care Shane takes in his appearance.
 
 |  |  | 
 |:---:|:---:|
-| ![Neat summer rain portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor_Rain%202.png) ![Neat sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor_Rain%204.png) | ![Messy summer rain portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor_Rain.png) ![Messy sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor_Rain%203.png) |
-| ![Neat winter portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Winter_Indoor%202.png) ![Neat sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Winter_Indoor%204.png) | ![Messy winter portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Winter_Indoor.png) ![Messy sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Shane/Shane_Winter_Indoor%203.png) |
+| ![Neat summer rain portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor_Rain%202.png) ![Neat sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor_Rain%204.png) | ![Messy summer rain portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor_Rain.png) ![Messy sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Shane/Shane_Summer_Indoor_Rain%203.png) |
+| ![Neat winter portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Shane/Shane_Winter_Indoor%202.png) ![Neat sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Shane/Shane_Winter_Indoor%204.png) | ![Messy winter portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Shane/Shane_Winter_Indoor.png) ![Messy sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Shane/Shane_Winter_Indoor%203.png) |
 | `neat` | `messy` |
 
 </details>
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 ### Willy
@@ -1797,12 +1916,12 @@ NOTE: The vanilla version of Willy is shown here for reference, but the choice a
 
 |  |  |
 |:---:|:---:|
-| ![Cap portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Willy/Willy_Winter_Cap%202.png) ![Cap sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Willy/Willy_Winter_Cap.png) | ![Beanie portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Willy/Willy_Winter_Beanie%202.png) ![Beanie sprite](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Outfits/Willy/Willy_Winter_Beanie.png) |
+| ![Cap portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Willy/Willy_Winter_Cap%202.png) ![Cap sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Willy/Willy_Winter_Cap.png) | ![Beanie portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Willy/Willy_Winter_Beanie%202.png) ![Beanie sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Outfits/Willy/Willy_Winter_Beanie.png) |
 | `cap` | `beanie` |
 
 </details>
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 
@@ -1829,6 +1948,6 @@ Choices: `""`, `""`
 
 </details>
 
-[Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
