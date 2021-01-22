@@ -1023,3 +1023,9 @@ Description: Chooses whether the Wizard Rasmodius has various spirit familiars t
 
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
+
+
+Congratulations on reaching the end of the main mod's configuration wiki, and thanks for using Diverse Stardew Valley! We hope you enjoy it. 
+If you have any questions, requests, or just want to chat about the mod, please feel free to join our [Discord server](https://discordapp.com/invite/gYBJ9sc)!
+
+<img src="https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/Logo_of_Stardew_VaDSVlogo.png" alt="Diverse Stardew Valley logo" width="25%" height="auto" align="center"></img>
