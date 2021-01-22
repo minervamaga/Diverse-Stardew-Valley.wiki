@@ -100,9 +100,9 @@ The original modded straight-size version of Abigail was created by notsnufffie,
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla straight size portrait](https://via.placeholder.com/192) ![Vanilla straight size character](https://via.placeholder.com/64) | ![Modded straight size portrait](https://via.placeholder.com/192) ![Modded straight size character](https://via.placeholder.com/64) |
+| ![Vanilla straight size portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail_portrait_vanillastraight.png) ![Vanilla straight size character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail_sprite_vanillastraight.png) | ![Modded straight size portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail_portrait_moddedstraight.png) ![Modded straight size character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail_sprite_moddedstraight.png) |
 | `vanillastraightsize` | `moddedstraightsize` |
-| ![Vanilla plus size portrait](https://via.placeholder.com/192) ![Vanilla plus size character](https://via.placeholder.com/64) | ![Modded plus size portrait](https://via.placeholder.com/192) ![Modded plus size character](https://via.placeholder.com/64) |
+| ![Vanilla plus size portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail_portrait_vanillaplus.png) ![Vanilla plus size character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail_sprite_vanillaplus.png) | ![Modded plus size portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail_portrait_moddedplus.png) ![Modded plus size character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail_sprite_moddedplus.png) |
 | `vanillaplussize` | `moddedplussize` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -116,11 +116,11 @@ Alex has two Diverse Stardew Valley variants, along with his grandparents, Georg
 
 The Samoan version of Alex was created by notsnufffie; the Latino version was created by Lavender; Samoan Alex's tattoos were created by Airyn.
 
-**`Choices: "vanilla",  "latine",  "samoan",  "off"`**
+**Choices: `"vanilla",  "latine",  "samoan",  "off"`**
 
 | | | |
 |:-----:|:-----:| :-----: |
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Alex_Variant_Vanilla.png) ![Vanilla character](https://via.placeholder.com/64) | ![Latine portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Alex_Variant_Hispanic.png) ![Latine character](https://via.placeholder.com/64) | ![Samoan portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Alex_Variant_Samoan.png) ![Samoan character](https://via.placeholder.com/64) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_sprite_vanilla.png) | ![Latine portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_portrait_latinx.png) ![Latine character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_sprite_latinx.png) | ![Samoan portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_portrait_samoan.png) ![Samoan character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_sprite_samoan.png) |
 | `vanilla` | `latine` | `samoan` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -134,11 +134,11 @@ Caroline is Filipino; her daughter Abigail is mixed-race Chinese-Filipino.
 
 The Diverse Stardew Valley version of Caroline was created by notsnufffie.
 
-**`Choices: `"vanilla", "modded", "off"``**
+**Choices: `"vanilla", "modded", "off"`**
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Caroline_Variant_Vanilla.png) ![Vanilla character](https://via.placeholder.com/64) | ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Caroline_Variant_Modded.png) ![Modded character](https://via.placeholder.com/64) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Caroline_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Caroline_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Caroline_portrait_moddednatural.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Caroline_sprite_moddednatural.png) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -152,12 +152,12 @@ Clint has visual impairment and is legally blind; he uses a white cane and wears
 
 The Diverse Stardew Valley version of Clint was created by Airyn.
 
-**`Choices: "vanilla", “modded”, "off"`**
+**Choices: `"vanilla", “modded”, "off"`**
 
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Clint_Variant_Vanilla.png) ![Vanilla character](https://via.placeholder.com/64) | ![Modded portrait](https://via.placeholder.com/192) ![Modded character](https://via.placeholder.com/64) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Clint_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Clint_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Clint_portrait_noscars.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Clint_sprite_noscars.png) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -167,13 +167,15 @@ The Diverse Stardew Valley version of Clint was created by Airyn.
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Demetrius was created by **notsnufffie**. Demetrius is redesigned with a darker skintone and curly black hair. 
+Demetrius has two variants: one is redesigned with a darker skintone and curly black hair, while the other uses the same redesigned hair and facial features but has albinism. 
 
-Choices: `"vanilla", "modded", "disable"`
+Both Diverse Stardew Valley versions of Demetrius were created by notsnufffie. 
+
+**Choices: `"vanilla",  "moddeddarkskin",  "moddedalbino",  "off"`**
 
 | | | |
 |:-----:|:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Demetrius_Variant_Vanilla.png) ![Vanilla character](https://via.placeholder.com/64) | ![Modded darker portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Demetrius_Variant_Modded.png) ![Modded darker character](https://via.placeholder.com/64) | ![Modded albino portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Demetrius_Variant_Modded.png) ![Modded albino character](https://via.placeholder.com/64) 
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Demetrius_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Demetrius_sprite_vanilla.png) | ![Modded darker portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Demetrius_portrait_dark.png) ![Modded darker character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Demetrius_sprite_dark.png) | ![Modded albino portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Demetrius_portrait_albino.png) ![Modded albino character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Demetrius_sprite_albino.png) 
 | `vanilla` | `moddeddarker` | `moddedalbino` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -183,13 +185,15 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Elliott was created by **notsnufffie**. Elliott is black with long, cuffed dreadlocks and an ear piercing.
+Elliott is Black and has long, cuffed dreadlocks and an ear piercing.
 
-Choices: `"vanilla", "modded", "disable"`
+The Diverse Stardew Valley version of Elliott was created by notsnufffie. 
+
+**Choices: `"vanilla",  "modded",  "off"`**
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Elliott_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Elliott_Variant_Modded.png) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Elliott_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Elliott_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Elliott_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Elliott_sprite_modded.png) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -199,14 +203,16 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley variant of Emily was created by **notsnufffie** and **Acerbicon**. Emily is black, along with her sister Haley; she has natural black hair dyed blue.
+Emily has two Diverse Stardew Valley variants, along with her sister Haley. She is either Black or Romani; both versions have natural hair dyed blue. Emily has the option of tattoos in Additional Options.
 
-Choices: `"vanilla", "modded", "disable"`
+The Black variant of Emily was created by notsnufffie and Acerbicon, while the Romani variant was created by Airyn.
 
-| | |
-|:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Emily_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Emily_Variant_Modded.png) |
-| `vanilla` | `modded` |
+**`Choices: "vanilla",  "black",  "romani",  "off"`**
+
+| | | |
+|:-----:|:-----:|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_sprite_vanilla.png)| ![Modded Black portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_portrait_black.png) ![Modded Black character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_sprite_black.png) |  ![Modded Romani portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_portrait_romani.png) ![Modded Romani character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_sprite_romani.png) |
+| `vanilla` | `black` | `romani` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
@@ -215,15 +221,16 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
-Evelyn has two Diverse Stardew Valley variants, along with her husband George and grandson Alex. The Samoan version of Evelyn was created by **Juelsy**; the Hispanic version was created by **Airyn**.
+Evelyn has two Diverse Stardew Valley variants, along with her husband George and grandson Alex. She is either Samoan or Latina.
 
-Choices: `"vanilla", "samoan", "hispanic", "disable"`
+Both the Samoan and the Latina variants were created by Airyn.
+
+**Choices: `"vanilla",  "latine",  "samoan",  "off"`**
 
 | | | |
-|:-----:|:-----:| :-----: |
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Evelyn_Variant_Vanilla.png) | ![Samoan portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Evelyn_Variant_Samoan.png) | ![Hispanic portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Evelyn_Variant_Hispanic.png) |
-| `vanilla` | `samoan` | `hispanic` |
-
+|:-----:|:-----:|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Evelyn_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Evelyn_sprite_vanilla.png)| ![Modded Latine portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Evelyn_portrait_latinx.png) ![Modded Latine character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Evelyn_sprite_latinx.png) |  ![Modded Samoan portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Evelyn_portrait_samoan_airyn.png) ![Modded Samoan character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Evelyn_sprite_samoan_airyn.png) |
+| `vanilla` | `latine` | `samoan` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
@@ -232,15 +239,16 @@ Choices: `"vanilla", "samoan", "hispanic", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
-George has two Diverse Stardew Valley variants, along with his wife Evelyn and grandson Alex. The Samoan version of George previewed here was created by **tenthousandcats**, and another variant available in the options below was created by **Juelsy**; the Hispanic version was created by **Airyn**.
+George has two Diverse Stardew Valley variants, along with his wife Evelyn and grandson Alex. He is either Samoan or Latino. George has the option of being bearded, clean-shaven, or seasonally bearded in Additional Options.
 
-Choices: `"vanilla", "samoan", "hispanic", "disable"`
+His Samoan variant was created by tenthousandcats, while the Latino variant was created by Airyn.
+
+**Choices: `"vanilla",  "latine",  "samoan",  "off"`**
 
 | | | |
-|:-----:|:-----:| :-----: |
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/George_Variant_Vanilla.png) | ![Samoan portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/George_Variant_Samoan.png) | ![Hispanic portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/George_Variant_Hispanic.png) |
-| `vanilla` | `samoan` | `hispanic` |
-
+|:-----:|:-----:|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/George_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/George_sprite_vanilla.png)| ![Modded Latine portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/George_portrait_latinx.png) ![Modded Latine character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/George_sprite_latinx.png) |  ![Modded Samoan portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/George_portrait_samoanclean.png) ![Modded Samoan character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/George_sprite_samoanclean.png) |
+| `vanilla` | `latine` | `samoan` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
@@ -249,13 +257,17 @@ Choices: `"vanilla", "samoan", "hispanic", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Gunther was created by **Airyn**; Gunther is of Afghani descent.
+The Diverse Stardew Valley version of Gunther is Afghan.
 
-Choices: `"vanilla", "modded", "disable"`
+Gunther’s modded variant was created by Airyn.
+
+[Note: DSV’s version of Gunther conflicts with SVE. If you use SVE, you must set Gunther to “off”.]
+
+**Choices: `"vanilla",  "modded",  "off"`**
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Gunther_Fall.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Gunther_Variant_Modded.png) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gunther_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gunther_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gunther_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gunther_sprite_modded.png) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -265,13 +277,15 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley version of Gus was created by **Airyn**; Gus is of Turkish descent.
+The Diverse Stardew Valley version of Gus is Turkish.
 
-Choices: `"vanilla", "modded", "disable"`
+Gus’s modded variant was created by Airyn.
+
+**Choices: `"vanilla",  "modded",  "off"`**
 
 | | |
 |:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Gus_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Gus_Variant_Modded.png) |
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gus_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gus_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gus_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gus_sprite_modded.png) |
 | `vanilla` | `modded` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
@@ -281,14 +295,16 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary> Show options and preview</summary>
 
-The Diverse Stardew Valley variant of Haley was created by **notsnufffie**. Haley is black, along with her sister Emily.
+Haley has two Diverse Stardew Valley variants, along with her sister Emily. She is either Black or Romani; Black Haley has dreadlocks while Romani Haley has dark curly hair. Haley has the option of facial piercings and hair cuffs in Additional Options.
 
-Choices: `"vanilla", "modded", "disable"`
+The Black variant of Haley was created by notsnufffie and revised by Corrin, while the Romani variant was created by Airyn.
 
-| | |
-|:-----:|:-----:|
-| ![Vanilla portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Haley_Variant_Vanilla.png)| ![Modded portrait](https://github.com/minervamaga/SVO-for-DSV/blob/master/previews/Variants/Haley_Variant_Modded.png) |
-| `vanilla` | `modded` |
+**`Choices: "vanilla",  "black",  "romani",  "off"`**
+
+| | | |
+|:-----:|:-----:|:-----:|
+| ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Haley_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Haley_sprite_vanilla.png)| ![Modded Black portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Haley_portrait_black.png) ![Modded Black character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Haley_sprite_black.png) |  ![Modded Romani portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Haley_portrait_romani.png) ![Modded Romani character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Haley_sprite_romani.png) |
+| `vanilla` | `black` | `romani` |
 
 [Back to top](https://github.com/minervamaga/SVO-for-DSV/wiki/List-of-options/)
 </details>
