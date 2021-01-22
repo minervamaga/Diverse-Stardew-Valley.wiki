@@ -19,7 +19,7 @@ To uninstall the mod, simply move it out of the Mods folder in your game files.
 Note: We do not recommend using Vortex to install Diverse Stardew Valley or other SDV mods. Vortex sometimes fails to correctly remove old files when updating or removing mods, which can cause issues. Thanks to SMAPI and Content Patcher, SDV mods are easy to install or uninstall manually.
 
 This mod requires the **SMAPI** modding framework; if you have not installed SMAPI before, see [here](https://stardewvalleywiki.com/Modding:Player_Guide/Getting_Started#Getting_started) for instructions.
-This mod also requires Content Patcher, a mod framework that allows sprites and portraits to be changed in-game without actually replacing game files; be sure to [download Content Patcher from Nexus](https://www.nexusmods.com/stardewvalley/mods/1915) and install it before using this mod.
+This mod also requires Content Patcher, a mod framework that allows sprites and portraits to be changed in-game without actually replacing game files; be sure to [download Content Patcher](https://www.moddrop.com/stardew-valley/mods/470174-content-patcher) and install it before using this mod.
 If those two dependency mods are installed, then download the file for this mod, extract it, and move it to the `/Mods folder` in your game files to install it. Open the pre-made **config.json** file, which will allow you to set options to see the version of each character that you prefer.  If you accidentally delete the config, SMAPI will generate a new one on the next launch.
 To uninstall the mod, simply move it out of the `/Mods` folder in your game files.
 
