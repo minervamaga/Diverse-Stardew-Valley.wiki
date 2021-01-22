@@ -3,14 +3,14 @@
 
 This page contains the full list of options provided in the **`config.json`** of this mod. To navigate, use the table of contents below.
 
-The "Individual toggle options" section lets you choose between the vanilla or Diverse Stardew Valley variants of each character, or turn `off` this mod for a character entirely (i.e., to use a separate mod instead of this one).
+The **Individual Toggle Options** section lets you choose between the vanilla or Diverse Stardew Valley variants of each character, or turn `off` this mod for a character entirely (i.e., to use a separate mod instead of this one).
 
-The "Character-specific options" section contains detailed explanations of the options this mod includes for each character.
+The **Additional Options** section contains detailed explanations of the various other options this mod includes. Some affect one character, while others affect a group.
 
-## Table of contents
+## Table of Contents
 
 <details>
-<summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options#individual-toggle-options">Individual Toggle Options</a> </b></summary>
+<summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options#individual-toggle-options">Individual Toggle Options</a></b></summary>
 
 * [Abigail](#abigailvariant)
 * [Alex](#alexvariant)
@@ -51,7 +51,7 @@ The "Character-specific options" section contains detailed explanations of the o
 </details>
 
 <details>
-<summary> <b> <a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options#additional-options">Additional Options</a> </b> </summary>
+<summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options#additional-options">Additional Options</a></b></summary>
 
 * [MaternitySprites](#maternitysprites)
 * [RandomFlowerQueen](#randomflowerqueen)
@@ -81,7 +81,7 @@ The "Character-specific options" section contains detailed explanations of the o
 
 ## Individual toggle options
 
-* The images given here are meant to broadly represent each choice, and many characters' appearances can be further tweaked by choosing accessories, extra features, and more in the [Character-specific options](#character-specific-options) section below. Additionally, every variant (except for characters you choose to turn `off`) has a full set of seasonal outfits.
+* The images given here are meant to broadly represent each choice, and many characters' appearances can be further tweaked by choosing accessories, extra features, and more in the [**Additional Options**](#additional-options) section below. Additionally, every variant (except for characters you choose to turn `off`) has a full set of seasonal outfits.
 
 #### AbigailVariant
 <details>
@@ -747,7 +747,7 @@ The Wizard’s modded variant was created by DesertDove.
 
 ***
 
-## Character-specific options
+## Additional Options
 
 #### MaternitySprites
 <details>
@@ -770,11 +770,17 @@ Enables maternity outfits for your wife while she is pregnant. If set to "true",
 #### RandomFlowerQueen
 <details>
 <summary>Description, options and preview</summary>
-Chooses whether other villagers besides Haley can be the Flower Queen. If false, Haley will wear the Flower Queen’s crown every year. For details about the Flower Queen selection, paste the following text into https://rot13.com: If true, Unyrl jvyy or gur Sybjre Dhrra va gur svefg lrne, ohg bar bs gur onpurybef be onpuryberggrf jvyy or enaqbzyl fryrpgrq nf Sybjre Dhrra sebz Lrne 2 bajneqf. Wnf naq Ivaprag nyfb unir n punapr bs orvat fryrpgrq nf Sybjre Dhrra sebz Lrne 4 bajneqf.
+Chooses whether other villagers besides Haley can be the Flower Queen. If false, Haley will wear the Flower Queen’s crown every year.
+
+<details>
+<summary><b>Click the to reveal the details about the Flower Queen selection:</b></summary>
+If true, Haley will be the Flower Queen in the first year, but one of the bachelors or bachelorettes will be randomly selected as Flower Queen from Year 2 onwards. Jas and Vincent also have a chance of being selected as Flower Queen from Year 4 onwards.
+</details>
 
 The Random Flower Queen feature was inspired by the mod Random Flower Queen by candidus42 and included with permission.
 
 **Choices: `"true",  "false"`**
+
 | | |
 |:---:|:---:|
 | ![Haley Random Flower Queen portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHaley_rfq.png) ![Haley Random Flower Queen character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHaley_rfq_sprites.png) | ![Penny Random Flower Queen portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zPenny_rfq.png) ![Penny Random Flower Queen character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zPenny_rfq_sprites.png) |
@@ -783,3 +789,217 @@ The Random Flower Queen feature was inspired by the mod Random Flower Queen by c
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
+***
+
+#### AlexTattoos
+<details>
+<summary>Description, options and preview</summary>
+Chooses whether or not Alex’s Samoan variant has traditional chest and shoulder tattoos. Does not affect vanilla or Latino Alex.
+<br>
+<br>
+
+**Choices: `"notattoos",  "tattoos"`**
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
+#### ClintScar
+<details>
+<summary>Description, options and preview</summary>
+Chooses whether or not Clint’s modded variant has facial scars. Does not affect vanilla Clint.
+<br>
+<br>
+
+**Choices: `"noscar",  "scar"`**
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
+#### EmilyTattoos
+<details>
+<summary>Description, options and preview</summary>
+Chooses whether or not Emily has brightly-coloured tattoos of daffodils, parrots, and the sign of Yoba.
+
+Emily’s tattoos are an edited version of the mod [Emily With Tattoos](https://www.nexusmods.com/stardewvalley/mods/4907/) by elyk07 and included with permission.
+<br>
+
+**Choices: `"tattoos",  "notattoos"`**
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
+#### GeorgeBeard
+<details>
+<summary>Description, options and preview</summary>
+Chooses whether George has a beard or is clean-shaven. The dynamic option makes him clean-shaven in spring and summer, with stubble in fall, and bearded in winter.
+<br>
+<br>
+
+**Choices: `"beard",  "nobeard",  "dynamic"`**
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
+#### HaleyAccessories
+<details>
+<summary>Description, options and preview</summary>
+Chooses whether or not Haley wears hair cuffs, has nose and eyebrow piercings, and/or uses a black camera instead of her default brown camera. Hair cuffs are only available for the black Haley variant, but piercings and the black camera are available for all variants. Multiple options can be used together.
+<br>
+<br>
+
+**Choices: `"blackcam",  "cuffs",  "piercings"`**
+
+**Note:** To use multiple options, type the options you want separated by a comma - e.g. “cuffs, piercings”. To use none, leave the space blank.
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
+#### PhotoBackground
+<details>
+<summary>Description, options and preview</summary>
+Chooses whether Haley’s photos in her 8-heart event have the same background as the vanilla game or a new seasonally-appropriate background.
+
+Seasonal backgrounds are from the mod [Haley 8-Heart Event - Updated Photos](https://www.nexusmods.com/stardewvalley/mods/1499?) by IllogicalMoodSwing, included with permission.
+<br>
+
+**Choices: `"vanillabackground",  "seasonalbackground"`**
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
+#### LinusEventChanges
+<details>
+<summary>Description, options and preview</summary>
+Chooses whether Linus’s service dog Marigold is visible in his heart events; this option only affects his “modded” variant. If you are using another mod that also edits Linus’s heart events, set LinusEventChanges to “false” to ensure compatibility.
+<br>
+<br>
+
+**Choices: `"true",  "false"`**
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
+#### MaruCharacterGlasses
+<details>
+<summary>Description, options and preview</summary>
+Chooses whether Maru’s character sprites in her vanilla and notsnufffie variants show her glasses; by default, her glasses are not visible.
+<br>
+<br>
+
+**Choices: `"glasses",  "noglasses"`**
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
+#### MaruHospitalVariant
+<details>
+<summary>Description, options and preview</summary>
+Chooses what outfit Maru wears while working in the hospital. If ‘noscrubs’ is enabled, Maru will wear her vanilla white nurse uniform; if ‘scrubs’ is enabled, Maru will wear light grey, dark grey, or green scrubs, randomly selected each day.
+<br>
+<br>
+
+**Choices: `"scrubs",  "noscrubs"`**
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
+#### SamEyes
+<details>
+<summary>Description, options and preview</summary>
+As vanilla Sam’s eyes are blue in his portrait but green in his sprites, Diverse Stardew Valley edits them to blue by default but offers an alternate option for green eyes. This is also available for Sam’s lighter modded variant, while an alternate dark blue option is available for his darker modded variant.
+<br>
+<br>
+
+**Choices: `"default",  "alternate"`**
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
+#### SamExtras
+<details>
+<summary>Description, options and preview</summary>
+Chooses whether or not Sam has a beard, stubble, and/or lip, ear, and eyebrow piercings. Multiple options can be used together.
+<br>
+<br>
+
+**Choices: `"beard",  "stubble",  "piercings"`**
+
+**Note:** To use multiple options, type the options you want separated by a comma - eg. “piercings, stubble”. To use none, leave the space blank.
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
+#### SamBinder
+<details>
+<summary>Description, options and preview</summary>
+Chooses whether or not Sam wears a tank-style binder, visible while swimming and at beach events.
+<br>
+<br>
+
+**Choices: `"binder",  "nobinder"`**
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
+#### SebSafety
+<details>
+<summary>Description, options and preview</summary>
+Chooses whether Sebastian wears a helmet when he rides his motorbike or not.
+<br>
+<br>
+
+**Choices: `"helmet",  "nohelmet"`**
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
+#### SebExtras
+<details>
+<summary>Description, options and preview</summary>
+Chooses whether or not Sebastian wears glasses and/or has a lip piercing and multiple ear piercings. Both can be used together.
+<br>
+<br>
+
+**Choices: `"glasses",  "piercings"`**
+
+**Note:** To use multiple options, type the options you want separated by a comma - eg. “glasses, piercings”. To use none, leave the space blank.
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
+#### ShaneSelfCare
+<details>
+<summary>Description, options and preview</summary>
+Chooses how much care Shane takes in his appearance.
+<br>
+<br>
+
+**Choices: `"neat",  "messy",  "dynamic"`**
+
+**`"neat"`:**  Shane wears a variety of tidy outfits;
+
+**`"messy"`:**  Shane mostly wears his worn-out Joja hoodie over different shirts; or
+
+**`"dynamic"`:**  Shane changes from his 'messy' appearance to his "neat" appearance over time depending on story events.
+
+<details>
+<summary><b>Click the to reveal spoilers and specific details about the dynamic change:</b></summary>
+Prior to his 6-heart event, Shane will wear his 'messy' outfits. After his 6-heart event and between 0 and 7 hearts, Shane's outfits will be a 50/50 chance of "neat"/"messy". Between 8 and 14 hearts, before his 8-heart event, Shane's outfits will be a 70/30 chance of being "neat"/"messy". After his 8-heart event, Shane's outfits will be a 90/10 chance of being "neat"/"messy".
+</details>
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
+#### WizardFamiliars
+<details>
+<summary>Description, options and preview</summary>
+Description: Chooses whether the Wizard Rasmodius has various spirit familiars that sit on his hat or shoulder. Three different categories of familiar are available: hat junimos, shoulder junimos, and spirit creatures. Multiple categories can be selected, although each category may also randomly draw a blank; thus even with all three selected, it is possible that no familiars will be present on any particular day. Only applies to portraits.
+<br>
+<br>
+
+**Choices: `"hatjunimos", "shoulderjunimos", "spiritcreatures"`**
+
+**Note:** To use multiple options, type the options you want separated by a comma - eg. `"hatjunimos, shoulderjunimos"`. To use none, leave the space blank.
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
