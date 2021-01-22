@@ -800,6 +800,12 @@ Chooses whether or not Alex’s Samoan variant has traditional chest and shoulde
 
 **Choices: `"notattoos",  "tattoos"`**
 
+| | |
+|:---:|:---:|
+| ![Alex's portrait without tattoos](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_portrait_samoan.png) ![Alex's character without tattoos](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_sprite_samoan.png) | ![Alex's portrait with tattoos](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zAlex_portrait_samoantattooed.png) ![Alex's character with tattoos](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zAlex_sprite_samoantattooed.png) |
+| `notattoos` | `tattoos` |
+
+
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
@@ -812,18 +818,26 @@ Chooses whether or not Clint’s modded variant has facial scars. Does not affec
 
 **Choices: `"noscar",  "scar"`**
 
+| | |
+|:---:|:---:|
+| ![Clint's portrait with no scar](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zClint_portrait_noscar.png) ![Clint's character with no scar](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zClint_sprite_noscar.png) | ![Clint's portrait with a scar](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zClint_portrait_scar.png) ![Clint's character with a scar](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zClint_sprite_scar.png) 
+
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### EmilyTattoos
 <details>
 <summary>Description, options and preview</summary>
-Chooses whether or not Emily has brightly-coloured tattoos of daffodils, parrots, and the sign of Yoba.
+Chooses whether or not Emily has brightly-coloured tattoos of daffodils, parrots, and the sign of Yoba. This option applies to all of Emily's variants.
 
 Emily’s tattoos are an edited version of the mod [Emily With Tattoos](https://www.nexusmods.com/stardewvalley/mods/4907/) by elyk07 and included with permission.
 <br>
 
 **Choices: `"tattoos",  "notattoos"`**
+
+| | | |
+|:---:|:---:|:---:|
+| ![Black Emily with tattoos](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zEmily_tats_black.png) | ![Romani Emily with tattoos](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zEmily_tats_romani.png) | ![Vanilla Emily with tattoos](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zEmily_tats_vanilla.png) |
 
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
@@ -831,11 +845,17 @@ Emily’s tattoos are an edited version of the mod [Emily With Tattoos](https://
 #### GeorgeBeard
 <details>
 <summary>Description, options and preview</summary>
-Chooses whether George has a beard or is clean-shaven. The dynamic option makes him clean-shaven in spring and summer, with stubble in fall, and bearded in winter.
+Chooses whether George has a beard or is clean-shaven. The dynamic option makes him clean-shaven in spring and summer, with stubble in fall, and bearded in winter. This option applies to all of George's variants.
 <br>
 <br>
 
 **Choices: `"beard",  "nobeard",  "dynamic"`**
+
+| | |
+|:---:|:---:|
+| ![George's portrait with a beard](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zGeorge_beard_portrait.png) ![George's character with a beard](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zGeorge_beard_sprite.png) | ![George's portrait with no beard](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zGeorge_nobeard_portrait.png) ![George's character with no beard](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zGeorge_nobeard_sprite.png) |
+| `notattoos` | `tattoos` |
+
 
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
