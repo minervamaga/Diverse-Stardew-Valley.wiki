@@ -46,6 +46,7 @@ The **Additional Options** section contains detailed explanations of the various
 * [Shane](#shanevariant)
 * [Vincent](#vincentvariant)
 * [Willy](#willyvariant)
+* [Witch](#witchvariant)
 * [Wizard](#wizardvariant)
 
 </details>
@@ -85,7 +86,7 @@ The **Additional Options** section contains detailed explanations of the various
 
 #### AbigailVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Abigail is mixed Chinese-Filipino; her mother Caroline is Filipino, and her father Pierre is Chinese. Both of her vanilla and modded variants can be either plus-sized or straight-sized.
 
@@ -107,7 +108,7 @@ The original modded straight-size version of Abigail was created by notsnufffie,
 
 #### AlexVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Alex has two Diverse Stardew Valley variants, along with his grandparents, George and Evelyn. He is either Samoan or Latino, and his Samoan variant has an option for a traditional Samoan shoulder and chest tattoo in Additional Options.
 
@@ -125,7 +126,7 @@ The Samoan version of Alex was created by notsnufffie; the Latino version was cr
 
 #### CarolineVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Caroline is Filipino; her daughter Abigail is mixed-race Chinese-Filipino.
 
@@ -143,7 +144,7 @@ The Diverse Stardew Valley version of Caroline was created by notsnufffie.
 
 #### ClintVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Clint has visual impairment and is legally blind; he uses a white cane and wears protective glasses. His modded variant has the option of facial scarring in Additional Options.
 
@@ -162,7 +163,7 @@ The Diverse Stardew Valley version of Clint was created by Airyn.
 
 #### DemetriusVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Demetrius has two variants: one is redesigned with a darker skintone and curly black hair, while the other uses the same redesigned hair and facial features but has albinism. 
 
@@ -180,7 +181,7 @@ Both Diverse Stardew Valley versions of Demetrius were created by notsnufffie.
 
 #### ElliottVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Elliott is Black and has long, cuffed dreadlocks and an ear piercing.
 
@@ -198,7 +199,7 @@ The Diverse Stardew Valley version of Elliott was created by notsnufffie.
 
 #### EmilyVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Emily has two Diverse Stardew Valley variants, along with her sister Haley. She is either Black or Romani; both versions have natural hair dyed blue. Emily has the option of tattoos in Additional Options.
 
@@ -216,7 +217,7 @@ The Black variant of Emily was created by notsnufffie and Acerbicon, while the R
 
 #### EvelynVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Evelyn has two Diverse Stardew Valley variants, along with her husband George and grandson Alex. She is either Samoan or Latina.
 
@@ -234,7 +235,7 @@ Both the Samoan and the Latina variants were created by Airyn.
 
 #### GeorgeVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 George has two Diverse Stardew Valley variants, along with his wife Evelyn and grandson Alex. He is either Samoan or Latino. George has the option of being bearded, clean-shaven, or seasonally bearded in Additional Options.
 
@@ -252,7 +253,7 @@ His Samoan variant was created by tenthousandcats, while the Latino variant was 
 
 #### GuntherVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 The Diverse Stardew Valley version of Gunther is Afghan.
 
@@ -272,7 +273,7 @@ Gunther’s modded variant was created by Airyn.
 
 #### GusVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 The Diverse Stardew Valley version of Gus is Turkish.
 
@@ -290,7 +291,7 @@ Gus’s modded variant was created by Airyn.
 
 #### HaleyVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Haley has two Diverse Stardew Valley variants, along with her sister Emily. She is either Black or Romani; Black Haley has dreadlocks while Romani Haley has dark curly hair. Haley has the option of facial piercings and hair cuffs in Additional Options.
 
@@ -308,7 +309,7 @@ The Black variant of Haley was created by notsnufffie and revised by Corrin, whi
 
 #### HarveyVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Harvey is Punjabi; one variant is Sikh and wears a turban and kirpan, while the other is not and has his hair uncovered.
 
@@ -326,7 +327,7 @@ The Sikh version of Harvey was created by notsnufffie and the non-Sikh variant b
 
 #### JasVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Jas is Afro-Latina and lives with her aunt Marnie and godfather Shane, who are both Latine.
 
@@ -344,7 +345,7 @@ The DSV variant of Jas was created by tenthousandcats based on daeranilen’s wo
 
 #### JodiVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Jodi is Iranian and wears a hijab.
 
@@ -362,7 +363,7 @@ Jodi’s variant was created by tenthousandcats and her hijabs are by HopefulFox
 
 #### KentVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Kent is hard-of-hearing and wears a hearing aid; he also has a prosthetic leg.
 
@@ -380,7 +381,7 @@ The Diverse Stardew Valley version of Kent was created by SarahSyna.
 
 #### KrobusVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Krobus is a shadow person who dwells near humans and wears various pieces of human attire. 
 
@@ -396,7 +397,7 @@ Krobus is a shadow person who dwells near humans and wears various pieces of hum
 
 #### LeahVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Leah has two Diverse Stardew Valley variants. She is either Native American or a butch, race-unspecified woman of colour. 
 
@@ -417,7 +418,7 @@ The Native American version of Leah was created by notsnufffie; the darker-skinn
 
 #### LewisVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 The Diverse Stardew Valley version of Lewis is Black.
 
@@ -435,7 +436,7 @@ Lewis’s modded variant was created by Airyn.
 
 #### LinusVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 The Diverse Stardew Valley version of Linus has a service dog, a golden retriever called Marigold. She is a very good girl. 
 
@@ -461,7 +462,7 @@ Marigold’s sprites and portrait were created by Airyn, and her dialogue was wr
 
 #### MarlonVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 The Diverse Stardew Valley version of Marlon is Mongolian.
 
@@ -481,7 +482,7 @@ Marlon’s modded variant was created by Airyn.
 
 #### MarnieVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 The Diverse Stardew Valley version of Marnie is Latina, along with her nephew Shane; her niece Jas is Afro-Latina.
 
@@ -499,7 +500,7 @@ Marnie’s variant was created by hugbeam.
 
 #### MaruVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 The Diverse Stardew Valley version of Maru is mixed-race Black and Asian; her father Demetrius is Black and her mother Robin is Vietnamese. She has two artistic styles.
 
@@ -539,7 +540,7 @@ Morris does not have a Diverse Stardew Valley variant.
 
 #### PamVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 The Diverse Stardew Valley version of Pam has a cleft lip and palate that has been surgically repaired.
 
@@ -557,7 +558,7 @@ Pam’s variant was created by fellowclown.
 
 #### PennyVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Penny has multiple variants available: one is mixed-race Black and white with natural coily hair, while the others are white. Penny is a transgender woman in all of her Diverse Stardew Valley variants.
 
@@ -580,7 +581,7 @@ If using Airyn & notsnufffie’s variant, please check your spelling in the conf
 
 #### PierreVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 The Diverse Stardew Valley version of Pierre is Chinese; his daughter Abigail is mixed-race Chinese-Filipino.
 
@@ -598,7 +599,7 @@ Pierre’s variant was created by tenthousandcats.
 
 #### RobinVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Robin is Vietnamese, along with her son Sebastian. Her daughter Maru is mixed-race Black and Asian.
 
@@ -616,7 +617,7 @@ Choices: `"vanilla", "modded", "disable"`
 
 #### SamVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Sam is mixed-race West Asian and white, like his brother Vincent; he has a lighter or a darker-skinned version to match his mother Jodi, who is Iranian. Sam is a transgender man in all of his Diverse Stardew Valley variants. He has options for a beard, stubble, facial piercings, a binder, and alternate eye colours in Additional Options.
 
@@ -634,7 +635,7 @@ Both modded versions of Sam were created by Airyn.
 
 #### SandyVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 The Diverse Stardew Valley version of Sandy is Indian and wears a hijab.
 
@@ -654,7 +655,7 @@ Sandy’s variant was created by Lavender.
 
 #### SebastianVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 The Diverse Stardew Valley version of Sebastian is Vietnamese like his mother, Robin. He has either a purple-haired or a black-haired version available. Sebastian has options for glasses and ear piercings available in Additional Options.
 
@@ -672,7 +673,7 @@ The purple-haired variant of Sebastian was created by notsnufffie, while the bla
 
 #### ShaneVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 The Diverse Stardew Valley version of Shane is Latine, along with his aunt Marnie. Shane has options for different clothing styles available in Additional Options.
 
@@ -690,7 +691,7 @@ Shane’s variant was created by hugbeam.
 
 #### VincentVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 The Diverse Stardew Valley version of Vincent is mixed-race West Asian and white, along with his brother Sam; his mother Jodi is Iranian.
 
@@ -708,7 +709,7 @@ Vincent’s modded variant was created by tenthousandcats based on daeranilen’
 
 #### WillyVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 Willy has multiple variants available; he is either Tongan or white, with a prosthetic arm and leg.
 
@@ -726,9 +727,25 @@ The Tongan versions of Willy were created by Airyn. The prosthetics for Willy’
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
+#### WitchVariant
+<details>
+<summary>Show options and preview</summary>
+
+**This option will be available in version 2.3.0.** The Diverse Stardew Valley version of the Witch is pale-skinned and has black hair with red tips. She also has a black slime familiar.
+
+**Choices: `modded, off`**
+
+| |
+|:--:|
+| ![modded witch](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/witch_modded.png) |
+| `modded` |
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+</details>
+
 #### WizardVariant
 <details>
-<summary> Show options and preview</summary>
+<summary>Show options and preview</summary>
 
 The Diverse Stardew Valley version of Wizard Rasmodius is Chinese. The Wizard has options for various mystical familiars and companions available in Additional Options.
 
@@ -869,7 +886,14 @@ Chooses whether or not Haley wears hair cuffs, has nose and eyebrow piercings, a
 
 **Choices: `"blackcam",  "cuffs",  "piercings"`**
 
-**Note:** To use multiple options, type the options you want separated by a comma - e.g. “cuffs, piercings”. To use none, leave the space blank.
+**Note:** To use multiple options, type the options you want separated by a comma - e.g. `"cuffs, piercings"`. To use none, leave the space blank.
+
+| | |
+|:---:|:---:|
+| ![Haley's portrait with hair cuffs](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHaley_portrait_cuffs.png) ![Haley's character with hair cuffs](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHaley_sprite_cuffs.png) | ![Haley's portrait with piercings](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHaley_portrait_piercings.png) |
+| `cuffs` | `piercings` (portrait only) |
+| ![Haley's character with the default camera](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHaley_sprite_browncam.png) | ![Haley's character with the modded black camera](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHaley_sprite_blackcam.png) |
+| vanilla camera (sprite only) | `blackcam` (sprite only) |
 
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
@@ -877,12 +901,17 @@ Chooses whether or not Haley wears hair cuffs, has nose and eyebrow piercings, a
 #### PhotoBackground
 <details>
 <summary>Description, options and preview</summary>
-Chooses whether Haley’s photos in her 8-heart event have the same background as the vanilla game or a new seasonally-appropriate background.
+Chooses whether Haley’s photos in her 8-heart event have the same background as the vanilla game or a new seasonally-appropriate background. This option applies to all of Haley's variants.
 
 Seasonal backgrounds are from the mod [Haley 8-Heart Event - Updated Photos](https://www.nexusmods.com/stardewvalley/mods/1499?) by IllogicalMoodSwing, included with permission.
 <br>
 
 **Choices: `"vanillabackground",  "seasonalbackground"`**
+
+| | |
+|:---:|:---:|
+| ![Vanilla photo background](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHaley_cowphoto_vanilla.png) | ![Modded seasonal photo background](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHaley_cowphoto_modded.png) |
+| `vanillabackground` | `seasonalbackground` |
 
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
@@ -890,7 +919,7 @@ Seasonal backgrounds are from the mod [Haley 8-Heart Event - Updated Photos](htt
 #### LinusEventChanges
 <details>
 <summary>Description, options and preview</summary>
-Chooses whether Linus’s service dog Marigold is visible in his heart events; this option only affects his “modded” variant. If you are using another mod that also edits Linus’s heart events, set LinusEventChanges to “false” to ensure compatibility.
+Chooses whether Linus’s service dog Marigold is visible in his heart events; this option only affects his modded variant. If you are using another mod that also edits Linus’s heart events, set LinusEventChanges to `"false"` to ensure compatibility.
 <br>
 <br>
 
@@ -908,17 +937,29 @@ Chooses whether Maru’s character sprites in her vanilla and notsnufffie varian
 
 **Choices: `"glasses",  "noglasses"`**
 
+| | | | |
+|:---:|:---:|:---:|:---:|
+| ![Vanilla Maru's character without glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Maru_sprite_vanilla.png) | ![Vanilla Maru's character with glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zMaru_sprite_vanilla_glasses.png) | ![notsnufffie's Maru's character without glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Maru_sprite_notsnufffie.png) | ![notsnufffie's Maru's character with glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zMaru_sprite_notsnufffie_glasses.png) |
+| `noglasses` | `glasses` | `noglasses` | `glasses` |
+
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### MaruHospitalVariant
 <details>
 <summary>Description, options and preview</summary>
-Chooses what outfit Maru wears while working in the hospital. If ‘noscrubs’ is enabled, Maru will wear her vanilla white nurse uniform; if ‘scrubs’ is enabled, Maru will wear light grey, dark grey, or green scrubs, randomly selected each day.
+Chooses what outfit Maru wears while working in the hospital. If ‘noscrubs’ is enabled, Maru will wear her vanilla white nurse uniform; if ‘scrubs’ is enabled, Maru will wear light grey, dark grey, or green scrubs, randomly selected each day. This option applies to all of Maru's variants.
 <br>
 <br>
 
 **Choices: `"scrubs",  "noscrubs"`**
+
+| | |
+|:---:|:---:|
+| ![Maru's green scrubs portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zhospital_portrait_3.png) ![Maru's green scrubs character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zhospital_sprite_3.png) | |
+| ![Maru's light blue scrubs portrait]() ![Maru's light blue scrubs character]() | ![Maru's vanilla nurse outfit portrait]() ![Maru's vanilla nurse outfit character]() |
+| ![Maru's dark blue scrubs portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zhospital_portrait_2.png) ![Maru's dark blue scrubs character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zhospital_sprite_2.png) | |
+| `scrubs` | `noscrubs` |
 
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
@@ -932,19 +973,31 @@ As vanilla Sam’s eyes are blue in his portrait but green in his sprites, Diver
 
 **Choices: `"default",  "alternate"`**
 
+| | | |
+|:---:|:---:|:---:|
+| | `default` | `alternate` |
+| vanilla | ![Vanilla Sam's default eye color portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_portrait_vanilla.png) ![Vanilla Sam's default eye color character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_sprite_vanilla.png) | ![Vanilla Sam's alternate eye color portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_portrait_vanilla_alteyes.png) ![Vanilla Sam's alternate eye color character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_sprite_vanilla_alteyes.png) |
+| moddedlighter | ![Modded lighter Sam's default eye color portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_portrait_lighter.png) ![Modded lighter Sam's default eye color character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_sprite_lighter.png) | ![Modded lighter Sam's alternate eye color portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_portrait_lighter_alteyes.png) ![Modded lighter Sam's alternate eye color character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_sprite_lighter_alteyes.png) |
+| moddeddarker | ![Modded darker Sam's default eye color portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_portrait_darker.png) ![Modded darker Sam's default eye color character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_sprite_darker.png) | ![Modded darker Sam's alternate eye color portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_portrait_darker_alteyes.png) ![Modded darker Sam's alternate eye color character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_sprite_darker_alteyes.png) |
+
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### SamExtras
 <details>
 <summary>Description, options and preview</summary>
-Chooses whether or not Sam has a beard, stubble, and/or lip, ear, and eyebrow piercings. Multiple options can be used together.
+Chooses whether or not Sam has a beard, stubble, and/or lip, ear, and eyebrow piercings. Multiple options can be used together. This option applies to all of Sam's variants.
 <br>
 <br>
 
 **Choices: `"beard",  "stubble",  "piercings"`**
 
-**Note:** To use multiple options, type the options you want separated by a comma - eg. “piercings, stubble”. To use none, leave the space blank.
+**Note:** To use multiple options, type the options you want separated by a comma - e.g. `"piercings, stubble"`. To use none, leave the space blank.
+
+| | | |
+|:---:|:---:|:---:|
+| ![Sam's portrait with a beard](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zsam_extras_portrait_beard.png) ![Sam's character with a beard](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zsam_extras_sprite_beard.png) | ![Sam's portrait with stubble](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zsam_extras_portrait_stubble.png) ![Sam's character with stubble](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zsam_extras_sprite_stubble.png) | ![Sam's portrait with piercings](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zsam_extras_portrait_piercings.png) |
+| `beard` | `stubble` | `piercings` (portrait only) |
 
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
@@ -952,11 +1005,16 @@ Chooses whether or not Sam has a beard, stubble, and/or lip, ear, and eyebrow pi
 #### SamBinder
 <details>
 <summary>Description, options and preview</summary>
-Chooses whether or not Sam wears a tank-style binder, visible while swimming and at beach events.
+Chooses whether or not Sam wears a tank-style binder, visible while swimming and at beach events. This option applies to all of Sam's variants.
 <br>
 <br>
 
 **Choices: `"binder",  "nobinder"`**
+
+| | |
+|:---:|:---:|
+| ![Sam's portrait with a binder](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_portrait_binder.png) ![Sam's character with a binder](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_sprite_binder.png) | ![Sam's portrait without a binder](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_portrait_nobinder.png) ![Sam's character without a binder](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_sprite_nobinder.png) |
+| `binder` | `nobinder` |
 
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
@@ -964,11 +1022,16 @@ Chooses whether or not Sam wears a tank-style binder, visible while swimming and
 #### SebSafety
 <details>
 <summary>Description, options and preview</summary>
-Chooses whether Sebastian wears a helmet when he rides his motorbike or not.
+Chooses whether Sebastian wears a helmet when he rides his motorbike or not. This option applies to all of Sebastian's variants.
 <br>
 <br>
 
 **Choices: `"helmet",  "nohelmet"`**
+
+| | |
+|:---:|:---:|
+| ![Sebastian's portrait with a helmet](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zseb_extras_portrait_helmet.png) ![Sebastian's character with a helmet](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zseb_extras_sprite_helmet.png) | ![Sebastian's portrait without a helmet](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zseb_extras_portrait_nohelmet.png) ![Sebastian's character without a helmet](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zseb_extras_sprite_nohelmet.png) |
+| `helmet` | `nohelmet` |
 
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
@@ -976,13 +1039,18 @@ Chooses whether Sebastian wears a helmet when he rides his motorbike or not.
 #### SebExtras
 <details>
 <summary>Description, options and preview</summary>
-Chooses whether or not Sebastian wears glasses and/or has a lip piercing and multiple ear piercings. Both can be used together.
+Chooses whether or not Sebastian wears glasses and/or has a lip piercing and multiple ear piercings. Both can be used together. This option applies to all of Sebastian's variants.
 <br>
 <br>
 
 **Choices: `"glasses",  "piercings"`**
 
-**Note:** To use multiple options, type the options you want separated by a comma - eg. “glasses, piercings”. To use none, leave the space blank.
+**Note:** To use multiple options, type the options you want separated by a comma - e.g. `"glasses, piercings"`. To use none, leave the space blank.
+
+| | |
+|:---:|:---:|
+| ![Sebastian's portrait with glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSebastian_portrait_glasses.png) ![Sebastian's character with glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSebastian_sprite_glasses.png) | ![Sebastian's portrait with piercings](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSebastian_portrait_piercings.png) |
+| `glasses` | `piercings` (portrait only) |
 
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
@@ -990,7 +1058,7 @@ Chooses whether or not Sebastian wears glasses and/or has a lip piercing and mul
 #### ShaneSelfCare
 <details>
 <summary>Description, options and preview</summary>
-Chooses how much care Shane takes in his appearance.
+Chooses how much care Shane takes in his appearance. This option applies to both of Shane's variants.
 <br>
 <br>
 
@@ -1007,19 +1075,30 @@ Chooses how much care Shane takes in his appearance.
 Prior to his 6-heart event, Shane will wear his 'messy' outfits. After his 6-heart event and between 0 and 7 hearts, Shane's outfits will be a 50/50 chance of "neat"/"messy". Between 8 and 14 hearts, before his 8-heart event, Shane's outfits will be a 70/30 chance of being "neat"/"messy". After his 8-heart event, Shane's outfits will be a 90/10 chance of being "neat"/"messy".
 </details>
 
+| | |
+|:---:|:---:|
+| ![Shane's neat portrait 1](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zShane_extras_portrait_neat1.png) ![Shane's neat character 1](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zShane_extras_sprite_neat1.png) | ![Shane's messy portrait 1](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zShane_extras_portrait_messy1.png) ![Shane's messy character 1](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zShane_extras_sprite_messy1.png) |
+| ![Shane's neat portrait 2](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zShane_extras_portrait_neat2.png) ![Shane's neat character 2](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zShane_extras_sprite_neat2.png) | ![Shane's messy portrait 2](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zShane_extras_portrait_messy2.png) ![Shane's messy character 2](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zShane_extras_sprite_messy2.png) |
+| `neat` | `messy` |
+
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
 
 #### WizardFamiliars
 <details>
 <summary>Description, options and preview</summary>
-Description: Chooses whether the Wizard Rasmodius has various spirit familiars that sit on his hat or shoulder. Three different categories of familiar are available: hat junimos, shoulder junimos, and spirit creatures. Multiple categories can be selected, although each category may also randomly draw a blank; thus even with all three selected, it is possible that no familiars will be present on any particular day. Only applies to portraits.
+Description: Chooses whether the Wizard Rasmodius has various spirit familiars that sit on his hat or shoulder. Three different categories of familiar are available: hat junimos, shoulder junimos, and spirit creatures. Multiple categories can be selected, although each category may also randomly draw a blank; thus even with all three selected, it is possible that no familiars will be present on any particular day. This option applies to both of the Wizard's variants, and it only applies to portraits.
 <br>
 <br>
 
 **Choices: `"hatjunimos", "shoulderjunimos", "spiritcreatures"`**
 
-**Note:** To use multiple options, type the options you want separated by a comma - eg. `"hatjunimos, shoulderjunimos"`. To use none, leave the space blank.
+**Note:** To use multiple options, type the options you want separated by a comma - e.g. `"hatjunimos, shoulderjunimos"`. To use none, leave the space blank.
+
+| | | |
+|:---:|:---:|:---:|
+| ![Wizard portrait with only hat junimo](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zWizard_hatjunimo.png) | ![Wizard portrait with only shoulder junimo](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zWizard_shoulderjunimo.png) | ![Wizard portrait with only spirit creatures](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zWizard_spiritcreatures.png) |
+| `hatjunimos` | `shoulderjunimos` | `spiritcreatures` |
 
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 </details>
