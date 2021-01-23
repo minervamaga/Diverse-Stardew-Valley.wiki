@@ -939,7 +939,7 @@ Chooses whether Maru’s character sprites in her vanilla and notsnufffie varian
 
 | | | | |
 |:---:|:---:|:---:|:---:|
-| ![Vanilla Maru's character without glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Maru_sprite_vanilla.png) | ![Vanilla Maru's character with glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zMaru_sprite_vanilla_glasses.png) | ![notsnufffie's Maru's character without glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Maru_sprite_notsnufffie.png) | ![notsnufffie's Maru's character with glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zMaru_sprite_notsnufffie_glasses.png) |
+| ![Vanilla Maru's character without glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zMaru_sprite_vanilla_default.png) | ![Vanilla Maru's character with glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zMaru_sprite_vanilla_glasses.png) | ![notsnufffie's Maru's character without glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zMaru_sprite_notsnufffie_default.png) | ![notsnufffie's Maru's character with glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zMaru_sprite_notsnufffie_glasses.png) |
 | `noglasses` | `glasses` | `noglasses` | `glasses` |
 
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
@@ -957,7 +957,7 @@ Chooses what outfit Maru wears while working in the hospital. If ‘noscrubs’ 
 | | |
 |:---:|:---:|
 | ![Maru's green scrubs portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zhospital_portrait_3.png) ![Maru's green scrubs character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zhospital_sprite_3.png) | |
-| ![Maru's light blue scrubs portrait]() ![Maru's light blue scrubs character]() | ![Maru's vanilla nurse outfit portrait]() ![Maru's vanilla nurse outfit character]() |
+| ![Maru's light blue scrubs portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zhospital_portrait_4.png) ![Maru's light blue scrubs character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zhospital_sprite_4.png) | ![Maru's vanilla nurse outfit portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zhospital_portrait_1.png) ![Maru's vanilla nurse outfit character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zhospital_sprite_1.png) |
 | ![Maru's dark blue scrubs portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zhospital_portrait_2.png) ![Maru's dark blue scrubs character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zhospital_sprite_2.png) | |
 | `scrubs` | `noscrubs` |
 
