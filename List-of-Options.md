@@ -80,7 +80,7 @@ The **Additional Options** section contains detailed explanations of the various
 
 
 
-## Individual toggle options
+## Individual Toggle Options
 
 * The images given here are meant to broadly represent each choice, and many characters' appearances can be further tweaked by choosing accessories, extra features, and more in the [**Additional Options**](#additional-options) section below. Additionally, every variant (except for characters you choose to turn `off`) has a full set of seasonal outfits.
 
