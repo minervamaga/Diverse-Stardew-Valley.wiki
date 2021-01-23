@@ -733,6 +733,8 @@ The Tongan versions of Willy were created by Airyn. The prosthetics for Willy’
 
 **This option will be available in version 2.3.0.** The Diverse Stardew Valley version of the Witch is pale-skinned and has black hair with red tips. She also has a black slime familiar.
 
+The modded version of the witch was created by NeNymph.
+
 **Choices: `modded, off`**
 
 | |
