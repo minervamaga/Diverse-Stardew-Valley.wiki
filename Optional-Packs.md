@@ -44,6 +44,9 @@ If you discover a mod which conflicts with Diverse Stardew Valley, feel free to 
 SVE also makes changes to Linus’s schedule which interferes with Marigold, Linus’s service dog added in his modded option. To avoid this, set Linus to `"off"` or `"vanilla"`.
 
 **Due to a conflict of values, we will not make a compatibility patch for SVE. Please do not ask.**
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+
 </details>
 
 ***
@@ -62,6 +65,9 @@ To use Make Gunther Real, set Gunther to "off" in Diverse Stardew Valley’s **`
 Choices in "DSV for Make Gunther Real":
 
 * **`GuntherVariant: "modded", "vanilla"`**
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+
 </details>
 
 ***
@@ -78,6 +84,8 @@ To use Make Marlon Real, set Marlon to "off" in Diverse Stardew Valley’s **`co
 Choices in "DSV for Make Marlon Real":
 * **`"MarlonVariant": "modded", "vanilla"`**
 * **`"FestivalOutfits": "true", "false"`**
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 
 </details>
 
@@ -97,6 +105,9 @@ Choices in "DSV for Romanceable Rasmodius":
 * **`"WizardFamiliars": "hatjunimos", "shoulderjunimos", "spiritcreatures"`**
 
 **Note:** To use multiple options, type the options you want separated by a comma - e.g. `"hatjunimos, shoulderjunimos"`. To use none, leave the space blank.
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+
 </details>
 
 ***
@@ -107,4 +118,7 @@ Author: spacechase0 & ParadigmNomad
 <summary>Show details</summary>
 
 **Surfing Festival** adds a new festival themed around surfing on Summer 5. Diverse Stardew Valley includes compatibility for it by default and doesn’t require a separate patch; if Surfing Festival is installed, DSV will automatically detect it and enable swimwear for NPCs at the festival.
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+
 </details>
