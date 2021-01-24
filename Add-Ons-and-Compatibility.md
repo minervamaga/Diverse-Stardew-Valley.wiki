@@ -1,8 +1,57 @@
+# 🛠 This page is under construction. 🛠
+
 Diverse Stardew Valley offers additional content and compatibility with various mods. This page details the options.
 
 ## Table of Contents
 <details>
 <summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility#add-on-packs">Add-On Packs</a></summary>
+
+* [Wedding Outfits](#wedding-outfits)
+* [Abigail](#abigail)
+  - Lavender's Plus-Size Vanilla Abigail
+* [Caroline](#caroline)
+  - Alkanthe's Modded Green Hair Caroline
+  - Airyn's Vanilla Brown Hair Caroline
+* [Elliott](#elliott)
+  - Eemie's Front-facing Vanilla Elliott
+  - Sabreene's Front-facing Vanilla Elliott
+  - Lumen's Front-facing Vanilla Elliott
+* [Evelyn](#evelyn)
+  - Juelsy's Samoan Evelyn
+* [George](#george)
+  - Juelsy's Samoan George
+* [Harvey](#harvey)
+  - notsnufffie and Acerbicon's Alternate Non-Sikh Harvey
+  - Medinaquirin and Pinzol's Harvey
+* [Jas](#jas)
+  - SarahSyna's Jas
+* [Jodi](#jodi)
+  - HopefulFox's Jodi
+* [Leah](#leah)
+  - Jo's Butch Native Leah
+* [Marnie](#marnie)
+  - SarahSyna's Latina Marnie
+* [Maru](#maru)
+  - Lavender's Maru with Natural Hair
+  - Acerbicon's Maru
+  - Rubyquester's Maru with Twists
+* [Pam](#pam)
+  - Siv's Younger Pam
+* [Penny](#penny)
+  - bitty-bee's Brunette Penny
+* [Sam](#sam)
+  - Ches's Vanilla Sam
+  - Airyn's Punk Sam
+  - Oenimo and Airyn's Modded Sam (Lighter)
+  - Oenimo and Airyn's Modded Sam (Darker)
+* [Sandy](#sandy)
+  - Poltergeister's Front-facing Vanilla Sandy
+* [Shane](#shane)
+  - SarahSyna's Latino Shane
+* [Willy](#willy)
+  - Airyn's Long-haired Tongan Willy (Abled)
+  - Airyn's Long-haired Tongan Willy (Disabled)
+
 </details>
 
 <details>
@@ -25,6 +74,7 @@ Diverse Stardew Valley offers additional content and compatibility with various 
 </details>
 
 ## Add-On Packs
+
 ## Compatibility Patches
 Compatibility patches offer support for mods that would otherwise conflict with DSV. These compatibility patches are only for the main mod; for information about compatibility patches for add-on packs, please see the add-on packs readme instead.
 
