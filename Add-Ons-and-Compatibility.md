@@ -148,6 +148,8 @@ Author: ShotFromGuns
 
 **No More War - Kent as Journalist** changes dialogue so that the Ferngill Republic is not involved in the Gotoro Empire’s war and Kent is a war journalist covering the conflict instead of a soldier participating in it. If No More War is installed, DSV will automatically detect it and disable Kent’s military uniform Flower Dance outfit so that he will only wear his navy suit.
 
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
+
 </details>
 
 ***
@@ -171,6 +173,8 @@ Choices in "DSV for Rival Events for Sam and Sebastian":
 
 **Note:** Match your configuration options to your Diverse Stardew Valley configuration options. To use multiple options, type the options you want separated by a comma - e.g. `"stubble, piercings"`. To use none, leave the space blank.
 
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
+
 </details>
 
 ***
@@ -188,6 +192,8 @@ To use Museum Expansion, set Gunther to **`"off"`** in Diverse Stardew Valley’
 
 Choices in "DSV for Museum Expansion":
 * **`GuntherVariant: "modded", "vanilla"`**
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
 
 </details>
 
@@ -207,6 +213,8 @@ To use Gunther to NPC, set Gunther to **`"off"`** in Diverse Stardew Valley’s 
 Choices in "DSV for Gunther to NPC":
 * **`GuntherVariant: "modded", "vanilla"`**
 
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
+
 </details>
 
 ***
@@ -220,6 +228,8 @@ Author: Sivolobwho & Foggywizard
 
 Looking for Love is incompatible with Romanceable Rasmodius; if you wish to use both, make sure the Wizard is set to **`off`** in both DSV and LFL.
 
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
+
 </details>
 
 ***
@@ -230,6 +240,8 @@ Author: Lemurkat
 <summary>Show details</summary>
 
 **Mister Ginger** adds a custom cat NPC called Mister Ginger as a pet for Jas and adds new heart events involving Jas, Shane, and Mister Ginger. One of these adds custom sprites for Shane; DSV’s compatibility patch ensures that these custom sprites accurately reflect Shane’s variant and seasonal clothing.
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
 
 </details>
 
@@ -243,6 +255,8 @@ Author: Lemurkat
 “Ranch Expansion” adds new story content for Jas and Marnie, including a number of new heart events and a potential romance between Marnie and Marlon. DSV’s compatibility patch enables seasonal outfits for both vanilla and modded Marlon’s new portraits and ensures that Jas’s custom sprites will match her DSV variant and outfits.
 
 Ranch Expansion and DSV’s compatibility patch will automatically detect if Make Marlon Real is installed and disable all Marlon visual edits.
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
 
 </details>
 </details>
