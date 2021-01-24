@@ -48,7 +48,7 @@ SVE also makes changes to Linus’s schedule which interferes with Marigold, Lin
 
 **Due to a conflict of values, we will not make a compatibility patch for SVE. Please do not ask.**
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
+[Back to top](#table-of-contents)
 
 </details>
 
@@ -69,7 +69,7 @@ Choices in "DSV for Make Gunther Real":
 
 * **`GuntherVariant: "modded", "vanilla"`**
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
+[Back to top](#table-of-contents)
 
 </details>
 
@@ -88,7 +88,7 @@ Choices in "DSV for Make Marlon Real":
 * **`"MarlonVariant": "modded", "vanilla"`**
 * **`"FestivalOutfits": "true", "false"`**
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
+[Back to top](#table-of-contents)
 
 </details>
 
@@ -109,7 +109,7 @@ Choices in "DSV for Romanceable Rasmodius":
 
 **Note:** To use multiple options, type the options you want separated by a comma - e.g. `"hatjunimos, shoulderjunimos"`. To use none, leave the space blank.
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
+[Back to top](#table-of-contents)
 
 </details>
 
@@ -122,7 +122,7 @@ Author: spacechase0 & ParadigmNomad
 
 **Surfing Festival** adds a new festival themed around surfing on Summer 5. Diverse Stardew Valley includes compatibility for it by default and doesn’t require a separate patch; if Surfing Festival is installed, DSV will automatically detect it and enable swimwear for NPCs at the festival.
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
+[Back to top](#table-of-contents)
 
 </details>
 
@@ -135,7 +135,7 @@ Author: Ranfuu
 
 **Shane’s New Job** gives Shane a new job working at the Stardrop Saloon after JojaMart has been shut down, with custom sprites while at work. Diverse Stardew Valley will automatically detect if Shane’s New Job is installed and will patch the new custom sprites to reflect Shane’s vanilla or modded variant and his seasonal outfits.
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
+[Back to top](#table-of-contents)
 
 </details>
 
@@ -148,7 +148,7 @@ Author: ShotFromGuns
 
 **No More War - Kent as Journalist** changes dialogue so that the Ferngill Republic is not involved in the Gotoro Empire’s war and Kent is a war journalist covering the conflict instead of a soldier participating in it. If No More War is installed, DSV will automatically detect it and disable Kent’s military uniform Flower Dance outfit so that he will only wear his navy suit.
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
+[Back to top](#table-of-contents)
 
 </details>
 
@@ -173,7 +173,7 @@ Choices in "DSV for Rival Events for Sam and Sebastian":
 
 **Note:** Match your configuration options to your Diverse Stardew Valley configuration options. To use multiple options, type the options you want separated by a comma - e.g. `"stubble, piercings"`. To use none, leave the space blank.
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
+[Back to top](#table-of-contents)
 
 </details>
 
@@ -193,7 +193,7 @@ To use Museum Expansion, set Gunther to **`"off"`** in Diverse Stardew Valley’
 Choices in "DSV for Museum Expansion":
 * **`GuntherVariant: "modded", "vanilla"`**
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
+[Back to top](#table-of-contents)
 
 </details>
 
@@ -213,7 +213,7 @@ To use Gunther to NPC, set Gunther to **`"off"`** in Diverse Stardew Valley’s 
 Choices in "DSV for Gunther to NPC":
 * **`GuntherVariant: "modded", "vanilla"`**
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
+[Back to top](#table-of-contents)
 
 </details>
 
@@ -228,7 +228,7 @@ Author: Sivolobwho & Foggywizard
 
 Looking for Love is incompatible with Romanceable Rasmodius; if you wish to use both, make sure the Wizard is set to **`off`** in both DSV and LFL.
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
+[Back to top](#table-of-contents)
 
 </details>
 
@@ -241,7 +241,7 @@ Author: Lemurkat
 
 **Mister Ginger** adds a custom cat NPC called Mister Ginger as a pet for Jas and adds new heart events involving Jas, Shane, and Mister Ginger. One of these adds custom sprites for Shane; DSV’s compatibility patch ensures that these custom sprites accurately reflect Shane’s variant and seasonal clothing.
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
+[Back to top](#table-of-contents)
 
 </details>
 
@@ -256,7 +256,7 @@ Author: Lemurkat
 
 Ranch Expansion and DSV’s compatibility patch will automatically detect if Make Marlon Real is installed and disable all Marlon visual edits.
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
+[Back to top](#table-of-contents)
 
 </details>
 </details>
