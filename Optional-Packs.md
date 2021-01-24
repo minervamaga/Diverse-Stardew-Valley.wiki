@@ -32,10 +32,13 @@ Here, we'll explain the changes made by each non-DSV mod, how the DSV compatibil
 
 If you discover a mod which conflicts with Diverse Stardew Valley, feel free to let us know and we might be able to put together a patch for it!
 
+<details>
+<summary>Show list of compatibility patches</summary>
+
 ***
 
 ### Stardew Valley Expanded
-**Author:** FlashShifter & Poltergeister
+Author: FlashShifter & Poltergeister
 <details>
 <summary>Show details</summary>
 
@@ -121,4 +124,125 @@ Author: spacechase0 & ParadigmNomad
 
 [Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
 
+</details>
+
+***
+
+### [Shane’s New Job](https://www.nexusmods.com/stardewvalley/mods/2894)
+Author: Ranfuu
+<details>
+<summary>Show details</summary>
+
+**Shane’s New Job** gives Shane a new job working at the Stardrop Saloon after JojaMart has been shut down, with custom sprites while at work. Diverse Stardew Valley will automatically detect if Shane’s New Job is installed and will patch the new custom sprites to reflect Shane’s vanilla or modded variant and his seasonal outfits.
+
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+
+</details>
+
+***
+
+### [No More War - Kent as Journalist](https://www.nexusmods.com/stardewvalley/mods/4217)
+Author: ShotFromGuns
+<details>
+<summary>Show details</summary>
+
+**No More War - Kent as Journalist** changes dialogue so that the Ferngill Republic is not involved in the Gotoro Empire’s war and Kent is a war journalist covering the conflict instead of a soldier participating in it. If No More War is installed, DSV will automatically detect it and disable Kent’s military uniform Flower Dance outfit so that he will only wear his navy suit.
+
+</details>
+
+***
+
+### [Rival Events for Sam and Sebastian](https://www.nexusmods.com/stardewvalley/mods/4088?)
+Author: Brinthehufflepuff
+<details>
+<summary>Show details</summary>
+
+**Rival Events for Sam and Sebastian** adds new romantic heart events for Sam and Sebastian so that they become a couple over time. The DSV compatibility included in the mod is from an older version of DSV, so this compatibility patch is needed for the most recent version.
+
+In Rival Events Sam/Seb’s **`config.json`**, set Sam and Sebastian to either **`"diverse"`** or **`"vanilla"`** (matching your DSV variant).
+
+Choices in "DSV for Rival Events for Sam and Sebastian":
+* **`"SamVariant": "moddeddarker", "moddedlighter", "vanilla", "off"`**
+* **`"SebastianVariant": "moddedblack", "moddedpurple", "vanilla", "off"`**
+* **`"SamBinder": "binder", "nobinder"`**
+* **`"SamEyes": "default", "alternate"`**
+* **`"SamExtras": "stubble", "beard", "piercings"`**
+* **`"SebExtras": "glasses", "piercings"`**
+
+**Note:** Match your configuration options to your Diverse Stardew Valley configuration options. To use multiple options, type the options you want separated by a comma - e.g. `"stubble, piercings"`. To use none, leave the space blank.
+
+</details>
+
+***
+
+### [Museum Expansion](https://www.nexusmods.com/stardewvalley/mods/6027)
+Author: andril11
+<details>
+<summary>Show details</summary>
+
+**Museum Expansion** turns Gunther into a full non-marriageable NPC as well as adding a new character, Gunther’s nephew Charlie. DSV’s compatibility patch enables seasonal outfits for Gunther; currently there is no matching version of Charlie, although this may be available in the future. Both modded and vanilla versions of Gunther are available.
+
+Museum Expansion is incompatible with Gunther to NPC and Make Gunther Real and the DSV patches for these two mods cannot be used together.
+
+To use Museum Expansion, set Gunther to **`"off"`** in Diverse Stardew Valley’s **`config.json`**.
+
+Choices in "DSV for Museum Expansion":
+* **`GuntherVariant: "modded", "vanilla"`**
+
+</details>
+
+***
+
+### [Gunther to NPC](https://www.nexusmods.com/stardewvalley/mods/6992) (Work-In-Progress)
+Author: ChicoLopes
+<details>
+<summary>Show details</summary>
+
+**Gunther to NPC** turns Gunther into a full, non-marriageable NPC and expands on his character. DSV’s compatibility patch enables seasonal outfits for Gunther to NPC’s version of Gunther; either modded or vanilla Gunther can be selected in the configuration options.
+
+Gunther to NPC is incompatible with Make Gunther Real and Museum Expansion and the DSV patches for these two mods cannot be used together.
+
+To use Gunther to NPC, set Gunther to **`"off"`** in Diverse Stardew Valley’s **`config.json`**.
+
+Choices in "DSV for Gunther to NPC":
+* **`GuntherVariant: "modded", "vanilla"`**
+
+</details>
+
+***
+
+### [Looking for Love](https://www.nexusmods.com/stardewvalley/mods/3054) (Work-In-Progress)
+Author: Sivolobwho & Foggywizard
+<details>
+<summary>Show details</summary>
+
+**Looking for Love** enables the player to romance many of the older Pelican Town residents: Clint, Gus, Lewis, Linus, Marnie, Pam, Sandy, Willy, or the Wizard. It expands on their characters by adding new heart events, portraits, and sprites; DSV’s compatibility patch allows seasonal outfits for both vanilla and DSV variants of the LFL-edited characters.
+
+Looking for Love is incompatible with Romanceable Rasmodius; if you wish to use both, make sure the Wizard is set to **`off`** in both DSV and LFL.
+
+</details>
+
+***
+
+### [Mister Ginger](https://www.nexusmods.com/stardewvalley/mods/5295) (Work-In-Progress)
+Author: Lemurkat
+<details>
+<summary>Show details</summary>
+
+**Mister Ginger** adds a custom cat NPC called Mister Ginger as a pet for Jas and adds new heart events involving Jas, Shane, and Mister Ginger. One of these adds custom sprites for Shane; DSV’s compatibility patch ensures that these custom sprites accurately reflect Shane’s variant and seasonal clothing.
+
+</details>
+
+***
+
+### [Ranch Expansion](https://www.nexusmods.com/stardewvalley/mods/5070) (Work-In-Progress)
+Author: Lemurkat
+<details>
+<summary>Show details</summary>
+
+“Ranch Expansion” adds new story content for Jas and Marnie, including a number of new heart events and a potential romance between Marnie and Marlon. DSV’s compatibility patch enables seasonal outfits for both vanilla and modded Marlon’s new portraits and ensures that Jas’s custom sprites will match her DSV variant and outfits.
+
+Ranch Expansion and DSV’s compatibility patch will automatically detect if Make Marlon Real is installed and disable all Marlon visual edits.
+
+</details>
 </details>
