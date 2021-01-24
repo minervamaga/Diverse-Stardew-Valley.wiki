@@ -2,5 +2,5 @@
 ### [Credits and Team Info](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Credits-and-Team-Info)
 ### [Configuring the Mod](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Configuring-the-Mod)
 ### [List of Options](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options)
-### [Optional Packs](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Optional-Packs)
+### [Add-Ons and Compatibility](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility)
 ### [Recommended Mods](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Recommended-Mods)
