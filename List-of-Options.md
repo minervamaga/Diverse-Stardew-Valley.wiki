@@ -103,7 +103,7 @@ The original modded straight-size version of Abigail was created by notsnufffie,
 | ![Vanilla plus size portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail_portrait_vanillaplus.png) ![Vanilla plus size character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail_sprite_vanillaplus.png) | ![Modded plus size portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail_portrait_moddedplus.png) ![Modded plus size character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Abigail_sprite_moddedplus.png) |
 | `vanillaplussize` | `moddedplussize` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details> 
 
 #### AlexVariant
@@ -121,7 +121,7 @@ The Samoan version of Alex was created by notsnufffie; the Latino version was cr
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_sprite_vanilla.png) | ![Latine portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_portrait_latinx.png) ![Latine character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_sprite_latinx.png) | ![Samoan portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_portrait_samoan.png) ![Samoan character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Alex_sprite_samoan.png) |
 | `vanilla` | `latine` | `samoan` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### CarolineVariant
@@ -139,7 +139,7 @@ The Diverse Stardew Valley version of Caroline was created by notsnufffie.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Caroline_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Caroline_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Caroline_portrait_moddednatural.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Caroline_sprite_moddednatural.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### ClintVariant
@@ -158,7 +158,7 @@ The Diverse Stardew Valley version of Clint was created by Airyn.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Clint_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Clint_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Clint_portrait_noscars.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Clint_sprite_noscars.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### DemetriusVariant
@@ -176,7 +176,7 @@ Both Diverse Stardew Valley versions of Demetrius were created by notsnufffie.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Demetrius_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Demetrius_sprite_vanilla.png) | ![Modded darker portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Demetrius_portrait_dark.png) ![Modded darker character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Demetrius_sprite_dark.png) | ![Modded albino portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Demetrius_portrait_albino.png) ![Modded albino character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Demetrius_sprite_albino.png) 
 | `vanilla` | `moddeddarker` | `moddedalbino` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### ElliottVariant
@@ -194,7 +194,7 @@ The Diverse Stardew Valley version of Elliott was created by notsnufffie.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Elliott_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Elliott_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Elliott_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Elliott_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### EmilyVariant
@@ -212,7 +212,7 @@ The Black variant of Emily was created by notsnufffie and Acerbicon, while the R
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_sprite_vanilla.png) | ![Modded Black portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_portrait_black.png) ![Modded Black character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_sprite_black.png) |  ![Modded Romani portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_portrait_romani.png) ![Modded Romani character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Emily_sprite_romani.png) |
 | `vanilla` | `black` | `romani` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### EvelynVariant
@@ -230,7 +230,7 @@ Both the Samoan and the Latina variants were created by Airyn.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Evelyn_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Evelyn_sprite_vanilla.png)| ![Modded Latine portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Evelyn_portrait_latinx.png) ![Modded Latine character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Evelyn_sprite_latinx.png) |  ![Modded Samoan portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Evelyn_portrait_samoan_airyn.png) ![Modded Samoan character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Evelyn_sprite_samoan_airyn.png) |
 | `vanilla` | `latine` | `samoan` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### GeorgeVariant
@@ -248,7 +248,7 @@ His Samoan variant was created by tenthousandcats, while the Latino variant was 
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/George_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/George_sprite_vanilla.png)| ![Modded Latine portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/George_portrait_latinx.png) ![Modded Latine character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/George_sprite_latinx.png) |  ![Modded Samoan portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/George_portrait_samoanclean.png) ![Modded Samoan character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/George_sprite_samoanclean.png) |
 | `vanilla` | `latine` | `samoan` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### GuntherVariant
@@ -268,7 +268,7 @@ Gunther’s modded variant was created by Airyn.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gunther_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gunther_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gunther_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gunther_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### GusVariant
@@ -286,7 +286,7 @@ Gus’s modded variant was created by Airyn.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gus_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gus_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gus_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Gus_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### HaleyVariant
@@ -304,7 +304,7 @@ The Black variant of Haley was created by notsnufffie and revised by Corrin, whi
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Haley_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Haley_sprite_vanilla.png)| ![Modded Black portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Haley_portrait_black.png) ![Modded Black character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Haley_sprite_black.png) |  ![Modded Romani portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Haley_portrait_romani.png) ![Modded Romani character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Haley_sprite_romani.png) |
 | `vanilla` | `black` | `romani` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### HarveyVariant
@@ -322,7 +322,7 @@ The Sikh version of Harvey was created by notsnufffie and the non-Sikh variant b
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Harvey_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Harvey_sprite_vanilla.png)| ![Modded Sikh portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Harvey_portrait_sikh.png) ![Modded Sikh character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Harvey_sprite_sikh.png) |  ![Modded Non-Sikh portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Harvey_portrait_round.png) ![Modded Non-Sikh character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Harvey_sprite_round.png) |
 | `vanilla` | `moddedsikh` | `moddednonsikh` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### JasVariant
@@ -340,7 +340,7 @@ The DSV variant of Jas was created by tenthousandcats based on daeranilen’s wo
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Jas_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Jas_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Jas_portrait_10kcats.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Jas_sprite_10kcats.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### JodiVariant
@@ -358,7 +358,7 @@ Jodi’s variant was created by tenthousandcats and her hijabs are by HopefulFox
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Jodi_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Jodi_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Jodi_portrait_darker.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Jodi_sprite_darker.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### KentVariant
@@ -376,7 +376,7 @@ The Diverse Stardew Valley version of Kent was created by SarahSyna.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Kent_portrait_vanilla.png) ![Vanilla sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Kent_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Kent_portrait_modded.png) ![Modded sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Kent_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### KrobusVariant
@@ -392,7 +392,7 @@ Krobus is a shadow person who dwells near humans and wears various pieces of hum
 ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Krobus_portrait.png) ![Modded sprite](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Krobus_sprite.png) |
 | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### LeahVariant
@@ -413,7 +413,7 @@ The Native American version of Leah was created by notsnufffie; the darker-skinn
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Leah_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Leah_sprite_vanilla.png)| ![Modded indigenous portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Leah_portrait_butch.png) ![Modded indigenous character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Leah_sprite_butch.png) |  ![Modded butch portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Leah_portrait_native.png) ![Modded butch character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Leah_sprite_native.png) |
 | `vanilla` | `native` | `butch` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### LewisVariant
@@ -431,7 +431,7 @@ Lewis’s modded variant was created by Airyn.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Lewis_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Lewis_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Lewis_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Lewis_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### LinusVariant
@@ -457,7 +457,7 @@ Marigold’s sprites and portrait were created by Airyn, and her dialogue was wr
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Linus_portrait.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Linus_Variant_VanillaSprite.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marigold_portrait.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marigold_sprite.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### MarlonVariant
@@ -477,7 +477,7 @@ Marlon’s modded variant was created by Airyn.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marlon_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marlon_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marlon_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marlon_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### MarnieVariant
@@ -495,7 +495,7 @@ Marnie’s variant was created by hugbeam.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marnie_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marnie_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marnie_portrait_hugbeam.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Marnie_sprite_hugbeam.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### MaruVariant
@@ -515,7 +515,7 @@ If using notsnufffie’s variant, please check your spelling in the config.json!
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Maru_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Maru_sprite_vanilla.png) | ![Lavender's modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Maru_portrait_lavender.png) ![Lavender's modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Maru_sprite_lavender.png) | ![notsnufffie's modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Maru_portrait_notsnufffie.png) ![notsnufffie's modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Maru_sprite_notsnufffie.png) |
 | `vanilla` | `moddedlavender` | `moddednotsnufffie` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 
@@ -534,7 +534,7 @@ Morris does not have a Diverse Stardew Valley variant.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Morris_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Morris_sprite_vanilla.png) |
 | `vanilla` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 
@@ -553,7 +553,7 @@ Pam’s variant was created by fellowclown.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Pam_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Pam_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Pam_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Pam_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### PennyVariant
@@ -575,7 +575,7 @@ If using Airyn & notsnufffie’s variant, please check your spelling in the conf
 | ![notsnufffie and Airyn's modded portrait with a larger chest](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Penny_portrait_large.png) ![notsnufffie and Airyn's modded character with a larger chest](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Penny_sprite_large.png) | ![notsnufffie and Airyn's modded portrait with a smaller chest](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Penny_portrait_small.png) ![notsnufffie and Airyn's modded character with a smaller chest](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Penny_sprite_small.png) |
 | `moddedairynnotsnufffielarge` | `moddedairynnotsnufffiesmall` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 
@@ -594,7 +594,7 @@ Pierre’s variant was created by tenthousandcats.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Pierre_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Pierre_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Pierre_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Pierre_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### RobinVariant
@@ -612,7 +612,7 @@ Choices: `"vanilla", "modded", "disable"`
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Robin_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Robin_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Robin_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Robin_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### SamVariant
@@ -630,7 +630,7 @@ Both modded versions of Sam were created by Airyn.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_sprite_vanilla.png) | ![Lavender's modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_portrait_lighter.png) ![Lavender's modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_sprite_lighter.png) | ![notsnufffie's modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_portrait_darker.png) ![notsnufffie's modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_sprite_darker.png) |
 | `vanilla` | `moddedlighter` | `moddeddarker` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### SandyVariant
@@ -650,7 +650,7 @@ Sandy’s variant was created by Lavender.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sandy_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sandy_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sandy_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sandy_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### SebastianVariant
@@ -668,7 +668,7 @@ The purple-haired variant of Sebastian was created by notsnufffie, while the bla
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sebastian_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sebastian_sprite_vanilla.png) | ![Lavender's modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sebastian_portrait_black.png) ![Lavender's modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sebastian_sprite_black.png) | ![notsnufffie's modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sebastian_portrait_purple.png) ![notsnufffie's modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sebastian_sprite_purple.png) |
 | `vanilla` | `moddedblack` | `moddedpurple` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### ShaneVariant
@@ -686,7 +686,7 @@ Shane’s variant was created by hugbeam.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Shane_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Shane_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Shane_portrait_hugbeam.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Shane_sprite_hugbeam.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### VincentVariant
@@ -704,7 +704,7 @@ Vincent’s modded variant was created by tenthousandcats based on daeranilen’
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Vincent_Variant_Vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Vincent_Variant_VanillaSprite.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/vincent_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/vincent_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### WillyVariant
@@ -724,7 +724,7 @@ The Tongan versions of Willy were created by Airyn. The prosthetics for Willy’
 | ![Modded Tongan portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/willy_portrait_tonganshort.png) ![Modded Tongan character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/willy_sprite_tonganshort.png) | ![Modded Tongan and disabled portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/willy_portrait_tonganshortdisabled.png) ![Modded Tongan and disabled character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/willy_sprite_tonganshortdisabled.png) |
 | `tongan` | `tongandisabled` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### WitchVariant
@@ -742,7 +742,7 @@ The modded version of the witch was created by StardewSpoonie.
 | ![modded witch](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/witch_modded.png) |
 | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### WizardVariant
@@ -760,7 +760,7 @@ The Wizard’s modded variant was created by DesertDove.
 | ![Vanilla portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/wizard_portrait_vanilla.png) ![Vanilla character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/wizard_sprite_vanilla.png) | ![Modded portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/wizard_portrait_modded.png) ![Modded character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/wizard_sprite_modded.png) |
 | `vanilla` | `modded` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 
@@ -783,7 +783,7 @@ Enables maternity outfits for your wife while she is pregnant. If set to "true",
 | **vanilla, `true`:** | ![Abigail vanilla](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Abigail_Maternity_Vanilla.png) | ![Emily vanilla](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Emily_Maternity.png) | ![Haley vanilla](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Haley_Maternity_Vanilla.png) | ![Leah vanilla](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Leah_Maternity_Vanilla.png) | ![Maru vanilla](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Maru_Maternity_Vanilla.png) | ![Maru hospital vanilla](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/maternity_maruhospital_vanilla.png) |
 | **modded, `true`:** | ![Abigail modded](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Abigail_maternity_modded.png) | ![Emily modded](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Emily_Maternity_Vanilla.png) | ![Haley modded](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Haley_Maternity_Modded.png) | ![Leah Native](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Leah_Maternity_Modded.png) | ![Maru modded](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/Maru_Maternity_Modded.png) | ![Maru hospital modded](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Maternity/maternity_maruhospital_vanilla.png) |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### RandomFlowerQueen
@@ -805,7 +805,7 @@ The Random Flower Queen feature was inspired by the mod Random Flower Queen by c
 | ![Haley Random Flower Queen portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHaley_rfq.png) ![Haley Random Flower Queen character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHaley_rfq_sprites.png) | ![Penny Random Flower Queen portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zPenny_rfq.png) ![Penny Random Flower Queen character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zPenny_rfq_sprites.png) |
 | `false` | `true` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 ***
@@ -825,7 +825,7 @@ Chooses whether or not Alex’s Samoan variant has traditional chest and shoulde
 | `notattoos` | `tattoos` |
 
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### ClintScar
@@ -841,7 +841,7 @@ Chooses whether or not Clint’s modded variant has facial scars. Does not affec
 |:---:|:---:|
 | ![Clint's portrait with no scar](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zClint_portrait_noscar.png) ![Clint's character with no scar](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zClint_sprite_noscar.png) | ![Clint's portrait with a scar](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zClint_portrait_scar.png) ![Clint's character with a scar](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zClint_sprite_scar.png) 
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### EmilyTattoos
@@ -858,7 +858,7 @@ Emily’s tattoos are an edited version of the mod [Emily With Tattoos](https://
 |:---:|:---:|:---:|
 | ![Black Emily with tattoos](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zEmily_tats_black.png) | ![Romani Emily with tattoos](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zEmily_tats_romani.png) | ![Vanilla Emily with tattoos](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zEmily_tats_vanilla.png) |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### GeorgeBeard
@@ -876,7 +876,7 @@ Chooses whether George has a beard or is clean-shaven. The dynamic option makes 
 | `notattoos` | `tattoos` |
 
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### HaleyAccessories
@@ -897,7 +897,7 @@ Chooses whether or not Haley wears hair cuffs, has nose and eyebrow piercings, a
 | ![Haley's character with the default camera](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHaley_sprite_browncam.png) | ![Haley's character with the modded black camera](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHaley_sprite_blackcam.png) |
 | vanilla camera (sprite only) | `blackcam` (sprite only) |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### PhotoBackground
@@ -915,7 +915,7 @@ Seasonal backgrounds are from the mod [Haley 8-Heart Event - Updated Photos](htt
 | ![Vanilla photo background](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHaley_cowphoto_vanilla.png) | ![Modded seasonal photo background](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHaley_cowphoto_modded.png) |
 | `vanillabackground` | `seasonalbackground` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### LinusEventChanges
@@ -927,7 +927,7 @@ Chooses whether Linus’s service dog Marigold is visible in his heart events; t
 
 **Choices: `"true",  "false"`**
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### MaruCharacterGlasses
@@ -944,7 +944,7 @@ Chooses whether Maru’s character sprites in her vanilla and notsnufffie varian
 | ![Vanilla Maru's character without glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zMaru_sprite_vanilla_default.png) | ![Vanilla Maru's character with glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zMaru_sprite_vanilla_glasses.png) | ![notsnufffie's Maru's character without glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zMaru_sprite_notsnufffie_default.png) | ![notsnufffie's Maru's character with glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zMaru_sprite_notsnufffie_glasses.png) |
 | `noglasses` | `glasses` | `noglasses` | `glasses` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### MaruHospitalVariant
@@ -963,7 +963,7 @@ Chooses what outfit Maru wears while working in the hospital. If ‘noscrubs’ 
 | ![Maru's dark blue scrubs portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zhospital_portrait_2.png) ![Maru's dark blue scrubs character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zhospital_sprite_2.png) | |
 | `scrubs` | `noscrubs` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### SamEyes
@@ -982,7 +982,7 @@ As vanilla Sam’s eyes are blue in his portrait but green in his sprites, Diver
 | moddedlighter | ![Modded lighter Sam's default eye color portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_portrait_lighter.png) ![Modded lighter Sam's default eye color character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_sprite_lighter.png) | ![Modded lighter Sam's alternate eye color portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_portrait_lighter_alteyes.png) ![Modded lighter Sam's alternate eye color character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_sprite_lighter_alteyes.png) |
 | moddeddarker | ![Modded darker Sam's default eye color portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_portrait_darker.png) ![Modded darker Sam's default eye color character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/Sam_sprite_darker.png) | ![Modded darker Sam's alternate eye color portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_portrait_darker_alteyes.png) ![Modded darker Sam's alternate eye color character](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_sprite_darker_alteyes.png) |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### SamExtras
@@ -1001,7 +1001,7 @@ Chooses whether or not Sam has a beard, stubble, and/or lip, ear, and eyebrow pi
 | ![Sam's portrait with a beard](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zsam_extras_portrait_beard.png) ![Sam's character with a beard](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zsam_extras_sprite_beard.png) | ![Sam's portrait with stubble](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zsam_extras_portrait_stubble.png) ![Sam's character with stubble](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zsam_extras_sprite_stubble.png) | ![Sam's portrait with piercings](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zsam_extras_portrait_piercings.png) |
 | `beard` | `stubble` | `piercings` (portrait only) |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### SamBinder
@@ -1018,7 +1018,7 @@ Chooses whether or not Sam wears a tank-style binder, visible while swimming and
 | ![Sam's portrait with a binder](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_portrait_binder.png) ![Sam's character with a binder](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_sprite_binder.png) | ![Sam's portrait without a binder](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_portrait_nobinder.png) ![Sam's character without a binder](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_sprite_nobinder.png) |
 | `binder` | `nobinder` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### SebSafety
@@ -1035,7 +1035,7 @@ Chooses whether Sebastian wears a helmet when he rides his motorbike or not. Thi
 | ![Sebastian's portrait with a helmet](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zseb_extras_portrait_helmet.png) ![Sebastian's character with a helmet](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zseb_extras_sprite_helmet.png) | ![Sebastian's portrait without a helmet](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zseb_extras_portrait_nohelmet.png) ![Sebastian's character without a helmet](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zseb_extras_sprite_nohelmet.png) |
 | `helmet` | `nohelmet` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### SebExtras
@@ -1054,7 +1054,7 @@ Chooses whether or not Sebastian wears glasses and/or has a lip piercing and mul
 | ![Sebastian's portrait with glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSebastian_portrait_glasses.png) ![Sebastian's character with glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSebastian_sprite_glasses.png) | ![Sebastian's portrait with piercings](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSebastian_portrait_piercings.png) |
 | `glasses` | `piercings` (portrait only) |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### ShaneSelfCare
@@ -1083,7 +1083,7 @@ Prior to his 6-heart event, Shane will wear his 'messy' outfits. After his 6-hea
 | ![Shane's neat portrait 2](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zShane_extras_portrait_neat2.png) ![Shane's neat character 2](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zShane_extras_sprite_neat2.png) | ![Shane's messy portrait 2](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zShane_extras_portrait_messy2.png) ![Shane's messy character 2](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zShane_extras_sprite_messy2.png) |
 | `neat` | `messy` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
 
 #### WizardFamiliars
@@ -1102,5 +1102,5 @@ Description: Chooses whether the Wizard Rasmodius has various spirit familiars t
 | ![Wizard portrait with only hat junimo](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zWizard_hatjunimo.png) | ![Wizard portrait with only shoulder junimo](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zWizard_shoulderjunimo.png) | ![Wizard portrait with only spirit creatures](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zWizard_spiritcreatures.png) |
 | `hatjunimos` | `shoulderjunimos` | `spiritcreatures` |
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](#table-of-contents)
 </details>
