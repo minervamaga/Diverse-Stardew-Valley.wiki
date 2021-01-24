@@ -2,11 +2,11 @@ Diverse Stardew Valley offers additional content and compatibility with various 
 
 ## Table of Contents
 <details>
-<summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Optional-Packs#add-on-packs">Add-On Packs</a></summary>
+<summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility#add-on-packs">Add-On Packs</a></summary>
 </details>
 
 <details>
-<summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Optional-Packs#compatibility-patches">Compatibility Patches</a></summary>
+<summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility#compatibility-patches">Compatibility Patches</a></summary>
 
 * Stardew Valley Expanded (Permanently Unavailable)
 * [Make Gunther Real](#make-gunther-real)
@@ -48,7 +48,7 @@ SVE also makes changes to Linus’s schedule which interferes with Marigold, Lin
 
 **Due to a conflict of values, we will not make a compatibility patch for SVE. Please do not ask.**
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
 
 </details>
 
@@ -69,7 +69,7 @@ Choices in "DSV for Make Gunther Real":
 
 * **`GuntherVariant: "modded", "vanilla"`**
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
 
 </details>
 
@@ -88,7 +88,7 @@ Choices in "DSV for Make Marlon Real":
 * **`"MarlonVariant": "modded", "vanilla"`**
 * **`"FestivalOutfits": "true", "false"`**
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
 
 </details>
 
@@ -109,7 +109,7 @@ Choices in "DSV for Romanceable Rasmodius":
 
 **Note:** To use multiple options, type the options you want separated by a comma - e.g. `"hatjunimos, shoulderjunimos"`. To use none, leave the space blank.
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
 
 </details>
 
@@ -122,7 +122,7 @@ Author: spacechase0 & ParadigmNomad
 
 **Surfing Festival** adds a new festival themed around surfing on Summer 5. Diverse Stardew Valley includes compatibility for it by default and doesn’t require a separate patch; if Surfing Festival is installed, DSV will automatically detect it and enable swimwear for NPCs at the festival.
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
 
 </details>
 
@@ -135,7 +135,7 @@ Author: Ranfuu
 
 **Shane’s New Job** gives Shane a new job working at the Stardrop Saloon after JojaMart has been shut down, with custom sprites while at work. Diverse Stardew Valley will automatically detect if Shane’s New Job is installed and will patch the new custom sprites to reflect Shane’s vanilla or modded variant and his seasonal outfits.
 
-[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options/)
+[Back to top](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility/)
 
 </details>
 
