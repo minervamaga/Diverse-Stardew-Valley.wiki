@@ -1,8 +1,8 @@
 # 🛠 This page is under construction. 🛠
 
-Diverse Stardew Valley offers additional content and compatibility with various mods. This page details the options.
+Diverse Stardew Valley offers additional content and compatibility with various mods. This page details the available options.
 
-## Table of Contents
+# Table of Contents
 <details>
 <summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility#add-on-packs">Add-On Packs</a></summary>
 
@@ -55,35 +55,49 @@ Diverse Stardew Valley offers additional content and compatibility with various 
 </details>
 
 <details>
-<summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility#compatibility-patches">Compatibility Patches</a></summary>
+<summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility#compatibility">Compatibility</a></summary>
 
-* Stardew Valley Expanded (Permanently Unavailable)
-* [Make Gunther Real](#make-gunther-real)
-* [Make Marlon Real](#make-marlon-real)
-* [Romanceable Rasmodius](#romanceable-rasmodius)
-* [Surfing Festival](#surfing-festival)
-* [Shane’s New Job](#shane's-new-job)
-* [No More War - Kent as Journalist](#no-more-war-kent-as-journalist)
-* [Rival Events for Sam and Sebastian](#rival-events-for-sam-and-sebastian)
-* [Museum Expansion](#museum-expansion)
-* [Gunther to NPC](#gunther-to-npc) (Work-In-Progress)
-* [Looking For Love](#looking-for-love) (Work-In-Progress)
-* [Mister Ginger](#mister-ginger) (Work-In-Progress)
-* [Ranch Expansion](#ranch-expansion) (Work-In-Progress)
+* [**Known Conflicts**](#known-conflicts)
+  * [Stardew Valley Expanded](#stardew-valley-expanded)
+  * [Seasonal Villager Outfits](#seasonal-villager-outfits)
+  * [Seasonal Treehouse for Linus](#seasonal-treehouse-for-linus)
+* [**Built-In Compatibility**](#built-in-compatibility)
+  * [Surfing Festival](#surfing-festival)
+  * [Shane’s New Job](#shane's-new-job)
+  * [No More War - Kent as Journalist](#no-more-war-kent-as-journalist)
+* [**Downloadable Compatibility Patches**](#downloadable-compatibility-patches)
+  * [Make Gunther Real](#make-gunther-real)
+  * [Make Marlon Real](#make-marlon-real)
+  * [Romanceable Rasmodius](#romanceable-rasmodius)
+  * [Rival Events for Sam and Sebastian](#rival-events-for-sam-and-sebastian)
+  * [Museum Expansion](#museum-expansion)
+  * [Gunther to NPC](#gunther-to-npc) (Work-In-Progress)
+  * [Looking For Love](#looking-for-love) (Work-In-Progress)
+  * [Mister Ginger](#mister-ginger) (Work-In-Progress)
+  * [Ranch Expansion](#ranch-expansion) (Work-In-Progress)
 
 </details>
 
-## Add-On Packs
+# Add-On Packs
 
-## Compatibility Patches
-Compatibility patches offer support for mods that would otherwise conflict with DSV. These compatibility patches are only for the main mod; for information about compatibility patches for add-on packs, please see the add-on packs readme instead.
+Welcome to Diverse Stardew Valley! This readme is a visual guide to all of the add-on character packs available in the Optional Files section of DSV. Each of these add-on packs is stand-alone and can be used without the main Diverse Stardew Valley content pack; for information about character variants contained within the main mod, please see the main readme instead. 
 
-Here, we'll explain the changes made by each non-DSV mod, how the DSV compatibility patch adapts to fit, and which options to select in both DSV and the parent mod. Generally, any characters affected by a compatibility patch must be set to `"off"` in the main Diverse Stardew Valley’s **`config.json`** - if you encounter any issues, please check that your options are set correctly before submitting a bug report!
+Each add-on contains its own content.json code file and outfits for each season and festival, while several also have configuration options available through the config.json. 
 
-If you discover a mod which conflicts with Diverse Stardew Valley, feel free to let us know and we might be able to put together a patch for it!
+If you are also using the main Diverse Stardew Valley mod, any characters you would like to use an add-on pack for must be set to “off” in the DSV configuration. Otherwise SMAPI will try to load files for both versions of the character and will cause errors.
+
+
+# Compatibility
+This section describes Diverse Stardew Valley's compatibility with other mods. Some mods conflict with DSV, and these conflicts will not be fixed. However, many other conflicting mods have compatibility patches that allow them to work well with DSV. These compatibility patches are only for the main mod. Some of these patches are built into the main mod, but others will require you to [download additional files from ModDrop](https://www.moddrop.com/stardew-valley/mods/580603-diverse-stardew-valley-dsv-seasonal).
+
+If you discover a mod which conflicts with Diverse Stardew Valley, feel free to let us know, and we might be able to put together a patch for it!
 
 <details>
-<summary>Show list of compatibility patches</summary>
+<summary>Show compatibility details</summary>
+
+***
+## Known Conflicts
+Some mods are known to conflict with some of Diverse Stardew Valley's features. These conflicts have not, will not, or cannot be fixed, so please follow the instructions below to avoid errors.
 
 ***
 
@@ -92,9 +106,11 @@ Author: FlashShifter & Poltergeister
 <details>
 <summary>Show details</summary>
 
-**Stardew Valley Expanded** makes changes to four characters: Sandy, Marlon, Morris, and Gunther. SVE has a configuration option to disable SVE's portraits for Sandy if you would rather use DSV's modded or vanilla Sandy, but Marlon, Morris, and Gunther must be set to `"off"` in Diverse Stardew Valley’s configuration options.
+**Stardew Valley Expanded** makes changes to four characters: Sandy, Marlon, Morris, and Gunther. These changes conflict with or disrupt Diverse Stardew Valley's changes to these characters. SVE has a configuration option to disable SVE's portraits for Sandy if you would rather use DSV's modded or vanilla Sandy, but Marlon, Morris, and Gunther must be set to **`"off"`** in DSV’s configuration options.
 
-SVE also makes changes to Linus’s schedule which interferes with Marigold, Linus’s service dog added in his modded option. To avoid this, set Linus to `"off"` or `"vanilla"`.
+SVE also makes changes to Linus’s schedule. These changes interfere with the schedule data for Marigold, Linus’s service dog who is added to his modded variant. To avoid issues, set Linus to **`"off"`** or **`"vanilla"`** in DSV.
+
+The rest of DSV's features should work fine with SVE.
 
 **Due to a conflict of values, we will not make a compatibility patch for SVE. Please do not ask.**
 
@@ -103,6 +119,84 @@ SVE also makes changes to Linus’s schedule which interferes with Marigold, Lin
 </details>
 
 ***
+
+### Seasonal Villager Outfits
+Author: Tanpoponoko and ParadigmNomad
+<details>
+<summary>Show details</summary>
+
+**Seasonal Villager Outfits** functions similarly to Diverse Stardew Valley: it also offers seasonal and location-dependent outfit changes for villagers, but it only has characters' vanilla versions and their cosmetic/aesthetic alternates (e.g., brunette Penny or front-facing Elliott). **Because of the overlap in the two mods' functions, they should not be used together.** By default, DSV will load the vanilla versions of all characters; this is the equivalent of using SVO, so you can use DSV as a replacement for SVO.
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+### [Seasonal Treehouse for Linus](https://www.nexusmods.com/stardewvalley/mods/5567)
+Author: Leadenbrain
+<details>
+<summary>Show details</summary>
+
+**Seasonal Treehouse for Linus** replaces Linus's tent with a treehouse and updates his dialogue to be appropriate. Linus's house changes with the season. This mod adds new locations to the game that interfere with schedule data for Marigold, Linus's service dog who is added to his modded variant. To avoid issues, set Linus to **`off`** or **`vanilla`** in DSV.
+
+We currently have no plans to create new schedules for Marigold to accommodate Seasonal Treehouse for Linus, but we are open to submissions. If you'd like to create Marigold's schedules to match Seasonal Treehouse for Linus, feel free to submit them to DSV's [Discord server](https://discordapp.com/invite/gYBJ9sc), and we'll incorporate them into DSV.
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+## Built-In Compatiblity
+This section describes mods that have compatibility and support built into Diverse Stardew Valley. You do not need to take any additional steps to make these mods work with DSV.
+
+***
+
+### [Surfing Festival](https://www.nexusmods.com/stardewvalley/mods/6688)
+Author: spacechase0 & ParadigmNomad
+<details>
+<summary>Show details</summary>
+
+**Surfing Festival** adds a new festival themed around surfing on Summer 5. Compatibility with Surfing Festival is built into Diverse Stardew Valley and doesn’t require a separate patch; if Surfing Festival is installed, DSV will automatically detect it and enable swimwear for NPCs at the festival.
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+### [Shane’s New Job](https://www.nexusmods.com/stardewvalley/mods/2894)
+Author: Ranfuu
+<details>
+<summary>Show details</summary>
+
+**Shane’s New Job** gives Shane a new job working at the Stardrop Saloon after JojaMart has been shut down, with custom sprites while at work. Compatibility with Shane's New Job is built into Diverse Stardew Valley and doesn’t require a separate patch; if Shane’s New Job is installed, DSV will automatically detect it and patch the new custom sprites to reflect Shane’s vanilla or modded variant and his seasonal outfits.
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+### [No More War - Kent as Journalist](https://www.nexusmods.com/stardewvalley/mods/4217)
+Author: ShotFromGuns
+<details>
+<summary>Show details</summary>
+
+**No More War - Kent as Journalist** changes dialogue so that the Ferngill Republic is not involved in the Gotoro Empire’s war and Kent is a war journalist covering the conflict instead of a soldier participating in it. Compatibility with No More War is built into Diverse Stardew Valley and doesn’t require a separate patch; if No More War is installed, DSV will automatically detect it and disable Kent’s military uniform Flower Dance outfit so that he will only wear his navy suit.
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+## Downloadable Compatibility Patches
+This section describes mods that require you to download additional files to make them work properly with Diverse Stardew Valley. 
+Here, we'll explain the changes made by each non-DSV mod, how the DSV compatibility patch adapts to fit, and which options to select in DSV, the parent mod, and the downloadable compat patch. Generally, any characters affected by a downloaded compatibility patch must be set to `"off"` in the main Diverse Stardew Valley’s **`config.json`** - if you encounter any issues, please check that your options are set correctly before submitting a bug report!
+
+The downloadable compatibility patches can be found on [DSV's ModDrop page](https://www.moddrop.com/stardew-valley/mods/580603-diverse-stardew-valley-dsv-seasonal), and more detailed instructions can be found below. 
 
 ### [Make Gunther Real](https://www.nexusmods.com/stardewvalley/mods/7102)
 Author: WerewolfMaster
@@ -113,7 +207,7 @@ Author: WerewolfMaster
 
 Make Gunther Real is incompatible with Gunther to NPC and Museum Expansion, so the DSV patches for these three mods cannot be used together.
 
-To use Make Gunther Real, set Gunther to "off" in Diverse Stardew Valley’s **`config.json`**. In Make Gunther Real’s **`config.json`**, set **`"Sprite"`** to **`"vanilla"`** and **`"Cecily Portrait Style"`** to **`"vanilla"`**.
+To use Make Gunther Real, [download the compatibility patch](https://www.moddrop.com/stardew-valley/mods/580603-diverse-stardew-valley-dsv-seasonal) and set Gunther to **`"off"`** in Diverse Stardew Valley’s **`config.json`**. In Make Gunther Real’s **`config.json`**, set **`"Sprite"`** to **`"vanilla"`** and **`"Cecily Portrait Style"`** to **`"vanilla"`**.
 
 Choices in "DSV for Make Gunther Real":
 
@@ -132,7 +226,7 @@ Author: WerewolfMaster
 
 **Make Marlon Real** turns Marlon into a full, marriageable NPC and expands on his character. DSV’s compatibility patch enables seasonal and optionally festival outfits for Make Marlon Real’s version of Marlon; either modded or vanilla Marlon can be selected in the configuration options. 
 
-To use Make Marlon Real, set Marlon to "off" in Diverse Stardew Valley’s **`config.json`**.
+To use Make Marlon Real, [download the compatibility patch](https://www.moddrop.com/stardew-valley/mods/580603-diverse-stardew-valley-dsv-seasonal) and set Marlon to "off" in Diverse Stardew Valley’s **`config.json`**.
 
 Choices in "DSV for Make Marlon Real":
 * **`"MarlonVariant": "modded", "vanilla"`**
@@ -151,7 +245,7 @@ Author: WerewolfMaster
 
 **Romanceable Rasmodius** changes the Wizard into a marriage candidate and expands on his character. DSV’s compatibility patch enables seasonal outfits and optionally mystical spirit familiars for Romanceable Rasmodius’s version of the Wizard; either modded or vanilla Wizard can be selected in the configuration options. 
 
-To use Romanceable Rasmodius, set Wizard to **`"off"`** in Diverse Stardew Valley’s **`config.json`**. In Romanceable Rasmodius’s **`config.json`**, set **`"Sprite"`** to **`"vanilla"`**, **`"Portrait"`** to **`"vanilla"`**, and **`"Portrait Mode"`** to **`"NineExpressions"`**.
+To use Romanceable Rasmodius, [download the compatibility patch](https://www.moddrop.com/stardew-valley/mods/580603-diverse-stardew-valley-dsv-seasonal) and set Wizard to **`"off"`** in Diverse Stardew Valley’s **`config.json`**. In Romanceable Rasmodius’s **`config.json`**, set **`"Sprite"`** to **`"vanilla"`**, **`"Portrait"`** to **`"vanilla"`**, and **`"Portrait Mode"`** to **`"NineExpressions"`**.
 
 Choices in "DSV for Romanceable Rasmodius":
 * **`"WizardVariant": "modded", "vanilla"`**
@@ -165,55 +259,16 @@ Choices in "DSV for Romanceable Rasmodius":
 
 ***
 
-### [Surfing Festival](https://www.nexusmods.com/stardewvalley/mods/6688)
-Author: spacechase0 & ParadigmNomad
-<details>
-<summary>Show details</summary>
-
-**Surfing Festival** adds a new festival themed around surfing on Summer 5. Diverse Stardew Valley includes compatibility for it by default and doesn’t require a separate patch; if Surfing Festival is installed, DSV will automatically detect it and enable swimwear for NPCs at the festival.
-
-[Back to top](#table-of-contents)
-
-</details>
-
-***
-
-### [Shane’s New Job](https://www.nexusmods.com/stardewvalley/mods/2894)
-Author: Ranfuu
-<details>
-<summary>Show details</summary>
-
-**Shane’s New Job** gives Shane a new job working at the Stardrop Saloon after JojaMart has been shut down, with custom sprites while at work. Diverse Stardew Valley will automatically detect if Shane’s New Job is installed and will patch the new custom sprites to reflect Shane’s vanilla or modded variant and his seasonal outfits.
-
-[Back to top](#table-of-contents)
-
-</details>
-
-***
-
-### [No More War - Kent as Journalist](https://www.nexusmods.com/stardewvalley/mods/4217)
-Author: ShotFromGuns
-<details>
-<summary>Show details</summary>
-
-**No More War - Kent as Journalist** changes dialogue so that the Ferngill Republic is not involved in the Gotoro Empire’s war and Kent is a war journalist covering the conflict instead of a soldier participating in it. If No More War is installed, DSV will automatically detect it and disable Kent’s military uniform Flower Dance outfit so that he will only wear his navy suit.
-
-[Back to top](#table-of-contents)
-
-</details>
-
-***
-
 ### [Rival Events for Sam and Sebastian](https://www.nexusmods.com/stardewvalley/mods/4088?)
 Author: Brinthehufflepuff
 <details>
 <summary>Show details</summary>
 
-**Rival Events for Sam and Sebastian** adds new romantic heart events for Sam and Sebastian so that they become a couple over time. The DSV compatibility included in the mod is from an older version of DSV, so this compatibility patch is needed for the most recent version.
+**Rival Events for Sam and Sebastian** adds new romantic heart events for Sam and Sebastian so that they become a couple over time. Rival Events Sam/Seb adds custom sprites and portraits.
 
-In Rival Events Sam/Seb’s **`config.json`**, set Sam and Sebastian to either **`"diverse"`** or **`"vanilla"`** (matching your DSV variant).
+To use Rival Events for Sam and Sebastian, [download the compatibility patch](https://www.moddrop.com/stardew-valley/mods/580603-diverse-stardew-valley-dsv-seasonal). Then, in Rival Events for Sam and Sebastian's **`config.json`**, set Sam and Sebastian to either **`"diverse"`** or **`"vanilla"`** (matching your DSV variant).
 
-Choices in "DSV for Rival Events for Sam and Sebastian":
+After configuring Rival Events for Sam and Sebastian, you can configure **DSV for Rival Events for Sam and Sebastian**:
 * **`"SamVariant": "moddeddarker", "moddedlighter", "vanilla", "off"`**
 * **`"SebastianVariant": "moddedblack", "moddedpurple", "vanilla", "off"`**
 * **`"SamBinder": "binder", "nobinder"`**
@@ -222,6 +277,8 @@ Choices in "DSV for Rival Events for Sam and Sebastian":
 * **`"SebExtras": "glasses", "piercings"`**
 
 **Note:** Match your configuration options to your Diverse Stardew Valley configuration options. To use multiple options, type the options you want separated by a comma - e.g. `"stubble, piercings"`. To use none, leave the space blank.
+
+We're working with brinthehufflepuff to incorporate compatibility directly into the main DSV mod.
 
 [Back to top](#table-of-contents)
 
