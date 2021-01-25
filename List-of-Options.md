@@ -438,7 +438,7 @@ Lewis’s modded variant was created by Airyn.
 <details>
 <summary>Show options and preview</summary>
 
-The Diverse Stardew Valley version of Linus has a service dog, a golden retriever called Marigold. She is a very good girl. 
+The Diverse Stardew Valley version of Linus has a seizure alert service dog, a golden retriever called Marigold. She is a very good girl. 
 
 
 **Note:** Linus doesn’t yet have dialogue about Marigold and she doesn't have festival dialogue. By default, the game will add Marigold as a potential message board requester and Winter Star secret gifter; this can be disabled by installing [Custom NPC Exclusions](https://www.nexusmods.com/stardewvalley/mods/7089) by EscaMMC. As Marigold is a custom NPC, if you remove her from an existing save by removing DSV or changing Linus’s variant to `"off"` or `"vanilla"`, you will get a warning from SMAPI. This can be safely ignored. 
