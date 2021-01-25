@@ -196,7 +196,9 @@ Author: ShotFromGuns
 This section describes mods that require you to download additional files to make them work properly with Diverse Stardew Valley. 
 Here, we'll explain the changes made by each non-DSV mod, how the DSV compatibility patch adapts to fit, and which options to select in DSV, the parent mod, and the downloadable compat patch. Generally, any characters affected by a downloaded compatibility patch must be set to `"off"` in the main Diverse Stardew Valley’s **`config.json`** - if you encounter any issues, please check that your options are set correctly before submitting a bug report!
 
-The downloadable compatibility patches can be found on [DSV's ModDrop page](https://www.moddrop.com/stardew-valley/mods/580603-diverse-stardew-valley-dsv-seasonal), and more detailed instructions can be found below. 
+The downloadable compatibility patches can be found on [DSV's ModDrop page](https://www.moddrop.com/stardew-valley/mods/580603-diverse-stardew-valley-dsv-seasonal), and more detailed instructions can be found below.
+
+***
 
 ### [Make Gunther Real](https://www.nexusmods.com/stardewvalley/mods/7102)
 Author: WerewolfMaster
