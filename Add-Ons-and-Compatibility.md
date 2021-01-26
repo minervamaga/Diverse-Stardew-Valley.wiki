@@ -62,6 +62,7 @@ Diverse Stardew Valley offers additional content and compatibility with various 
   * [Seasonal Villager Outfits](#seasonal-villager-outfits)
   * [Seasonal Treehouse for Linus](#seasonal-treehouse-for-linus)
 * [**Built-In Compatibility**](#built-in-compatibility)
+  * [Random Flower Queen](#random-flower-queen)
   * [Surfing Festival](#surfing-festival)
   * [Shane’s New Job](#shane's-new-job)
   * [No More War - Kent as Journalist](#no-more-war-kent-as-journalist)
@@ -125,7 +126,22 @@ Author: Tanpoponoko and ParadigmNomad
 <details>
 <summary>Show details</summary>
 
-**Seasonal Villager Outfits** functions similarly to Diverse Stardew Valley: it also offers seasonal and location-dependent outfit changes for villagers, but it only has characters' vanilla versions and their cosmetic/aesthetic alternates (e.g., brunette Penny or front-facing Elliott). **Because of the overlap in the two mods' functions, they should not be used together.** By default, DSV will load the vanilla versions of all characters; this is the equivalent of using SVO, so you can use DSV as a replacement for SVO.
+**Seasonal Villager Outfits** functions similarly to Diverse Stardew Valley: it also offers seasonal and location-dependent outfit changes for villagers, but it only has characters' vanilla versions and their cosmetic/aesthetic alternates (e.g., brunette Penny or front-facing Elliott). **Because of the overlap between the two mods' functions, they should not be used together.** By default, DSV will load the vanilla versions of all characters; this is the equivalent of using SVO, so you can use DSV as a replacement for SVO.
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+### [Random Flower Queen](https://www.nexusmods.com/stardewvalley/mods/5218)
+Author: Candidus42
+<details>
+<summary>Show details</summary>
+
+**Random Flower Queen** allows villagers aside from Haley to be crowned Flower Queen. Candidus42 has generously allowed us to replicate the features of RFQ in Diverse Stardew Valley using our own Flower Dance assets. **Because of the overlap between Candidus42's RFQ and DSV's built-in RFQ feature, they should not be used together.** However, we do encourage you to download, endorse, and comment on the original mod to show support.
+
+If you would prefer to use Candidus42's RFQ, be sure to set the **`RandomFlowerQueen`** option to **`false`** in DSV's **`config.json`**.
 
 [Back to top](#table-of-contents)
 
