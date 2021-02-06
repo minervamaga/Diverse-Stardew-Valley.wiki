@@ -211,8 +211,14 @@ Author: ShotFromGuns
 
 ### [Marnie Deserves Better](https://www.nexusmods.com/stardewvalley/mods/7686)
 Author: IllogicalMoodSwing
+<details>
+<summary>Show details</summary>
 
 **Marnie Deserves Better** expands on Marnie and Lewis’s relationship by giving the player the option to encourage the pair to take things public and adds several events regarding the result of this decision, with added custom sprites. Compatibility with Marnie Deserves Better is built into Diverse Stardew Valley and doesn’t require a separate patch; if Marnie Deserves Better is installed, DSV will automatically detect it and patch the new custom sprites to reflect Marnie and Lewis’s vanilla or modded variants and their seasonal outfits.
+
+[Back to top](#table-of-contents)
+
+</details>
 
 ***
 
