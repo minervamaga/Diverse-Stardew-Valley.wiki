@@ -66,6 +66,7 @@ Diverse Stardew Valley offers additional content and compatibility with various 
   * [Surfing Festival](#surfing-festival)
   * [Shane’s New Job](#shane's-new-job)
   * [No More War - Kent as Journalist](#no-more-war-kent-as-journalist)
+  * [Marnie Deserves Better](#marnie-deserves-better)
 * [**Downloadable Compatibility Patches**](#downloadable-compatibility-patches)
   * [Make Gunther Real](#make-gunther-real)
   * [Make Marlon Real](#make-marlon-real)
@@ -205,6 +206,13 @@ Author: ShotFromGuns
 [Back to top](#table-of-contents)
 
 </details>
+
+***
+
+### [Marnie Deserves Better](https://www.nexusmods.com/stardewvalley/mods/7686)
+Author: IllogicalMoodSwing
+
+**Marnie Deserves Better** expands on Marnie and Lewis’s relationship by giving the player the option to encourage the pair to take things public and adds several events regarding the result of this decision, with added custom sprites. Compatibility with Marnie Deserves Better is built into Diverse Stardew Valley and doesn’t require a separate patch; if Marnie Deserves Better is installed, DSV will automatically detect it and patch the new custom sprites to reflect Marnie and Lewis’s vanilla or modded variants and their seasonal outfits.
 
 ***
 
