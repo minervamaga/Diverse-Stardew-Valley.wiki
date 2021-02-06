@@ -56,6 +56,8 @@ The **Additional Options** section contains detailed explanations of the various
 
 * [MaternitySprites](#maternitysprites)
 * [RandomFlowerQueen](#randomflowerqueen)
+* [Mermaids](#mermaids)
+* [PlatonicNPCs](#platonicnpcs)
 * [AlexTattoos](#alextattoos)
 * [ClintScar](#clintscar)
 * [EmilyTattoos](#emilytattoos)
@@ -731,7 +733,7 @@ The Tongan versions of Willy were created by Airyn. The prosthetics for Willy’
 <details>
 <summary>Show options and preview</summary>
 
-**This option will be available in version 2.3.0.** The Diverse Stardew Valley version of the Witch is pale-skinned and has black hair with red tips. She also has a black slime familiar.
+The Diverse Stardew Valley version of the Witch is pale-skinned and has black hair with red tips. She also has a black slime familiar.
 
 The modded version of the witch was created by StardewSpoonie.
 
@@ -806,6 +808,49 @@ The Random Flower Queen feature was inspired by the mod Random Flower Queen by c
 | `false` | `true` |
 
 [Back to top](#table-of-contents)
+</details>
+
+#### Mermaids
+<details>
+<summary>Description, options and preview</summary>
+
+Chooses whether mermaids will have a random variety of skintones for their human half, a random variety of marine animal tails for their fish half, or both. If **`randomupper`** is chosen, the vanilla green fish tail will apply; if **`randomlower`** is chosen, the vanilla pale skin will apply; choosing **`randomboth`** will randomize both the mermaids' human halves and fish tails. This choice applies to all the mermaids in the game.
+
+This feature is similar to [Emyn's Diverse Mermaid Show](https://www.nexusmods.com/stardewvalley/mods/5266), which you may prefer instead. If you do, please remember to endorse their work!
+
+**Choices: `"randomboth",  "randomupper", "randomlower", "off"`**
+
+<table>
+<tbody>
+  <tr>
+    <td><img src="https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/MermaidC_Top1.png" alt="Mermaid top 1" width="100%" height="auto"></td>
+    <td><img src="https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/MermaidC_Top2.png" alt="Mermaid top 2" width="100%" height="auto"></td>
+    <td><img src="https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/MermaidC_Top3.png" alt="Mermaid top 3" width="100%" height="auto"><br></td>
+    <td><img src="https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/MermaidC_Top4.png" alt="Mermaid top 4" width="100%" height="auto"></td>
+  </tr>
+  <tr>
+    <td colspan="4" align="center"><code>randomupper</code></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/MermaidC_Tail1.png" alt="Mermaid tail 1" width="100%" height="auto"></td>
+    <td><img src="https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/MermaidC_Tail2.png" alt="Mermaid tail 2" width="100%" height="auto"></td>
+    <td><img src="https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/MermaidC_Tail3.png" alt="Mermaid tail 3" width="100%" height="auto"></td>
+    <td><img src="https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/MermaidC_Tail4.png" alt="Mermaid tail 4" width="100%" height="auto"></td>
+  </tr>
+  <tr>
+    <td colspan="4" align="center"><code>randomlower</code></td>
+  </tr>
+</tbody>
+</table>
+
+</details>
+
+#### PlatonicNPCs
+<details>
+<summary>Description, options and preview</summary>
+
+**This option will be available in version 2.4.0.**
+
 </details>
 
 ***
