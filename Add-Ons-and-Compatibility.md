@@ -225,6 +225,8 @@ An alternate artstyle variant for Samoan George. This variant was originally par
 
 </details>
 
+***
+
 ## Harvey
 
 #### notsnufffie and Acerbicon's Alternate Non-Sikh Harvey
@@ -250,9 +252,11 @@ An alternate version of modded non-Sikh Harvey where he has a pointed beard inst
 An alternate version of vanilla Harvey without a moustache, either with or without glasses. The mod is a combination of [Small Town Doctor](https://www.nexusmods.com/stardewvalley/mods/3886) by Medinaquirin and [Harvey](https://www.nexusmods.com/stardewvalley/mods/6573) by Pinzol, combined and converted by Aliceelaa.
 
 > With glasses
+
 ![image of Alt NonSikh Harvey portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_portrait_glasses.png) ![image of Alt NonSikh Harvey sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_sprite_glasses.png)
 
 > Without glasses
+
 ![image of Alt NonSikh Harvey portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_portrait_noglasses.png) ![image of Alt NonSikh Harvey sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_sprite_noglasses.png)
 
 [Back to top](#table-of-contents)
