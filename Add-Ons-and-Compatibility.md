@@ -438,7 +438,7 @@ An alternate variant of vanilla Sam with shorter hair. Sam has options for weari
 | With no optional extras | With piercings (portrait only) |
 | ----------------------- | ------------------------------ |
 
-![image of Ches's Sam no extras portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_none.png) | ![image of Ches's Sam piercings portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_piercings.png)
+![image of Ches's Sam no extras portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_none.png) ![image of Ches's Sam no extras sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_none.png) | ![image of Ches's Sam piercings portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_piercings.png) ![image of Ches's Sam piercings sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_none.png)
 
 > With stubble
 
