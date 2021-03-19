@@ -437,6 +437,8 @@ An alternate variant of vanilla Sam with shorter hair. Sam has options for weari
 |      **With binder**      |      **Without binder**          |
 | ![image of Ches's Sam binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_binder.png) ![image of Ches's Sam binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_nobinder.png) | ![image of Ches's Sam no binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_nobinder.png) ![image of Ches's Sam no binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_binder.png) |
 
+</details>
+
 #### Airyn's Punk Sam
 <details>
 <summary>Show details</summary>
@@ -451,6 +453,8 @@ An alternate variant of Sam with a pink mohawk and piercings, with a design insp
 | :-----------: | :--------------: |
 | ![image of Punk Sam binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/BadassSam_portrait_binder.png) ![image of Punk Sam binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/BadassSam_sprite_nobinder.png) | ![image of Punk Sam no binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/BadassSam_portrait_nobinder.png) ![image of Punk Sam no binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/BadassSam_sprite_binder.png) |
 
+</details>
+
 #### Oenimo and Airyn's Modded Sam (Lighter)
 <details>
 <summary>Show details</summary>
@@ -464,6 +468,8 @@ An alternate variant of modded Sam with softer features, an undercut, and pierci
 | With binder   |  Without binder  |
 | :-----------: | :--------------: |
 | ![image of Alt Sam Light binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_light_binder_portrait.png) ![image of Alt Sam Light binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_light_binder.png) | ![image of Alt Sam Light no binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_light_nobinder_portrait.png) ![image of Alt Sam Light no binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_light_nobinder.png) |
+
+</details>
 
 #### Oenimo and Airyn's Modded Sam (Darker)
 <details>
