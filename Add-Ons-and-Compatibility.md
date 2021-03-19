@@ -111,6 +111,38 @@ Note: This add-on has less outfits than the main mod by design.
 
 </details>
 
+***
+
+### Caroline
+
+#### Alkanthe's Modded Green Hair Caroline
+<details>
+<summary>Show details</summary>
+
+**Artist: Alkanthe**
+
+An alternate hair colour for modded Caroline, which gives her green hair like vanilla Caroline.
+
+![image of Alkanthe's Caroline portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltHairCaroline_moddedgreen_portrait.png) ![image of Alkanthe's Caroline sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltHairCaroline_moddedgreen_sprite.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+#### Airyn's Vanilla Brown Hair Caroline
+<details>
+<summary>Show details</summary>
+
+**Artist: Airyn**
+
+An alternate hair colour for vanilla Caroline, which gives her brown hair to match with Abigail’s stated natural hair colour.
+
+![image of Airyn's Caroline portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltHairCaroline_vanillabrown_portrait.png) ![image of Airyn's Caroline sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltHairCaroline_vanillabrown_sprite.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
 </details>
 
 # Compatibility
