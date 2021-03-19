@@ -96,15 +96,15 @@ If you are also using the main Diverse Stardew Valley mod, any characters you wo
 ### Abigail
 
 #### Lavender's Plus-Size Vanilla Abigail
-Artist: Lavender
 <details>
 <summary>Show details</summary>
+**Artist: Lavender**
 
-An alternate version of plus-sized vanilla Abigail, which combines Dizor’s Plump Abigail mod with notsnufffie’s hair for Chinese-Filipino Abigail and further edits by Lavender. The add-on also has a more goth style for Abigail.
+An alternate version of plus-sized vanilla Abigail, which combines Dizor’s [Plump Abigail](https://www.nexusmods.com/stardewvalley/mods/104) mod with notsnufffie’s hair for Chinese-Filipino Abigail and further edits by Lavender. The add-on also has a more goth style for Abigail.
 
 Note: This add-on has less outfits than the main mod by design.
 
-![image of Lavender's Abigail portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/Lavs_Abigail_portrait.png)
+![image of Lavender's Abigail portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/Lavs_Abigail_portrait.png) ![image of Lavender's Abigail sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/Lavs_Abigail_sprite.png)
 
 [Back to top](#table-of-contents)
 
