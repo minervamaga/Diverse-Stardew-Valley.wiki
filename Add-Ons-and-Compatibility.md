@@ -430,14 +430,11 @@ An alternate variant of vanilla Sam with shorter hair. Sam has options for weari
 | With no optional extras   |  With piercings (portrait only)  |
 | :-----------------------: | :------------------------------: |
 | ![image of Ches's Sam no extras portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_none.png) ![image of Ches's Sam no extras sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_none.png) | ![image of Ches's Sam piercings portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_piercings.png) ![image of Ches's Sam piercings sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_none.png) |
-|      With stubble         |             With beard           |
-| :-----------------------: | :------------------------------: |
+|      **With stubble**     |             **With beard**       |
 | ![image of Ches's Sam stubble portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_stubble.png) ![image of Ches's Sam stubble sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_stubble.png) | ![image of Ches's Sam beard portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_beard.png) ![image of Ches's Sam beard sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_beard.png) |
-|      With default eyes    |        With alternate eyes       |
-| :-----------------------: | :------------------------------: |
+|  **With default eyes**    |    **With alternate eyes**       |
 | ![image of Ches's Sam default eyes portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_defaulteyes.png) ![image of Ches's Sam default eyes sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_defaulteyes.png) | ![image of Ches's Sam alt eyes portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_alteyes.png) ![image of Ches's Sam alt eyes sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_alteyes.png) |
-|      With binder          |        Without binder            |
-| :-----------------------: | :------------------------------: |
+|      **With binder**      |      **Without binder**          |
 | ![image of Ches's Sam binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_binder.png) ![image of Ches's Sam binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_nobinder.png) | ![image of Ches's Sam no binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_nobinder.png) ![image of Ches's Sam no binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_binder.png) |
 
 [Back to top](#table-of-contents)
