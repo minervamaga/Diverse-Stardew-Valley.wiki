@@ -95,7 +95,7 @@ If you are also using the main Diverse Stardew Valley mod, any characters you wo
 
 ### Abigail
 
-####Lavender's Plus-Size Vanilla Abigail
+#### Lavender's Plus-Size Vanilla Abigail
 Artist: Lavender
 <details>
 <summary>Show details</summary>
