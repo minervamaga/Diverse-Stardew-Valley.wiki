@@ -253,11 +253,204 @@ An alternate version of vanilla Harvey without a moustache, either with or witho
 
 > With glasses
 
-![image of Alt NonSikh Harvey portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_portrait_glasses.png) ![image of Alt NonSikh Harvey sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_sprite_glasses.png)
+![image of Alt Vanilla Harvey portrait with glasses](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_portrait_glasses.png) ![image of Alt Vanilla Harvey sprite with glasses](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_sprite_glasses.png)
 
 > Without glasses
 
-![image of Alt NonSikh Harvey portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_portrait_noglasses.png) ![image of Alt NonSikh Harvey sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_sprite_noglasses.png)
+![image of Alt Vanilla Harvey portrait without glasses](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_portrait_noglasses.png) ![image of Alt Vanilla Harvey sprite without glasses](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_sprite_noglasses.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+## Jas
+
+#### SarahSyna's Jas
+<details>
+<summary>Show details</summary>
+
+**Artist: SarahSyna**
+
+An alternate artstyle for modded Jas. This variant was originally part of the main mod prior to DSV 2.0. 
+
+![image of SarahSyna's Jas portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/SarahSynaJas_portrait.png) ![image of SarahSyna's Jas sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/SarahSynaJas_sprite.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+## Jodi
+
+#### HopefulFox's Jodi
+<details>
+<summary>Show details</summary>
+
+**Artist: HopefulFox**
+
+An alternate variant of DSV’s modded Jodi with lighter skin and a smaller nose. This variant was part of the main mod prior to DSV 2.0. 
+
+![image of HopefulFox's Jodi portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/LighterJodi_portrait.png) ![image of HopefulFox's Jodi sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/LighterJodi_sprite.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+## Leah
+
+#### Jo's Butch Native Leah
+<details>
+<summary>Show details</summary>
+
+**Artist: Jo**
+
+A butch variant of notsnufffie’s Native American Leah, which uses the same outfit set as DSV’s Butch Leah.
+
+![image of Jo's Leah portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ButchNativeLeah_portrait.png) ![image of Jo's Leah sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ButchNativeLeah_sprite.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+## Marnie
+
+#### SarahSyna's Latina Marnie
+<details>
+<summary>Show details</summary>
+
+**Artist: SarahSyna**
+
+An alternate artstyle variant for Latina Marnie. This variant was part of the main mod prior to DSV 2.0. 
+
+![image of SarahSyna's Marnie portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/SarahSynaMarnie_portrait.png) ![image of SarahSyna's Marnie sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/SarahSynaMarnie_sprite.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+## Maru
+
+#### Lavender's Maru with Natural Hair
+<details>
+<summary>Show details</summary>
+
+**Artist: Lavender**
+
+An alternate variant of Lavender’s Biracial Maru with natural, undyed hair.
+
+![image of Lav's Maru portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/LavMaru_portrait.png) ![image of Lav's Maru sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/LavMaru_sprite.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+#### Acerbicon's Maru
+<details>
+<summary>Show details</summary>
+
+**Artist: Acerbicon**
+
+An alternate artstyle variant of vanilla Maru from Acerbicon’s [Ace’s Maru](https://www.nexusmods.com/stardewvalley/mods/981) with long hair and slightly older facial features.
+
+![image of Ace's Maru portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AceMaru_portrait.png) ![image of Ace's Maru sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AceMaru_sprite.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+#### Rubyquester's Maru with Twists
+<details>
+<summary>Show details</summary>
+
+**Artist: Rubyquester**
+
+An alternate artstyle variant of vanilla Maru from Rubyquester’s [Maru with Twists](https://www.nexusmods.com/stardewvalley/mods/4044) with an ombre twist hairstyle. An option is available for whether or not her glasses are visible in her character sprites.
+
+> With glasses 
+
+![image of Rubyquester's Maru portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/RubyquesterMaru_portrait.png) ![image of Rubyquesters's Maru sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/RubyquesterMaru_sprite_glasses.png)
+
+> Without glasses 
+
+![image of Rubyquester's Maru portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/RubyquesterMaru_portrait.png) ![image of Rubyquester's Maru sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/RubyquesterMaru_sprite_noglasses.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+## Pam
+
+#### Siv's Younger Pam
+<details>
+<summary>Show details</summary>
+
+**Artist: Sivolobwho**
+
+A younger version of vanilla Pam with long hair, originally from Sivolobwho’s [Siv’s Marriage Mod](https://www.nexusmods.com/stardewvalley/mods/366). 
+
+![image of Siv's Pam portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/YoungPam_portrait.png) ![image of Siv's Pam sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/YoungPam_sprite.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+## Penny
+
+#### bitty-bee's Brunette Penny
+<details>
+<summary>Show details</summary>
+
+**Artist: bitty-bee**
+
+An alternate version of vanilla Penny with long, loose brown hair.
+
+![image of Brunette Penny portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/BrunettePenny_portrait.png) ![image of Brunette Penny sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/BrunettePenny_sprite.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+## Sam
+
+#### Ches's Vanilla Sam
+<details>
+<summary>Show details</summary>
+
+**Artist: Cheshire348**
+
+An alternate variant of vanilla Sam with shorter hair. Sam has options for wearing a binder; having blue or green eyes; and having piercings, a beard and/or stubble.
+
+With no optional extras | With piercings (portrait only)
+----------------------- | ------------------------------
+
+![image of Ches's Sam no extras portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_none.png) ![image of Ches's Sam no extras sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_none.png) | ![image of Ches's Sam piercings portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_piercings.png) ![image of Ches's Sam piercings sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_none.png)
+
+> With stubble
+
+![image of Ches's Sam stubble portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_stubble.png) ![image of Ches's Sam stubble sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_stubble.png)
+
+> With beard
+
+![image of Ches's Sam beard portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_beard.png) ![image of Ches's Sam stubble sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_beard.png)
+
+> With beard
+
+![image of Ches's Sam beard portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_beard.png) ![image of Ches's Sam stubble sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_beard.png)
 
 [Back to top](#table-of-contents)
 
