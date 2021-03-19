@@ -435,10 +435,10 @@ An alternate version of vanilla Penny with long, loose brown hair.
 
 An alternate variant of vanilla Sam with shorter hair. Sam has options for wearing a binder; having blue or green eyes; and having piercings, a beard and/or stubble.
 
-With no optional extras | With piercings (portrait only)
------------------------ | ------------------------------
+| With no optional extras | With piercings (portrait only) |
+| ----------------------- | ------------------------------ |
 
-![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_none.png)(https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_none.png) | ![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_piercings.png)(https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_none.png)
+![image of Ches's Sam no extras portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_none.png) | ![image of Ches's Sam piercings portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_piercings.png)
 
 > With stubble
 
