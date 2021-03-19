@@ -575,7 +575,7 @@ Some mods are known to conflict with some of Diverse Stardew Valley's features. 
 ***
 
 ### Stardew Valley Expanded
-Author: FlashShifter & Poltergeister
+Authors: FlashShifter & Poltergeister
 <details>
 <summary>Show details</summary>
 
@@ -594,11 +594,24 @@ The rest of DSV's features should work fine with SVE.
 ***
 
 ### Seasonal Villager Outfits
-Author: Tanpoponoko and ParadigmNomad
+Authors: Tanpoponoko, ParadigmNomad, and SVO art contributors
 <details>
 <summary>Show details</summary>
 
 **Seasonal Villager Outfits** functions similarly to Diverse Stardew Valley: it also offers seasonal and location-dependent outfit changes for villagers, but it only has characters' vanilla versions and their cosmetic/aesthetic alternates (e.g., brunette Penny or front-facing Elliott). **Because of the overlap between the two mods' functions, they should not be used together.** By default, DSV will load the vanilla versions of all characters; this is the equivalent of using SVO, so you can use DSV as a replacement for SVO.
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+### [Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)
+Author: Poltergeister
+<details>
+<summary>Show details</summary>
+
+Much like Seasonal Villager Outfits, **Seasonal Outfits - Slightly Cuter Aesthetic** also offers a lightweight selection of seasonal and location-dependent outfit changes for its touched-up versions of the vanilla characters. **Because of the overlap between the two mods' functions, they should not be used together.** Slightly Cuter Aesthetic's non-seasonal precursor mods, **Slightly Edited Portraits** and **Slightly Cuter Character Sprites**, are also incompatible with DSV as they edit all characters.
 
 [Back to top](#table-of-contents)
 
