@@ -88,6 +88,29 @@ Each add-on contains its own content.json code file and outfits for each season 
 
 If you are also using the main Diverse Stardew Valley mod, any characters you would like to use an add-on pack for must be set to “off” in the DSV configuration. Otherwise SMAPI will try to load files for both versions of the character and will cause errors.
 
+<details>
+<summary>Show add-on details</summary>
+
+***
+
+### Abigail
+
+####Lavender's Plus-Size Vanilla Abigail
+Artist: Lavender
+<details>
+<summary>Show details</summary>
+
+An alternate version of plus-sized vanilla Abigail, which combines Dizor’s Plump Abigail mod with notsnufffie’s hair for Chinese-Filipino Abigail and further edits by Lavender. The add-on also has a more goth style for Abigail.
+
+Note: This add-on has less outfits than the main mod by design.
+
+![image of Lavender's Abigail portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/Lavs_Abigail_portrait.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+</details>
 
 # Compatibility
 This section describes Diverse Stardew Valley's compatibility with other mods. Some mods conflict with DSV, and these conflicts will not be fixed. However, many other conflicting mods have compatibility patches that allow them to work well with DSV. These compatibility patches are only for the main mod. Some of these patches are built into the main mod, but others will require you to [download additional files from ModDrop](https://www.moddrop.com/stardew-valley/mods/580603-diverse-stardew-valley-dsv-seasonal).
