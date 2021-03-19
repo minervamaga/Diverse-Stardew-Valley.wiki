@@ -233,7 +233,7 @@ An alternate artstyle variant for Samoan George. This variant was originally par
 <details>
 <summary>Show details</summary>
 
-**Artist: notsnufffie & Acerbicon**
+**Artists: notsnufffie & Acerbicon**
 
 An alternate version of modded non-Sikh Harvey where he has a pointed beard instead of a rounded beard. The original modded Sikh variant of Harvey was created by notsnufffie while the non-Sikh variant was edited by Acerbicon. This variant was originally part of the main mod prior to DSV 2.0.
 
@@ -247,7 +247,7 @@ An alternate version of modded non-Sikh Harvey where he has a pointed beard inst
 <details>
 <summary>Show details</summary>
 
-**Artist: Medinaquirin & Pinzol**
+**Artists: Medinaquirin & Pinzol**
 
 An alternate version of vanilla Harvey without a moustache, either with or without glasses. The mod is a combination of [Small Town Doctor](https://www.nexusmods.com/stardewvalley/mods/3886) by Medinaquirin and [Harvey](https://www.nexusmods.com/stardewvalley/mods/6573) by Pinzol, combined and converted by Aliceelaa.
 
@@ -436,6 +436,113 @@ An alternate variant of vanilla Sam with shorter hair. Sam has options for weari
 | ![image of Ches's Sam default eyes portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_defaulteyes.png) ![image of Ches's Sam default eyes sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_defaulteyes.png) | ![image of Ches's Sam alt eyes portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_alteyes.png) ![image of Ches's Sam alt eyes sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_alteyes.png) |
 |      **With binder**      |      **Without binder**          |
 | ![image of Ches's Sam binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_binder.png) ![image of Ches's Sam binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_nobinder.png) | ![image of Ches's Sam no binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_nobinder.png) ![image of Ches's Sam no binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_binder.png) |
+
+#### Airyn's Punk Sam
+<details>
+<summary>Show details</summary>
+
+**Artist: Airyn**
+
+An alternate variant of Sam with a pink mohawk and piercings, with a design inspired by [Badass Sam](https://www.nexusmods.com/stardewvalley/mods/1606) by Apolline. An option is available for whether or not Sam wears a binder.
+
+![image of Punk Sam portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/BadassSam_portrait.png) ![image of Punk Sam sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/BadassSam_sprite.png)
+
+| With binder   |  Without binder  |
+| :-----------: | :--------------: |
+| ![image of Punk Sam binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/BadassSam_portrait_binder.png) ![image of Punk Sam binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/BadassSam_sprite_nobinder.png) | ![image of Punk Sam no binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/BadassSam_portrait_nobinder.png) ![image of Punk Sam no binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/BadassSam_sprite_binder.png) |
+
+#### Oenimo and Airyn's Modded Sam (Lighter)
+<details>
+<summary>Show details</summary>
+
+**Artists: Oenimo & Airyn**
+
+An alternate variant of modded Sam with softer features, an undercut, and piercings. The face edits are by Oenimo and Sam’s hair is by Airyn, replacing thalabee’s hair from the previous version of the variant. An option is available for whether or not Sam wears a binder. This variant was part of the main mod prior to DSV 2.0. 
+
+![image of Alt Sam Light portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_light_portrait.png) ![image of Alt Sam Light sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_light.png)
+
+| With binder   |  Without binder  |
+| :-----------: | :--------------: |
+| ![image of Alt Sam Light binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_light_binder_portrait.png) ![image of Alt Sam Light binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_light_binder.png) | ![image of Alt Sam Light no binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_light_nobinder_portrait.png) ![image of Alt Sam Light no binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_light_nobinder.png) |
+
+#### Oenimo and Airyn's Modded Sam (Darker)
+<details>
+<summary>Show details</summary>
+
+**Artists: Oenimo & Airyn**
+
+An alternate variant of modded Sam with softer features, an undercut, and piercings. The face edits are by Oenimo and Sam’s hair is by Airyn, replacing thalabee’s hair from the previous version of the variant. This darker variant was created by DuckyQueen based on HopefulFox’s Lighter Jodi.
+An option is available for whether or not Sam wears a binder. This variant was part of the main mod prior to DSV 2.0. 
+
+![image of Alt Sam Dark portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_dark_portrait.png) ![image of Alt Sam Dark sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_dark.png)
+
+| With binder   |  Without binder  |
+| :-----------: | :--------------: |
+| ![image of Alt Sam Dark binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_dark_binder_portrait.png) ![image of Alt Sam Dark binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_dark_binder.png) | ![image of Alt Sam Dark no binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_dark_nobinder_portrait.png) ![image of Alt Sam Dark no binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_dark_nobinder.png) |
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+## Sandy
+
+#### Poltergeister's Front-facing Vanilla Sandy
+<details>
+<summary>Show details</summary>
+
+**Artist: Poltergeister**
+
+An front-facing version of vanilla Sandy from Poltergeister’s [Slightly Edited Portraits](https://www.nexusmods.com/stardewvalley/mods/4824). Sprites are the same as standard vanilla Sandy. 
+
+![image of Poltergeister's Sandy portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zSandy_portrait_front.png) ![image of Poltergeister's Sandy sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zSandy_sprite_front.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+## Shane
+
+#### SarahSyna's Latino Shane
+<details>
+<summary>Show details</summary>
+
+**Artist: SarahSyna**
+
+An alternate artstyle variant for Latino Shane. This variant was part of the main mod prior to DSV 2.0.
+
+![image of SarahSyna's Shane portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zShane_portrait_sarahsyna.png) ![image of SarahSyna's Shane sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zShane_sprite_sarahsyna.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+## Willy
+
+#### Airyn's Long-haired Tongan Willy (Abled)
+<details>
+<summary>Show details</summary>
+
+**Artist: Airyn**
+
+An alternate variant of able-bodied Tongan Willy with long hair.
+
+![image of Long-hair Abled Willy portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zwilly_portrait_tonganlong.png) ![image of Long-hair Abled Willy sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zwilly_sprite_tonganlong.png)
+
+#### Airyn's Long-haired Tongan Willy (Disabled)
+<details>
+<summary>Show details</summary>
+
+**Artist: Airyn**
+
+An alternate variant of disabled Tongan Willy with long hair.
+
+![image of Long-hair Disabled Willy portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zwilly_portrait_tonganlongdisabled.png) ![image of Long-hair Disabled Willy sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zwilly_sprite_tonganlongdisabled.png)
 
 [Back to top](#table-of-contents)
 
@@ -713,7 +820,7 @@ Choices in "DSV for Gunther to NPC":
 ***
 
 ### [Looking for Love](https://www.nexusmods.com/stardewvalley/mods/3054) (Work-In-Progress)
-Author: Sivolobwho & Foggywizard
+Authors: Sivolobwho & Foggywizard
 <details>
 <summary>Show details</summary>
 
