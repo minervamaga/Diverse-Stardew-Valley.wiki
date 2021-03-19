@@ -534,6 +534,8 @@ An alternate variant of able-bodied Tongan Willy with long hair.
 
 ![image of Long-hair Abled Willy portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zwilly_portrait_tonganlong.png) ![image of Long-hair Abled Willy sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zwilly_sprite_tonganlong.png)
 
+</details>
+
 #### Airyn's Long-haired Tongan Willy (Disabled)
 <details>
 <summary>Show details</summary>
