@@ -189,6 +189,76 @@ A front-facing version of vanilla Elliott from Lumendelumine’s [Too Many Ellio
 
 </details>
 
+***
+
+## Evelyn
+
+#### Juelsy's Samoan Evelyn
+<details>
+<summary>Show details</summary>
+
+**Artist: Juelsy**
+
+An alternate artstyle variant for Samoan Evelyn. This variant was originally part of the main mod prior to DSV 2.0.
+
+![image of Juelsy's Evelyn portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/JuelsyEvelyn_portrait.png) ![image of Juelsy's Evelyn sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/JuelsyEvelyn_sprite.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+## George
+
+#### Juelsy's Samoan George
+<details>
+<summary>Show details</summary>
+
+**Artist: Juelsy**
+
+An alternate artstyle variant for Samoan George. This variant was originally part of the main mod prior to DSV 2.0.
+
+![image of Juelsy's George portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/JuelsyGeorge_portrait.png) ![image of Juelsy's George sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/JuelsyGeorge_sprite.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+## Harvey
+
+#### notsnufffie and Acerbicon's Alternate Non-Sikh Harvey
+<details>
+<summary>Show details</summary>
+
+**Artist: notsnufffie & Acerbicon**
+
+An alternate version of modded non-Sikh Harvey where he has a pointed beard instead of a rounded beard. The original modded Sikh variant of Harvey was created by notsnufffie while the non-Sikh variant was edited by Acerbicon. This variant was originally part of the main mod prior to DSV 2.0.
+
+![image of Alt NonSikh Harvey portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/NonSikhHarvey_portrait.png) ![image of Alt NonSikh Harvey sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/NonSikhHarvey_sprite.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+#### Medinaquirin and Pinzol's Harvey
+<details>
+<summary>Show details</summary>
+
+**Artist: Medinaquirin & Pinzol**
+
+An alternate version of vanilla Harvey without a moustache, either with or without glasses. The mod is a combination of [Small Town Doctor](https://www.nexusmods.com/stardewvalley/mods/3886) by Medinaquirin and [Harvey](https://www.nexusmods.com/stardewvalley/mods/6573) by Pinzol, combined and converted by Aliceelaa.
+
+> With glasses
+![image of Alt NonSikh Harvey portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_portrait_glasses.png) ![image of Alt NonSikh Harvey sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_sprite_glasses.png)
+
+> Without glasses
+![image of Alt NonSikh Harvey portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_portrait_noglasses.png) ![image of Alt NonSikh Harvey sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_sprite_noglasses.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
 </details>
 
 # Compatibility
