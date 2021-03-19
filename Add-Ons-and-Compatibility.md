@@ -93,7 +93,7 @@ If you are also using the main Diverse Stardew Valley mod, any characters you wo
 
 ***
 
-### Abigail
+## Abigail
 
 #### Lavender's Plus-Size Vanilla Abigail
 <details>
@@ -113,7 +113,7 @@ Note: This add-on has less outfits than the main mod by design.
 
 ***
 
-### Caroline
+## Caroline
 
 #### Alkanthe's Modded Green Hair Caroline
 <details>
@@ -138,6 +138,52 @@ An alternate hair colour for modded Caroline, which gives her green hair like va
 An alternate hair colour for vanilla Caroline, which gives her brown hair to match with Abigail’s stated natural hair colour.
 
 ![image of Airyn's Caroline portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltHairCaroline_vanillabrown_portrait.png) ![image of Airyn's Caroline sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltHairCaroline_vanillabrown_sprite.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+## Elliott
+
+#### Eemie's Front-facing Vanilla Elliott
+<details>
+<summary>Show details</summary>
+
+**Artist: Eemiestardew**
+
+A front-facing version of vanilla Elliott from Eemiestardew’s [Front View Elliott](https://www.nexusmods.com/stardewvalley/mods/777). Sprites are the same as standard vanilla Elliott.
+
+![image of Eemie's Elliott portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/EemieElliott_portrait.png) ![image of Eemie's Elliott sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/EemieElliott_sprite.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+#### Sabreene's Front-facing Vanilla Elliott
+<details>
+<summary>Show details</summary>
+
+**Artist: Sabreene**
+
+A front-facing version of vanilla Elliott from Sabreene’s [New Handsome Elliott](https://www.nexusmods.com/stardewvalley/mods/1676/). Sprites are the same as standard vanilla Elliott.
+
+![image of Sabreene's Elliott portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/SabreeneElliott_portrait.png) ![image of Sabreene's Elliott sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/SabreeneElliott_sprite.png)
+
+[Back to top](#table-of-contents)
+
+</details>
+
+#### Lumen's Front-facing Vanilla Elliott
+<details>
+<summary>Show details</summary>
+
+**Artist: Lumendelumine**
+
+A front-facing version of vanilla Elliott from Lumendelumine’s [Too Many Elliott Portraits](https://www.nexusmods.com/stardewvalley/mods/3488). Sprites are the same as standard vanilla Elliott.
+
+![image of Lumen's Elliott portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/LumenElliott_portrait.png) ![image of Lumen's Elliott sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/SabreeneElliott_sprite.png)
 
 [Back to top](#table-of-contents)
 
