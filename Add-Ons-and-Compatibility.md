@@ -123,8 +123,10 @@ Option 4 for Butch Leah is from [Lumberjack Leah](https://www.nexusmods.com/star
 
 **Option 6** is the default option for any character configured to be platonic in DSV’s compatibility with [Platonic Partners and Friendships](https://www.nexusmods.com/stardewvalley/mods/8146) by Amaranthacyan, made by Airyn for that mod’s commitment ceremony. It is included here as an option for people who would like a more casual or colourful wedding outfit.
 
+***
+
 <details>
-<summary>**List of Config Options**</summary>
+<summary>List of Config Options</summary>
 
 **AbigailVariant:** vanillastraightsize, vanillaplussize, moddedstraightsize, moddedplussize, off
 
@@ -197,6 +199,8 @@ Option 4 for Butch Leah is from [Lumberjack Leah](https://www.nexusmods.com/star
 **ShaneStyle:** 1, 2, 3, 4, 5, 6
 
 </details>
+
+***
 
 ### Table of Options:
 
