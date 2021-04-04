@@ -60,13 +60,13 @@ Diverse Stardew Valley offers additional content and compatibility with various 
 * [**Known Conflicts**](#known-conflicts)
   * [Stardew Valley Expanded](#stardew-valley-expanded)
   * [Seasonal Villager Outfits](#seasonal-villager-outfits)
-  * [Seasonal Outfits - Slightly Cuter Aesthetic](#seasonal-outfits-slightly-cuter-aesthetic)
+  * [Seasonal Outfits - Slightly Cuter Aesthetic](#seasonal-outfits---slightly-cuter-aesthetic)
   * [Random Flower Queen](#random-flower-queen)
   * [Seasonal Treehouse for Linus](#seasonal-treehouse-for-linus)
 * [**Built-In Compatibility**](#built-in-compatibility)
   * [Surfing Festival](#surfing-festival)
   * [Shane’s New Job](#shane's-new-job)
-  * [No More War - Kent as Journalist](#no-more-war-kent-as-journalist)
+  * [No More War - Kent as Journalist](#no-more-war---kent-as-journalist)
   * [Marnie Deserves Better](#marnie-deserves-better)
   * [Fall 28 Snow Day](#fall-28-snow-day)
   * [Climates of Ferngill](#climates-of-ferngill)
@@ -724,7 +724,7 @@ Authors: Omegasis (Fall 28 Snow Day) / Sakorona (Climates of Ferngill)
 
 ***
 
-### [Fall 28 Snow Day](https://www.nexusmods.com/stardewvalley/mods/8146)
+### [Platonic Partners and Friendships](https://www.nexusmods.com/stardewvalley/mods/8146)
 Authors: Amaranthacyan
 <details>
 <summary>Show details</summary>
