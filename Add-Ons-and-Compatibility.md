@@ -104,97 +104,97 @@ If you are also using the main Diverse Stardew Valley mod, any characters you wo
 
 The wedding outfits add-on pack adds a number of alternate wedding outfits for your spouse-to-be. In the config.json, select the character variants that match your DSV config.json options, and then select which wedding style you prefer. If you don’t want the wedding outfits add-on to affect a character, set that character to “off”.
 
-Option 0 is the default wedding style included in Diverse Stardew Valley, created by DesertDove. If you like this style, you don’t need to use the Wedding Add-Ons pack for that character and should set them to “off”.
+**Option 0** is the default wedding style included in Diverse Stardew Valley, created by DesertDove. If you like this style, you don’t need to use the Wedding Add-Ons pack for that character and should set them to **“off”**.
 
-Option 1 is the vanilla wedding style created by Concerned Ape, seen in the vanilla game. Butch Leah’s vanilla option was edited by Airyn.
+**Option 1** is the vanilla wedding style created by Concerned Ape, seen in the vanilla game. Butch Leah’s vanilla option was edited by Airyn.
 
-Option 2 is the wedding outfits from [Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437) by Poltergeister, adapted to DSV’s vanilla-style character sprites.
+**Option 2** is the wedding outfits from [Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437) by Poltergeister, adapted to DSV’s vanilla-style character sprites.
 
-Option 3 is the wedding outfits from [Visual Crossing Sprite Overhaul](https://www.nexusmods.com/stardewvalley/mods/1942?) by Ksync, adapted to DSV’s vanilla-style character sprites.
+**Option 3** is the wedding outfits from [Visual Crossing Sprite Overhaul](https://www.nexusmods.com/stardewvalley/mods/1942?) by Ksync, adapted to DSV’s vanilla-style character sprites.
 
-Options 4 and 5 are assorted single outfits for certain characters - if you select 4 or 5 for a character that does not have an option 4 or 5, the mod will show the default wedding outfit from DSV.
+**Options 4 and 5** are assorted single outfits for certain characters - **if you select 4 or 5 for a character that does not have an option 4 or 5, the mod will show the default wedding outfit from DSV.**
 Option 4 for Emily is from [Emily Edit](https://www.nexusmods.com/stardewvalley/mods/4876) by daftpatience.
 Option 4 for Haley is by notsnufffie.
 Option 4 for Vanilla and Native Leah is by Tanpoponoko.
 Option 4 for Butch Leah is from [Lumberjack Leah](https://www.nexusmods.com/stardewvalley/mods/4075) by Rubyquester.
 
 Option 5 for Butch Leah is by Jo. 
-[Note: Butch Leah does not have an Option 2 or 3 choice due to the style being unfitting for Butch Leah.]
+[**Note:** Butch Leah does not have an Option 2 or 3 choice due to the style being unfitting for Butch Leah.]
 
-Option 6 is the default option for any character configured to be platonic in DSV’s compatibility with [Platonic Partners and Friendships](https://www.nexusmods.com/stardewvalley/mods/8146) by Amaranthacyan, made by Airyn for that mod’s commitment ceremony. It is included here as an option for people who would like a more casual or colourful wedding outfit.
+**Option 6** is the default option for any character configured to be platonic in DSV’s compatibility with [Platonic Partners and Friendships](https://www.nexusmods.com/stardewvalley/mods/8146) by Amaranthacyan, made by Airyn for that mod’s commitment ceremony. It is included here as an option for people who would like a more casual or colourful wedding outfit.
 
 <details>
 <summary>List of Config Options</summary>
 
-AbigailVariant: vanillastraightsize, vanillaplussize, moddedstraightsize, moddedplussize, off
+**AbigailVariant:** vanillastraightsize, vanillaplussize, moddedstraightsize, moddedplussize, off
 
-AbigailStyle: 1, 2, 3, 4, 5, 6
-
-
-AlexVariant: vanilla, latine, samoan, off
-
-AlexStyle: 1, 2, 3, 4, 5, 6
+**AbigailStyle:** 1, 2, 3, 4, 5, 6
 
 
-ElliottVariant: vanilla, modded, off
+**AlexVariant:** vanilla, latine, samoan, off
 
-ElliottStyle: 1, 2, 3, 4, 5, 6
-
-
-EmilyVariant: vanilla, black, romani, off
-
-EmilyStyle: 1, 2, 3, 4, 5, 6
+**AlexStyle:** 1, 2, 3, 4, 5, 6
 
 
-HaleyVariant: vanilla, black, romani, off
+**ElliottVariant:** vanilla, modded, off
 
-HaleyStyle: 1, 2, 3, 4, 5, 6
-
-
-HarveyVariant: vanilla, moddednonsikh, moddedsikh, off
-
-HarveyStyle: 1, 2, 3, 4, 5, 6
-
-HarveyCharacterMustache: mustache, nomustache
+**ElliottStyle:** 1, 2, 3, 4, 5, 6
 
 
-LeahVariant: vanilla, native, butch, off
+**EmilyVariant:** vanilla, black, romani, off
 
-LeahStyle: 1, 2, 3, 4, 5, 6
-
-
-
-MaruVariant: vanilla, moddedlavender, moddednotsnufffie, off
-
-MaruStyle: 1, 2, 3, 4, 5, 6
-
-MaruCharacterGlasses: glasses, noglasses
+**EmilyStyle:** 1, 2, 3, 4, 5, 6
 
 
-PennyVariant: vanilla, moddedairynnotsnufffielarge, moddedairynnotsnufffiesmall, mixed, off
+**HaleyVariant:** vanilla, black, romani, off
 
-PennyStyle: 1, 2, 3, 4, 5, 6
-
-
-SamVariant: vanilla, moddedlighter, moddeddarker, off
-
-SamStyle: 1, 2, 3, 4, 5, 6
-
-SamEyes: default, alternate
-
-SamExtras: stubble, beard
+**HaleyStyle:** 1, 2, 3, 4, 5, 6
 
 
-SebastianVariant: vanilla, moddedblack, moddedpurple, off
+**HarveyVariant:** vanilla, moddednonsikh, moddedsikh, off
 
-SebastianStyle: 1, 2, 3, 4, 5, 6
+**HarveyStyle:** 1, 2, 3, 4, 5, 6
 
-SebGlasses: glasses, noglasses
+**HarveyCharacterMustache:** mustache, nomustache
 
 
-ShaneVariant: vanilla, modded, off
+**LeahVariant:** vanilla, native, butch, off
 
-ShaneStyle: 1, 2, 3, 4, 5, 6
+**LeahStyle:** 1, 2, 3, 4, 5, 6
+
+
+
+**MaruVariant:** vanilla, moddedlavender, moddednotsnufffie, off
+
+**MaruStyle:** 1, 2, 3, 4, 5, 6
+
+**MaruCharacterGlasses:** glasses, noglasses
+
+
+**PennyVariant:** vanilla, moddedairynnotsnufffielarge, moddedairynnotsnufffiesmall, mixed, off
+
+**PennyStyle:** 1, 2, 3, 4, 5, 6
+
+
+**SamVariant:** vanilla, moddedlighter, moddeddarker, off
+
+**SamStyle:** 1, 2, 3, 4, 5, 6
+
+**SamEyes:** default, alternate
+
+**SamExtras:** stubble, beard
+
+
+**SebastianVariant:** vanilla, moddedblack, moddedpurple, off
+
+**SebastianStyle:** 1, 2, 3, 4, 5, 6
+
+**SebGlasses:** glasses, noglasses
+
+
+**ShaneVariant:** vanilla, modded, off
+
+**ShaneStyle:** 1, 2, 3, 4, 5, 6
 
 </details>
 
@@ -212,9 +212,131 @@ ShaneStyle: 1, 2, 3, 4, 5, 6
 
 </details>
 
+<details>
+<summary>Alex</summary>
+
+|   | 0 | 1 | 2 | 3 | 6 |
+|---|---|---|---|---|---|
+|latine|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Alex_Latine_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Alex_Latine_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Alex_Latine_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Alex_Latine_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Alex_Latine_6.png)|
+|samoan|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Alex_Samoan_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Alex_Samoan_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Alex_Samoan_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Alex_Samoan_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Alex_Samoan_6.png)|
+|vanilla|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Alex_Vanilla_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Alex_Vanilla_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Alex_Vanilla_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Alex_Vanilla_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Alex_Vanilla_6.png)|
+
+</details>
+
+<details>
+<summary>Elliott</summary>
+
+|   | 0 | 1 | 2 | 3 | 6 |
+|---|---|---|---|---|---|
+|modded|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Elliott_Modded_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Elliott_Modded_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Elliott_Modded_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Elliott_Modded_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Elliott_Modded_6.png)|
+|vanilla|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Elliott_Vanilla_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Elliott_Vanilla_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Elliott_Vanilla_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Elliott_Vanilla_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Elliott_Vanilla_6.png)|
+
+</details>
+
 [Back to top](#table-of-contents)
 
 </details>
+
+<details>
+<summary>Emily</summary>
+
+|   | 0 | 1 | 2 | 3 | 6 |
+|---|---|---|---|---|---|
+|black|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Emily_Black_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Emily_Black_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Emily_Black_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Emily_Black_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Emily_Black_6.png)|
+|romani|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Emily_Romani_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Emily_Romani_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Emily_Romani_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Emily_Romani_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Emily_Romani_6.png)|
+|vanilla|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Emily_Vanilla_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Emily_Vanilla_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Emily_Vanilla_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Emily_Vanilla_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Emily_Vanilla_6.png)|
+
+</details>
+
+<details>
+<summary>Haley</summary>
+
+|   | 0 | 1 | 2 | 3 | 6 |
+|---|---|---|---|---|---|
+|black|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Haley_Black_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Haley_Black_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Haley_Black_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Haley_Black_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Haley_Black_6.png)|
+|romani|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Haley_Romani_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Haley_Romani_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Haley_Romani_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Haley_Romani_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Haley_Romani_6.png)|
+|vanilla|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Haley_Vanilla_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Haley_Vanilla_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Haley_Vanilla_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Haley_Vanilla_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Haley_Vanilla_6.png)|
+
+</details>
+
+<details>
+<summary>Harvey</summary>
+
+|   | 0 | 1 | 2 | 3 | 6 |
+|---|---|---|---|---|---|
+|moddedsikh|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Harvey_ModdedSikh_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Harvey_ModdedSikh_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Harvey_ModdedSikh_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Harvey_ModdedSikh_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Harvey_ModdedSikh_6.png)|
+|moddednonsikh|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Harvey_ModdedNonSikh_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Harvey_ModdedNonSikh_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Harvey_ModdedNonSikh_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Harvey_ModdedNonSikh_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Harvey_ModdedNonSikh_6.png)|
+|vanilla|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Harvey_Vanilla_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Harvey_Vanilla_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Harvey_Vanilla_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Harvey_Vanilla_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Harvey_Vanilla_6.png)|
+
+</details>
+
+<details>
+<summary>Leah</summary>
+
+|   | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|---|
+|butch|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Leah_Butch_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Leah_Butch_1.png)| | |![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Leah_Butch_4.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Leah_Butch_5.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Leah_Butch_6.png)|
+|native|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Leah_Native_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Leah_Native_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Leah_Native_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Leah_Native_3.png)| | |![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Leah_Native_6.png)|
+|vanilla|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Leah_Vanilla_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Leah_Vanilla_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Leah_Vanilla_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Leah_Vanilla_3.png)| | |![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Leah_Vanilla_6.png)|
+
+</details>
+
+<details>
+<summary>Maru</summary>
+
+|   | 0 | 1 | 2 | 3 | 6 |
+|---|---|---|---|---|---|
+|moddednotsnufffie|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Maru_ModdedNotsnufffie_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Maru_ModdedNotsnufffie_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Maru_ModdedNotsnufffie_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Maru_ModdedNotsnufffie_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Maru_ModdedNotsnufffie_6.png)|
+|moddedlavender|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Maru_ModdedLavender_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Maru_ModdedLavender_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Maru_ModdedLavender_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Maru_ModdedLavender_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Maru_ModdedLavender_6.png)|
+|vanilla|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Maru_Vanilla_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Maru_Vanilla_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Maru_Vanilla_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Maru_Vanilla_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Maru_Vanilla_6.png)|
+
+</details>
+
+<details>
+<summary>Penny</summary>
+
+|   | 0 | 1 | 2 | 3 | 6 |
+|---|---|---|---|---|---|
+|mixed|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_Mixed_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_Mixed_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_Mixed_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_Mixed_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_Mixed_6.png)|
+|moddedairynnotsnufffielarge|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_ModdedAirynNotsnufffieLarge_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_ModdedAirynNotsnufffieLarge_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_ModdedAirynNotsnufffieLarge_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_ModdedAirynNotsnufffieLarge_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_ModdedAirynNotsnufffieLarge_6.png)|
+|moddedairynnotsnufffiesmall|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_ModdedAirynNotsnufffieSmall_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_ModdedAirynNotsnufffieSmall_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_ModdedAirynNotsnufffieSmall_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_ModdedAirynNotsnufffieSmall_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_ModdedAirynNotsnufffieSmall_6.png)|
+|vanilla|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_Vanilla_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_Vanilla_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_Vanilla_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_Vanilla_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Penny_Vanilla_6.png)|
+
+</details>
+
+<details>
+<summary>Sam</summary>
+
+|   | 0 | 1 | 2 | 3 | 6 |
+|---|---|---|---|---|---|
+|moddeddarker|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sam_ModdedDarker_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sam_ModdedDarker_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sam_ModdedDarker_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sam_ModdedDarker_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sam_ModdedDarker_6.png)|
+|moddedlighter|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sam_ModdedLighter_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sam_ModdedLighter_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sam_ModdedLighter_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sam_ModdedLighter_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sam_ModdedLighter_6.png)|
+|vanilla|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sam_Vanilla_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sam_Vanilla_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sam_Vanilla_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sam_Vanilla_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sam_Vanilla_6.png)|
+
+</details>
+
+<details>
+<summary>Sebastian</summary>
+
+|   | 0 | 1 | 2 | 3 | 6 |
+|---|---|---|---|---|---|
+|moddedblack|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sebastian_ModdedBlack_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sebastian_ModdedBlack_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sebastian_ModdedBlack_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sebastian_ModdedBlack_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sebastian_ModdedBlack_6.png)|
+|moddedpurple|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sebastian_ModdedPurple_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sebastian_ModdedPurple_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sebastian_ModdedPurple_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sebastian_ModdedPurple_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sebastian_ModdedPurple_6.png)|
+|vanilla|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sebastian_Vanilla_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sebastian_Vanilla_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sebastian_Vanilla_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sebastian_Vanilla_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Sebastian_Vanilla_6.png)|
+
+</details>
+
+<details>
+<summary>Shane</summary>
+
+|   | 0 | 1 | 2 | 3 | 6 |
+|---|---|---|---|---|---|
+|modded|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Modded_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Modded_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Modded_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Modded_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Modded_6.png)|
+|vanilla|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Vanilla_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Vanilla_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Vanilla_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Vanilla_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Vanilla_6.png)|
+
+</details>
+
+***
 
 ## Abigail
 
