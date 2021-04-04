@@ -60,6 +60,7 @@ Diverse Stardew Valley offers additional content and compatibility with various 
 * [**Known Conflicts**](#known-conflicts)
   * [Stardew Valley Expanded](#stardew-valley-expanded)
   * [Seasonal Villager Outfits](#seasonal-villager-outfits)
+  * [Seasonal Outfits - Slightly Cuter Aesthetic](#seasonal-outfits-slightly-cuter-aesthetic)
   * [Random Flower Queen](#random-flower-queen)
   * [Seasonal Treehouse for Linus](#seasonal-treehouse-for-linus)
 * [**Built-In Compatibility**](#built-in-compatibility)
@@ -67,6 +68,9 @@ Diverse Stardew Valley offers additional content and compatibility with various 
   * [Shane’s New Job](#shane's-new-job)
   * [No More War - Kent as Journalist](#no-more-war-kent-as-journalist)
   * [Marnie Deserves Better](#marnie-deserves-better)
+  * [Fall 28 Snow Day](#fall-28-snow-day)
+  * [Climates of Ferngill](#climates-of-ferngill)
+  * [Platonic Partners and Friendships](#platonic-partners-and-friendships)
 * [**Downloadable Compatibility Patches**](#downloadable-compatibility-patches)
   * [Make Gunther Real](#make-gunther-real)
   * [Make Marlon Real](#make-marlon-real)
@@ -699,6 +703,37 @@ Author: IllogicalMoodSwing
 <summary>Show details</summary>
 
 **Marnie Deserves Better** expands on Marnie and Lewis’s relationship by giving the player the option to encourage the pair to take things public and adds several events regarding the result of this decision, with added custom sprites. Compatibility with Marnie Deserves Better is built into Diverse Stardew Valley and doesn’t require a separate patch; if Marnie Deserves Better is installed, DSV will automatically detect it and patch the new custom sprites to reflect Marnie and Lewis’s vanilla or modded variants and their seasonal outfits.
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+### [Fall 28 Snow Day](https://www.nexusmods.com/stardewvalley/mods/486)
+### [Climates of Ferngill](https://www.nexusmods.com/stardewvalley/mods/604)
+Authors: Omegasis (Fall 28 Snow Day) / Sakorona (Climates of Ferngill)
+<details>
+<summary>Show details</summary>
+
+**Fall 28 Snow Day** makes the weather snowy on the last day of fall to explain the sudden blanket of snow on Winter 1; **Climates of Ferngill** includes the same feature amongst many other weather-related changes. Diverse Stardew Valley will automatically enable rain outfits if either of these mods are enabled and it is snowing in fall. 
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
+### [Fall 28 Snow Day](https://www.nexusmods.com/stardewvalley/mods/8146)
+Authors: Amaranthacyan
+<details>
+<summary>Show details</summary>
+
+**Platonic Partners and Friendships** allows the player to set their relationship with Pelican Town’s bachelors and bachelorettes as being non-romantic, editing the selected vanilla 10-heart events to be platonic in nature and enabling the player to enter into a platonic life-partner relationship instead of a romantic marriage, among other things. 
+
+Compatibility with Platonic Partners and Friendships is built into Diverse Stardew Valley and doesn’t require a separate patch; to enable this feature, edit the **“PlatonicNPCs”** config option in the Diverse Stardew Valley configuration file and add the names of any marriage candidates you would like to be platonic. For example:
+
+**PlatonicNPCs: Abigail, Alex, Leah, Sam, Shane**
 
 [Back to top](#table-of-contents)
 
