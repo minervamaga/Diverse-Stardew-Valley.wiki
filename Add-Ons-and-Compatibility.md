@@ -102,7 +102,7 @@ If you are also using the main Diverse Stardew Valley mod, any characters you wo
 <details>
 <summary>Show details</summary>
 
-The wedding outfits add-on pack adds a number of alternate wedding outfits for your spouse-to-be. In the config.json, select the character variants that match your DSV config.json options, and then select which wedding style you prefer. If you don’t want the wedding outfits add-on to affect a character, set that character to “off”.
+The wedding outfits add-on pack adds a number of alternate wedding outfits for your spouse-to-be. In the config.json, select the character variants that match your DSV config.json options, and then select which wedding style you prefer. If you don’t want the wedding outfits add-on to affect a character, set that character to **“off”**.
 
 **Option 0** is the default wedding style included in Diverse Stardew Valley, created by DesertDove. If you like this style, you don’t need to use the Wedding Add-Ons pack for that character and should set them to **“off”**.
 
@@ -113,10 +113,10 @@ The wedding outfits add-on pack adds a number of alternate wedding outfits for y
 **Option 3** is the wedding outfits from [Visual Crossing Sprite Overhaul](https://www.nexusmods.com/stardewvalley/mods/1942?) by Ksync, adapted to DSV’s vanilla-style character sprites.
 
 **Options 4 and 5** are assorted single outfits for certain characters - **if you select 4 or 5 for a character that does not have an option 4 or 5, the mod will show the default wedding outfit from DSV.**
-Option 4 for Emily is from [Emily Edit](https://www.nexusmods.com/stardewvalley/mods/4876) by daftpatience.
-Option 4 for Haley is by notsnufffie.
-Option 4 for Vanilla and Native Leah is by Tanpoponoko.
-Option 4 for Butch Leah is from [Lumberjack Leah](https://www.nexusmods.com/stardewvalley/mods/4075) by Rubyquester.
+- Option 4 for Emily is from [Emily Edit](https://www.nexusmods.com/stardewvalley/mods/4876) by daftpatience.
+- Option 4 for Haley is by notsnufffie.
+- Option 4 for Vanilla and Native Leah is by Tanpoponoko.
+- Option 4 for Butch Leah is from [Lumberjack Leah](https://www.nexusmods.com/stardewvalley/mods/4075) by Rubyquester.
 
 **Option 5** for Butch Leah is by Jo. 
 [**Note:** Butch Leah does not have an Option 2 or 3 choice due to the style being unfitting for Butch Leah.]
