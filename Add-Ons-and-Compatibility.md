@@ -118,7 +118,7 @@ Option 4 for Haley is by notsnufffie.
 Option 4 for Vanilla and Native Leah is by Tanpoponoko.
 Option 4 for Butch Leah is from [Lumberjack Leah](https://www.nexusmods.com/stardewvalley/mods/4075) by Rubyquester.
 
-Option 5 for Butch Leah is by Jo. 
+**Option 5** for Butch Leah is by Jo. 
 [**Note:** Butch Leah does not have an Option 2 or 3 choice due to the style being unfitting for Butch Leah.]
 
 **Option 6** is the default option for any character configured to be platonic in DSV’s compatibility with [Platonic Partners and Friendships](https://www.nexusmods.com/stardewvalley/mods/8146) by Amaranthacyan, made by Airyn for that mod’s commitment ceremony. It is included here as an option for people who would like a more casual or colourful wedding outfit.
