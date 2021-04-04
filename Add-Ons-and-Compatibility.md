@@ -97,6 +97,125 @@ If you are also using the main Diverse Stardew Valley mod, any characters you wo
 
 ***
 
+## Wedding Outfits
+
+<details>
+<summary>Show details</summary>
+
+The wedding outfits add-on pack adds a number of alternate wedding outfits for your spouse-to-be. In the config.json, select the character variants that match your DSV config.json options, and then select which wedding style you prefer. If you don’t want the wedding outfits add-on to affect a character, set that character to “off”.
+
+Option 0 is the default wedding style included in Diverse Stardew Valley, created by DesertDove. If you like this style, you don’t need to use the Wedding Add-Ons pack for that character and should set them to “off”.
+
+Option 1 is the vanilla wedding style created by Concerned Ape, seen in the vanilla game. Butch Leah’s vanilla option was edited by Airyn.
+
+Option 2 is the wedding outfits from [Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437) by Poltergeister, adapted to DSV’s vanilla-style character sprites.
+
+Option 3 is the wedding outfits from [Visual Crossing Sprite Overhaul](https://www.nexusmods.com/stardewvalley/mods/1942?) by Ksync, adapted to DSV’s vanilla-style character sprites.
+
+Options 4 and 5 are assorted single outfits for certain characters - if you select 4 or 5 for a character that does not have an option 4 or 5, the mod will show the default wedding outfit from DSV.
+Option 4 for Emily is from [Emily Edit](https://www.nexusmods.com/stardewvalley/mods/4876) by daftpatience.
+Option 4 for Haley is by notsnufffie.
+Option 4 for Vanilla and Native Leah is by Tanpoponoko.
+Option 4 for Butch Leah is from [Lumberjack Leah](https://www.nexusmods.com/stardewvalley/mods/4075) by Rubyquester.
+
+Option 5 for Butch Leah is by Jo. 
+[Note: Butch Leah does not have an Option 2 or 3 choice due to the style being unfitting for Butch Leah.]
+
+Option 6 is the default option for any character configured to be platonic in DSV’s compatibility with [Platonic Partners and Friendships](https://www.nexusmods.com/stardewvalley/mods/8146) by Amaranthacyan, made by Airyn for that mod’s commitment ceremony. It is included here as an option for people who would like a more casual or colourful wedding outfit.
+
+<details>
+<summary>List of Config Options</summary>
+
+AbigailVariant: vanillastraightsize, vanillaplussize, moddedstraightsize, moddedplussize, off
+
+AbigailStyle: 1, 2, 3, 4, 5, 6
+
+
+AlexVariant: vanilla, latine, samoan, off
+
+AlexStyle: 1, 2, 3, 4, 5, 6
+
+
+ElliottVariant: vanilla, modded, off
+
+ElliottStyle: 1, 2, 3, 4, 5, 6
+
+
+EmilyVariant: vanilla, black, romani, off
+
+EmilyStyle: 1, 2, 3, 4, 5, 6
+
+
+HaleyVariant: vanilla, black, romani, off
+
+HaleyStyle: 1, 2, 3, 4, 5, 6
+
+
+HarveyVariant: vanilla, moddednonsikh, moddedsikh, off
+
+HarveyStyle: 1, 2, 3, 4, 5, 6
+
+HarveyCharacterMustache: mustache, nomustache
+
+
+LeahVariant: vanilla, native, butch, off
+
+LeahStyle: 1, 2, 3, 4, 5, 6
+
+
+
+MaruVariant: vanilla, moddedlavender, moddednotsnufffie, off
+
+MaruStyle: 1, 2, 3, 4, 5, 6
+
+MaruCharacterGlasses: glasses, noglasses
+
+
+PennyVariant: vanilla, moddedairynnotsnufffielarge, moddedairynnotsnufffiesmall, mixed, off
+
+PennyStyle: 1, 2, 3, 4, 5, 6
+
+
+SamVariant: vanilla, moddedlighter, moddeddarker, off
+
+SamStyle: 1, 2, 3, 4, 5, 6
+
+SamEyes: default, alternate
+
+SamExtras: stubble, beard
+
+
+SebastianVariant: vanilla, moddedblack, moddedpurple, off
+
+SebastianStyle: 1, 2, 3, 4, 5, 6
+
+SebGlasses: glasses, noglasses
+
+
+ShaneVariant: vanilla, modded, off
+
+ShaneStyle: 1, 2, 3, 4, 5, 6
+
+</details>
+
+### Table of Options:
+
+<details>
+<summary>Abigail</summary>
+
+|   | 0 | 1 | 2 | 3 | 6 |
+|---|---|---|---|---|---|
+|moddedplussize|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_ModdedPlusSize_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_ModdedPlusSize_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_ModdedPlusSize_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_ModdedPlusSize_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_ModdedPlusSize_6.png)|
+|moddedstraightsize|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_ModdedStraightSize_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_ModdedStraightSize_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_ModdedStraightSize_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_ModdedStraightSize_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_ModdedStraightSize_6.png)|
+|vanillaplussize|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_VanillaPlusSize_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_VanillaPlusSize_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_VanillaPlusSize_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_VanillaPlusSize_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_VanillaPlusSize_6.png)|
+|vanillastraightsize|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_VanillaStraightSize_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_VanillaStraightSize_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_VanillaStraightSize_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_VanillaStraightSize_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Abigail_VanillaStraightSize_6.png)|
+
+</details>
+
+[Back to top](#table-of-contents)
+
+</details>
+
 ## Abigail
 
 #### Lavender's Plus-Size Vanilla Abigail
