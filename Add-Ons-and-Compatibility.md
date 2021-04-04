@@ -233,10 +233,6 @@ Option 5 for Butch Leah is by Jo.
 
 </details>
 
-[Back to top](#table-of-contents)
-
-</details>
-
 <details>
 <summary>Emily</summary>
 
@@ -333,6 +329,10 @@ Option 5 for Butch Leah is by Jo.
 |---|---|---|---|---|---|
 |modded|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Modded_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Modded_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Modded_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Modded_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Modded_6.png)|
 |vanilla|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Vanilla_0.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Vanilla_1.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Vanilla_2.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Vanilla_3.png)|![](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Wedding/Shane_Vanilla_6.png)|
+
+</details>
+
+[Back to top](#table-of-contents)
 
 </details>
 
