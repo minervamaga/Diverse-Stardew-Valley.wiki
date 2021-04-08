@@ -69,7 +69,6 @@ Diverse Stardew Valley offers additional content and compatibility with various 
   * [No More War - Kent as Journalist](#no-more-war-kent-as-journalist)
   * [Marnie Deserves Better](#marnie-deserves-better)
   * [Fall 28 Snow Day](#fall-28-snow-day)
-  * [Climates of Ferngill](#climates-of-ferngill)
   * [Platonic Partners and Friendships](#platonic-partners-and-friendships)
   * [Ridgeside Village](#ridgeside-village)
 * [**Downloadable Compatibility Patches**](#downloadable-compatibility-patches)
@@ -1052,12 +1051,11 @@ Author: IllogicalMoodSwing
 ***
 
 ### [Fall 28 Snow Day](https://www.nexusmods.com/stardewvalley/mods/486)
-### [Climates of Ferngill](https://www.nexusmods.com/stardewvalley/mods/604)
-Authors: Omegasis (Fall 28 Snow Day) / Sakorona (Climates of Ferngill)
+Authors: Omegasis (Fall 28 Snow Day)
 <details>
 <summary>Show details</summary>
 
-**Fall 28 Snow Day** makes the weather snowy on the last day of fall to explain the sudden blanket of snow on Winter 1; **Climates of Ferngill** includes the same feature amongst many other weather-related changes. Diverse Stardew Valley will automatically enable rain outfits if either of these mods are enabled and it is snowing in fall. 
+**Fall 28 Snow Day** makes the weather snowy on the last day of fall to explain the sudden blanket of snow on Winter 1. Diverse Stardew Valley will automatically enable rain outfits if Fall 28 Snow Day is enabled and it is snowing in fall. 
 
 [Back to top](#table-of-contents)
 
