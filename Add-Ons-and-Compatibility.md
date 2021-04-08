@@ -83,7 +83,9 @@ Diverse Stardew Valley offers additional content and compatibility with various 
 
 </details>
 
-## Wedding Outfits
+***
+
+### Wedding Outfits
 
 <details>
 <summary>Show details</summary>
@@ -329,21 +331,17 @@ The wedding outfits add-on pack adds a number of alternate wedding outfits for y
 
 # Add-On Packs
 
-Welcome to Diverse Stardew Valley! This readme is a visual guide to all of the add-on character packs available. Some of these packs are alternate character variants from previous versions of Diverse Stardew Valley, while others are mods by other creators whose designs have been made compatible with DSV's seasonal outfits. Each one is set up to **overwrite a specific variant; please check the add-on description here for which variant it will replace**.
+Welcome to Diverse Stardew Valley! This readme is a visual guide to all of the add-on character packs available. Some of these packs are alternate character variants from previous versions of Diverse Stardew Valley, while others are mods by other creators whose designs have been made compatible with DSV's seasonal outfits. Each one is set up to **overwrite a specific variant; please check the add-on description here for which variant it will replace**. Some characters may also have extra instructions about DSV's additional config options, so please check if this is applicable.
 
-**INSTALLATION INSTRUCTIONS:
-1. Download an add-on character pack you like the look of. Take note of the _overwrite variant_.
+**INSTALLATION INSTRUCTIONS:**
+1. Download an add-on character pack you like the look of. Take note of the **overwrite variant**.
 2. Unzip the file. Inside, there will be a folder labelled "[CP] Diverse Stardew Valley"; take this folder and drop it into your Mods folder. Please see the [SMAPI beginner guide](https://www.stardewvalleywiki.com/Modding:Player_Guide/Getting_Started) if you are unsure what a Mods folder is or where it is located.
 3. Allow the add-on pack to overwrite the files inside the main Diverse Stardew Valley folder. If you are not asked to overwrite any files, you have likely installed the add-on character pack in the wrong location or have moved your DSV folder into a sub-folder inside Mods.
-4. Edit the DSV config.json, either manually or through [Generic Mod Config Menu](https://www.nexusmods.com/stardewvalley/mods/5098), so that the _character variant_ is the same as the _overwrite variant_. For example, the overwrite variant for Alkanthe's Modded Green Hair Caroline is Caroline's *modded** variant, so CarolineVariant must be set to "modded" in DSV's config in order for the add-on character pack to be visible.
-5. Play and enjoy! If you need any help, please ask in the comments of DSV's ModDrop page.
+4. Edit the DSV config.json, either manually or through [Generic Mod Config Menu](https://www.nexusmods.com/stardewvalley/mods/5098), so that the **character variant** is the same as the **overwrite variant**. For example, the overwrite variant for Alkanthe's Modded Green Hair Caroline is Caroline's *modded** variant, so CarolineVariant must be set to "modded" in DSV's config in order for the add-on character pack to be visible.
+5. Play and enjoy! If you need any help, please feel free to ask in the comments of DSV's ModDrop page or on our Discord server.
 
 <details>
 <summary>Show add-on details</summary>
-
-***
-
-
 
 ***
 
@@ -361,7 +359,8 @@ Note: This add-on has less outfits than the main mod by design.
 
 ![image of Lavender's Abigail portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/Lavs_Abigail_portrait.png) ![image of Lavender's Abigail sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/Lavs_Abigail_sprite.png)
 
-The **overwrite variant** for Lavender's Plus-Size Vanilla Abigail is Abigail's **vanillaplussize** variant. [Download the add-on pack here!](https://www.dropbox.com/sh/2209stwe3thi6r0/AAD0WB8h8YUlJpu8wK-nQUaca?dl=0)
+The **overwrite variant** for Lavender's Plus-Size Vanilla Abigail is Abigail's **"VanillaPlusSize"** variant. 
+[Download the add-on pack here!](https://www.dropbox.com/sh/2209stwe3thi6r0/AAD0WB8h8YUlJpu8wK-nQUaca?dl=0)
 
 [Back to top](#table-of-contents)
 
@@ -381,6 +380,9 @@ An alternate hair colour for modded Caroline, which gives her green hair like va
 
 ![image of Alkanthe's Caroline portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltHairCaroline_moddedgreen_portrait.png) ![image of Alkanthe's Caroline sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltHairCaroline_moddedgreen_sprite.png)
 
+The **overwrite variant** for Alkanthe's Modded Green Hair Caroline is Caroline's **"Modded"** variant. 
+[Download the add-on pack here!](https://www.dropbox.com/sh/mfp56nzojbdti15/AABdmctkSmYSaKHHKSYjGyDCa?dl=0)
+
 [Back to top](#table-of-contents)
 
 </details>
@@ -394,6 +396,9 @@ An alternate hair colour for modded Caroline, which gives her green hair like va
 An alternate hair colour for vanilla Caroline, which gives her brown hair to match with Abigail’s stated natural hair colour.
 
 ![image of Airyn's Caroline portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltHairCaroline_vanillabrown_portrait.png) ![image of Airyn's Caroline sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltHairCaroline_vanillabrown_sprite.png)
+
+The **overwrite variant** for Airyn's Vanilla Brown Hair Caroline is Caroline's **"Vanilla"** variant. 
+[Download the add-on pack here!](https://www.dropbox.com/sh/8w37w6r4kve6oe8/AABEsFUBBVqfBo54gq31GToTa?dl=0)
 
 [Back to top](#table-of-contents)
 
@@ -413,6 +418,9 @@ A front-facing version of vanilla Elliott from Eemiestardew’s [Front View Elli
 
 ![image of Eemie's Elliott portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/EemieElliott_portrait.png) ![image of Eemie's Elliott sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/EemieElliott_sprite.png)
 
+The **overwrite variant** for Eemie's Front-facing Vanilla Elliott is Elliott's **"Vanilla"** variant. 
+[Download the add-on pack here!](https://www.dropbox.com/sh/3eako5udbm2bjrv/AADkIwmpMrLX_rBCz7EBfguUa?dl=0)
+
 [Back to top](#table-of-contents)
 
 </details>
@@ -427,6 +435,9 @@ A front-facing version of vanilla Elliott from Sabreene’s [New Handsome Elliot
 
 ![image of Sabreene's Elliott portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/SabreeneElliott_portrait.png) ![image of Sabreene's Elliott sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/SabreeneElliott_sprite.png)
 
+The **overwrite variant** for Sabreene's Front-facing Vanilla Elliott is Elliott's **"Vanilla"** variant. 
+[Download the add-on pack here!](https://www.dropbox.com/sh/5vuhqfjv5i0utgd/AABxwreNvTFF7Qz_jbMnI5U6a?dl=0)
+
 [Back to top](#table-of-contents)
 
 </details>
@@ -440,6 +451,9 @@ A front-facing version of vanilla Elliott from Sabreene’s [New Handsome Elliot
 A front-facing version of vanilla Elliott from Lumendelumine’s [Too Many Elliott Portraits](https://www.nexusmods.com/stardewvalley/mods/3488). Sprites are the same as standard vanilla Elliott.
 
 ![image of Lumen's Elliott portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/LumenElliott_portrait.png) ![image of Lumen's Elliott sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/SabreeneElliott_sprite.png)
+
+The **overwrite variant** for Lumen's Front-facing Vanilla Elliott is Elliott's **"Vanilla"** variant. 
+[Download the add-on pack here!](https://www.dropbox.com/sh/01876122f81kuym/AACQfPvlKWoqeOUJuFhjOaU9a?dl=0)
 
 [Back to top](#table-of-contents)
 
@@ -459,6 +473,9 @@ An alternate artstyle variant for Samoan Evelyn. This variant was originally par
 
 ![image of Juelsy's Evelyn portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/JuelsyEvelyn_portrait.png) ![image of Juelsy's Evelyn sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/JuelsyEvelyn_sprite.png)
 
+The **overwrite variant** for Juelsy's Samoan Evelyn is Evelyn's **"Samoan"** variant. 
+[Download the add-on pack here!](https://www.dropbox.com/sh/8uyzyzcthe3ei6o/AADp1hIYcNsyEa4JzisTTGvoa?dl=0)
+
 [Back to top](#table-of-contents)
 
 </details>
@@ -476,6 +493,10 @@ An alternate artstyle variant for Samoan Evelyn. This variant was originally par
 An alternate artstyle variant for Samoan George. This variant was originally part of the main mod prior to DSV 2.0.
 
 ![image of Juelsy's George portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/JuelsyGeorge_portrait.png) ![image of Juelsy's George sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/JuelsyGeorge_sprite.png)
+
+The **overwrite variant** for Juelsy's Samoan George is George's **"Samoan"** variant. 
+This add-on pack is incompatible with DSV's beard options for George, so the *GeorgeBeard* option must be set to **"off"**. 
+[Download the add-on pack here!](https://www.dropbox.com/sh/1xrti5235t2povb/AADThJgRIrJZAgHWAcLlH2Iva?dl=0)
 
 [Back to top](#table-of-contents)
 
@@ -495,11 +516,14 @@ An alternate version of modded non-Sikh Harvey where he has a pointed beard inst
 
 ![image of Alt NonSikh Harvey portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/NonSikhHarvey_portrait.png) ![image of Alt NonSikh Harvey sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/NonSikhHarvey_sprite.png)
 
+The **overwrite variant** for notsnufffie and Acerbicon's Alternate Non-Sikh Harvey is Harvey's **"ModdedNonSikh"** variant. 
+[Download the add-on pack here!](https://www.dropbox.com/sh/8uyzyzcthe3ei6o/AADp1hIYcNsyEa4JzisTTGvoa?dl=0)
+
 [Back to top](#table-of-contents)
 
 </details>
 
-#### Medinaquirin and Pinzol's Harvey
+#### Medinaquirin and Pinzol's No Moustache Harvey
 <details>
 <summary>Show details</summary>
 
@@ -510,6 +534,11 @@ An alternate version of vanilla Harvey without a moustache, either with or witho
 | With glasses | Without glasses |
 ---------------|-----------------|
 | ![image of Alt Vanilla Harvey portrait with glasses](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_portrait_glasses.png) ![image of Alt Vanilla Harvey sprite with glasses](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_sprite_glasses.png)| ![image of Alt Vanilla Harvey portrait without glasses](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_portrait_noglasses.png) ![image of Alt Vanilla Harvey sprite without glasses](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltVanillaHarvey_sprite_noglasses.png) |
+
+The **overwrite variant** for Medinaquirin and Pinzol's No Moustache Harvey is Harvey's **"Vanilla"** variant. 
+Both the glasses and no glasses versions are incompatible with DSV's moustache sprite option for Harvey, so the **HarveyCharacterMustache** option should be set to **"off"**. 
+[Download the "with glasses" add-on pack here!](https://www.dropbox.com/sh/qc8ie87xmoe5ppx/AABh3MxyRww5MfRKGlTC5h85a?dl=0)
+[Download the "without glasses" add-on pack here!](https://www.dropbox.com/sh/fvwi4guzo8a3ku1/AAD0uytNYk-enH3QSziNRlqQa?dl=0)
 
 [Back to top](#table-of-contents)
 
@@ -529,6 +558,9 @@ An alternate artstyle for modded Jas. This variant was originally part of the ma
 
 ![image of SarahSyna's Jas portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/SarahSynaJas_portrait.png) ![image of SarahSyna's Jas sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/SarahSynaJas_sprite.png)
 
+The **overwrite variant** for SarahSyna's Jas is Jas's **"Modded"** variant. 
+[Download the add-on pack here!](https://www.dropbox.com/sh/9weewevxv1gq79g/AAD4yy99QCRVOf-_V5q-x532a?dl=0)
+
 [Back to top](#table-of-contents)
 
 </details>
@@ -546,6 +578,9 @@ An alternate artstyle for modded Jas. This variant was originally part of the ma
 An alternate variant of DSV’s modded Jodi with lighter skin and a smaller nose. This variant was part of the main mod prior to DSV 2.0. 
 
 ![image of HopefulFox's Jodi portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/LighterJodi_portrait.png) ![image of HopefulFox's Jodi sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/LighterJodi_sprite.png)
+
+The **overwrite variant** for HopefulFox's Jodi is Jodi's **"Modded"** variant. 
+[Download the add-on pack here!](https://www.dropbox.com/sh/9weewevxv1gq79g/AAD4yy99QCRVOf-_V5q-x532a?dl=0)
 
 [Back to top](#table-of-contents)
 
@@ -565,6 +600,8 @@ A butch variant of notsnufffie’s Native American Leah, which uses the same out
 
 ![image of Jo's Leah portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ButchNativeLeah_portrait.png) ![image of Jo's Leah sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ButchNativeLeah_sprite.png)
 
+The **overwrite variant** for Jo's Butch Native Leah is Leah's **"Butch"** variant. [Download the add-on pack here!](https://www.dropbox.com/sh/y2buvtw2xm93cb1/AADR9-Kjq1Ejm-M05Ayu6tosa?dl=0)
+
 [Back to top](#table-of-contents)
 
 </details>
@@ -582,6 +619,9 @@ A butch variant of notsnufffie’s Native American Leah, which uses the same out
 An alternate artstyle variant for Latina Marnie. This variant was part of the main mod prior to DSV 2.0. 
 
 ![image of SarahSyna's Marnie portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/SarahSynaMarnie_portrait.png) ![image of SarahSyna's Marnie sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/SarahSynaMarnie_sprite.png)
+
+The **overwrite variant** for SarahSyna's Latina Marnie is Marnie's **"Modded"** variant. 
+[Download the add-on pack here!](https://www.dropbox.com/sh/baj85009a1gxy4z/AAAbGbbn8SNQVGWEETsccP6va?dl=0)
 
 [Back to top](#table-of-contents)
 
@@ -601,6 +641,10 @@ An alternate variant of Lavender’s Biracial Maru with natural, undyed hair.
 
 ![image of Lav's Maru portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/LavMaru_portrait.png) ![image of Lav's Maru sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/LavMaru_sprite.png)
 
+The **overwrite variant** for Lavender's Maru with Natural Hair is Maru's **"ModdedLavender"** variant. 
+The add-on pack is incompatible with DSV's glasses sprite option for Maru, so **MaruCharacterGlasses** must be set to **"noglasses"**.
+[Download the add-on pack here!](https://www.dropbox.com/sh/6gu79b4r1oervir/AACdWRu4fV90EG3gZnbe-nSHa?dl=0)
+
 [Back to top](#table-of-contents)
 
 </details>
@@ -614,6 +658,10 @@ An alternate variant of Lavender’s Biracial Maru with natural, undyed hair.
 An alternate artstyle variant of vanilla Maru from Acerbicon’s [Ace’s Maru](https://www.nexusmods.com/stardewvalley/mods/981) with long hair and slightly older facial features.
 
 ![image of Ace's Maru portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AceMaru_portrait.png) ![image of Ace's Maru sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AceMaru_sprite.png)
+
+The **overwrite variant** for Acerbicon's Maru with Natural Hair is Maru's **"ModdedNotsnufffie"** variant. 
+The add-on pack is incompatible with DSV's glasses sprite option for Maru, so **MaruCharacterGlasses** must be set to **"noglasses"**.
+[Download the add-on pack here!](https://www.dropbox.com/sh/jx25wxrebu1bcfq/AACnxbFoPJsm04-YNuMZJpUWa?dl=0)
 
 [Back to top](#table-of-contents)
 
@@ -630,6 +678,9 @@ An alternate artstyle variant of vanilla Maru from Rubyquester’s [Maru with Tw
 | With glasses | Without glasses |
 |--------------|-----------------|
 |![image of Rubyquester's Maru portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/RubyquesterMaru_portrait.png) ![image of Rubyquesters's Maru sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/RubyquesterMaru_sprite_glasses.png) | ![image of Rubyquester's Maru portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/RubyquesterMaru_portrait.png) ![image of Rubyquester's Maru sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/RubyquesterMaru_sprite_noglasses.png) |
+
+The **overwrite variant** for Rubyquester's Maru with Twists is Maru's **"ModdedNotsnufffie"** variant.
+[Download the add-on pack here!](https://www.dropbox.com/sh/oh9tfib07hychh6/AAAOvBYfxya3bCl-m3HQmLoXa?dl=0)
 
 [Back to top](#table-of-contents)
 
@@ -649,6 +700,9 @@ A younger version of vanilla Pam with long hair, originally from Sivolobwho’s 
 
 ![image of Siv's Pam portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/YoungPam_portrait.png) ![image of Siv's Pam sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/YoungPam_sprite.png)
 
+The **overwrite variant** for Siv's Younger Pam is Pam's **"Vanilla"** variant.
+[Download the add-on pack here!](https://www.dropbox.com/sh/u601ikc0ecl3ocs/AABc3r9z7537dYBB7Z9NAaW0a?dl=0)
+
 [Back to top](#table-of-contents)
 
 </details>
@@ -657,7 +711,7 @@ A younger version of vanilla Pam with long hair, originally from Sivolobwho’s 
 
 ## Penny
 
-#### bitty-bee's Brunette Penny
+#### Bitty-bee's Brunette Penny
 <details>
 <summary>Show details</summary>
 
@@ -667,6 +721,9 @@ An alternate version of vanilla Penny with long, loose brown hair.
 
 ![image of Brunette Penny portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/BrunettePenny_portrait.png) ![image of Brunette Penny sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/BrunettePenny_sprite.png)
 
+The **overwrite variant** for Bitty-bee's Brunette Penny is Penny's **"Vanilla"** variant.
+[Download the add-on pack here!](https://www.dropbox.com/sh/qwezpz83iuiav35/AABqIo5Z4nan4PjO5nzWWAzBa?dl=0)
+
 [Back to top](#table-of-contents)
 
 </details>
@@ -675,7 +732,7 @@ An alternate version of vanilla Penny with long, loose brown hair.
 
 ## Sam
 
-#### Ches's Vanilla Sam
+#### Ches's Sam
 <details>
 <summary>Show details</summary>
 
@@ -693,6 +750,9 @@ An alternate variant of vanilla Sam with shorter hair. Sam has options for weari
 |      **With binder**      |      **Without binder**          |
 | ![image of Ches's Sam binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_binder.png) ![image of Ches's Sam binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_nobinder.png) | ![image of Ches's Sam no binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_portrait_nobinder.png) ![image of Ches's Sam no binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/ChesSam_sprite_binder.png) |
 
+The **overwrite variant** for Ches's Sam is Sam's **"Vanilla"** variant.
+[Download the add-on pack here!](https://www.dropbox.com/sh/pkgzyirx7horkjc/AAABa4alYh5Jv4q70zAM0cSza?dl=0)
+
 </details>
 
 #### Airyn's Punk Sam
@@ -708,6 +768,10 @@ An alternate variant of Sam with a pink mohawk and piercings, with a design insp
 | With binder   |  Without binder  |
 | :-----------: | :--------------: |
 | ![image of Punk Sam binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/BadassSam_portrait_binder.png) ![image of Punk Sam binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/BadassSam_sprite_nobinder.png) | ![image of Punk Sam no binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/BadassSam_portrait_nobinder.png) ![image of Punk Sam no binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/BadassSam_sprite_binder.png) |
+
+The **overwrite variant** for Airyn's Punk Sam is Sam's **"ModdedLighter"** variant.
+The add-on pack is incompatible with DSV's piercings option for Sam, so **SamExtras** should not contain "piercings".
+[Download the add-on pack here!](https://www.dropbox.com/sh/k656twh37r5mffa/AADG1It23siilRjavWlcg9ZMa?dl=0)
 
 </details>
 
@@ -725,9 +789,13 @@ An alternate variant of modded Sam with softer features, an undercut, and pierci
 | :-----------: | :--------------: |
 | ![image of Alt Sam Light binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_light_binder_portrait.png) ![image of Alt Sam Light binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_light_binder.png) | ![image of Alt Sam Light no binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_light_nobinder_portrait.png) ![image of Alt Sam Light no binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_light_nobinder.png) |
 
+The **overwrite variant** for Oenimo and Airyn's Modded Sam (Lighter) is Sam's **"ModdedLighter"** variant.
+The add-on pack is incompatible with DSV's beard, stubble, and piercings options for Sam, so **SamExtras** should be **left blank**.
+[Download the add-on pack here!](https://www.dropbox.com/sh/x4ygrd02cb6r8hn/AAB_64SfHqZtb3o21AT2P37Ia?dl=0)
+
 </details>
 
-#### Oenimo and Airyn's Modded Sam (Darker)
+#### Oenimo, HopefulFox, and Airyn's Modded Sam (Darker)
 <details>
 <summary>Show details</summary>
 
@@ -741,6 +809,10 @@ An option is available for whether or not Sam wears a binder. This variant was p
 | With binder   |  Without binder  |
 | :-----------: | :--------------: |
 | ![image of Alt Sam Dark binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_dark_binder_portrait.png) ![image of Alt Sam Dark binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_dark_binder.png) | ![image of Alt Sam Dark no binder portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_dark_nobinder_portrait.png) ![image of Alt Sam Dark no binder sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AltModSam_dark_nobinder.png) |
+
+The **overwrite variant** for Oenimo, HopefulFox, and Airyn's Modded Sam (Darker) is Sam's **"ModdedDarker"** variant.
+The add-on pack is incompatible with DSV's beard, stubble, and piercings options for Sam, so **SamExtras** should be **left blank**.
+[Download the add-on pack here!](https://www.dropbox.com/sh/h5riivu2ctylaa7/AACylmv4gCeka0hzpdk8HTZ4a?dl=0)
 
 [Back to top](#table-of-contents)
 
@@ -760,6 +832,9 @@ An front-facing version of vanilla Sandy from Poltergeister’s [Slightly Edited
 
 ![image of Poltergeister's Sandy portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zSandy_portrait_front.png) ![image of Poltergeister's Sandy sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zSandy_sprite_front.png)
 
+The **overwrite variant** for Poltergeister's Front-facing Vanilla Sandy is Sandy's **"Vanilla"** variant.
+[Download the add-on pack here!](https://www.dropbox.com/sh/am99ubi8sia2w58/AAAiTCo9rcvCfncn6XteJ82Ja?dl=0)
+
 [Back to top](#table-of-contents)
 
 </details>
@@ -777,6 +852,9 @@ An front-facing version of vanilla Sandy from Poltergeister’s [Slightly Edited
 An alternate artstyle variant for Latino Shane. This variant was part of the main mod prior to DSV 2.0.
 
 ![image of SarahSyna's Shane portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zShane_portrait_sarahsyna.png) ![image of SarahSyna's Shane sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zShane_sprite_sarahsyna.png)
+
+The **overwrite variant** for SarahSyna's Latino Shane is Shane's **"Modded"** variant.
+[Download the add-on pack here!](https://www.dropbox.com/sh/0zy1jwo0ql644z6/AAD7k2RxUhjorAxlfs3ofghja?dl=0)
 
 [Back to top](#table-of-contents)
 
@@ -796,6 +874,9 @@ An alternate variant of able-bodied Tongan Willy with long hair.
 
 ![image of Long-hair Abled Willy portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zwilly_portrait_tonganlong.png) ![image of Long-hair Abled Willy sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zwilly_sprite_tonganlong.png)
 
+The **overwrite variant** for Airyn's Long-haired Tongan Willy (Abled) is Willy's **"Tongan"** variant.
+[Download the add-on pack here!](https://www.dropbox.com/sh/tk68687u4yomhom/AAAR6s7AY9tVXHJChhYbt7Bca?dl=0)
+
 </details>
 
 #### Airyn's Long-haired Tongan Willy (Disabled)
@@ -807,6 +888,9 @@ An alternate variant of able-bodied Tongan Willy with long hair.
 An alternate variant of disabled Tongan Willy with long hair.
 
 ![image of Long-hair Disabled Willy portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zwilly_portrait_tonganlongdisabled.png) ![image of Long-hair Disabled Willy sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zwilly_sprite_tonganlongdisabled.png)
+
+The **overwrite variant** for Airyn's Long-haired Tongan Willy (Disabled) is Willy's **"TonganDisabled"** variant.
+[Download the add-on pack here!](https://www.dropbox.com/sh/qrrmawybf5tg6ac/AABccXgPdJ3NTdpOGKxZEqFSa?dl=0)
 
 [Back to top](#table-of-contents)
 
