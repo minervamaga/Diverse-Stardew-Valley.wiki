@@ -1089,6 +1089,8 @@ For example:
 
 **PlatonicNPCs: Abigail, Alex, Leah, Sam, Shane**
 
+would limit Abigail, Alex, Leah, Sam, and Shane to platonic interactions with the player, but leave Elliott, Emily, Harvey, Haley, Penny, Maru, and Sebastian as potential romantic options.
+
 [Back to top](#table-of-contents)
 
 </details>
