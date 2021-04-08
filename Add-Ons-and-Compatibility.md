@@ -22,7 +22,7 @@ Diverse Stardew Valley offers additional content and compatibility with various 
   - Juelsy's Samoan George
 * [Harvey](#harvey)
   - notsnufffie and Acerbicon's Alternate Non-Sikh Harvey
-  - Medinaquirin and Pinzol's Harvey
+  - Medinaquirin and Pinzol's No Moustache Harvey
 * [Jas](#jas)
   - SarahSyna's Jas
 * [Jodi](#jodi)
@@ -40,10 +40,10 @@ Diverse Stardew Valley offers additional content and compatibility with various 
 * [Penny](#penny)
   - bitty-bee's Brunette Penny
 * [Sam](#sam)
-  - Ches's Vanilla Sam
+  - Ches's Sam
   - Airyn's Punk Sam
   - Oenimo and Airyn's Modded Sam (Lighter)
-  - Oenimo and Airyn's Modded Sam (Darker)
+  - Oenimo, HopefulFox, and Airyn's Modded Sam (Darker)
 * [Sandy](#sandy)
   - Poltergeister's Front-facing Vanilla Sandy
 * [Shane](#shane)
