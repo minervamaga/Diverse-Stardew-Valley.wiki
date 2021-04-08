@@ -1083,7 +1083,7 @@ Author: Amaranthacyan
 
 **Platonic Partners and Friendships** allows the player to set their relationship with Pelican Town’s bachelors and bachelorettes as being non-romantic, editing the selected vanilla 10-heart events to be platonic in nature and enabling the player to enter into a platonic life-partner relationship instead of a romantic marriage, among other things. 
 
-Compatibility with Platonic Partners and Friendships is built into Diverse Stardew Valley and doesn’t require a separate patch; to enable this feature, edit the “PlatonicNPCs” config option in the Diverse Stardew Valley configuration file to match your configuration options in PPAF by adding the names of any marriage candidates you have set as platonic. 
+Compatibility with Platonic Partners and Friendships is built into Diverse Stardew Valley and doesn’t require a separate patch; to enable this feature, edit the “PlatonicNPCs” config option in the Diverse Stardew Valley configuration file to match your configuration options in PPAF by adding the names of any marriage candidates you have set as platonic with commas separating each name. 
 
 For example: 
 
