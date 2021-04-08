@@ -71,6 +71,7 @@ Diverse Stardew Valley offers additional content and compatibility with various 
   * [Fall 28 Snow Day](#fall-28-snow-day)
   * [Climates of Ferngill](#climates-of-ferngill)
   * [Platonic Partners and Friendships](#platonic-partners-and-friendships)
+  * [Ridgeside Village](#ridgeside-village)
 * [**Downloadable Compatibility Patches**](#downloadable-compatibility-patches)
   * [Make Gunther Real](#make-gunther-real)
   * [Make Marlon Real](#make-marlon-real)
@@ -969,15 +970,24 @@ Authors: Omegasis (Fall 28 Snow Day) / Sakorona (Climates of Ferngill)
 ***
 
 ### [Platonic Partners and Friendships](https://www.nexusmods.com/stardewvalley/mods/8146)
-Authors: Amaranthacyan
+Authors: Rafseazz and the RSV Team
 <details>
 <summary>Show details</summary>
 
-**Platonic Partners and Friendships** allows the player to set their relationship with Pelican Town’s bachelors and bachelorettes as being non-romantic, editing the selected vanilla 10-heart events to be platonic in nature and enabling the player to enter into a platonic life-partner relationship instead of a romantic marriage, among other things. 
+**Ridgeside Village** adds a new location (the eponymous Ridgeside Village), 24 new NPCs, custom festivals, and much more. Two of these festivals are attended by Pelican Town's residents; Diverse Stardew Valley will automatically detect if Ridgeside Village is installed and give Stardew Valley's NPCs festival outfits to wear at Ridgeside Village's festivals. No configuration is needed. 
 
-Compatibility with Platonic Partners and Friendships is built into Diverse Stardew Valley and doesn’t require a separate patch; to enable this feature, edit the **“PlatonicNPCs”** config option in the Diverse Stardew Valley configuration file and add the names of any marriage candidates you would like to be platonic. For example:
+[Back to top](#table-of-contents)
 
-**PlatonicNPCs: Abigail, Alex, Leah, Sam, Shane**
+</details>
+
+***
+
+### [Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)
+Author: IllogicalMoodSwing
+<details>
+<summary>Show details</summary>
+
+**Marnie Deserves Better** expands on Marnie and Lewis’s relationship by giving the player the option to encourage the pair to take things public and adds several events regarding the result of this decision, with added custom sprites. Compatibility with Marnie Deserves Better is built into Diverse Stardew Valley and doesn’t require a separate patch; if Marnie Deserves Better is installed, DSV will automatically detect it and patch the new custom sprites to reflect Marnie and Lewis’s vanilla or modded variants and their seasonal outfits.
 
 [Back to top](#table-of-contents)
 
