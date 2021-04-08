@@ -361,8 +361,8 @@ Note: This add-on has less outfits than the main mod by design.
 
 ![image of Lavender's Abigail portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/Lavs_Abigail_portrait.png) ![image of Lavender's Abigail sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/Lavs_Abigail_sprite.png)
 
-The **overwrite variant** for Lavender's Plus-Size Vanilla Abigail is Abigail's **"VanillaPlusSize"** variant. 
-[Download the add-on pack here!](https://www.dropbox.com/sh/2209stwe3thi6r0/AAD0WB8h8YUlJpu8wK-nQUaca?dl=0)
+- The **overwrite variant** for Lavender's Plus-Size Vanilla Abigail is Abigail's **"VanillaPlusSize"** variant. 
+- [Download the add-on pack here!](https://www.dropbox.com/sh/2209stwe3thi6r0/AAD0WB8h8YUlJpu8wK-nQUaca?dl=0)
 
 [Back to top](#table-of-contents)
 
