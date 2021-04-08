@@ -1,10 +1,12 @@
 Diverse Stardew Valley offers additional content and compatibility with various mods. This page details the available options.
 
 # Table of Contents
+
+* [Wedding Outfits](#wedding-outfits)
+
 <details>
 <summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility#add-on-packs">Add-On Packs</a></summary>
 
-* [Wedding Outfits](#wedding-outfits)
 * [Abigail](#abigail)
   - Lavender's Plus-Size Vanilla Abigail
 * [Caroline](#caroline)
