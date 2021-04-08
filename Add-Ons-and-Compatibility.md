@@ -497,7 +497,7 @@ An alternate artstyle variant for Samoan George. This variant was originally par
 ![image of Juelsy's George portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/JuelsyGeorge_portrait.png) ![image of Juelsy's George sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/JuelsyGeorge_sprite.png)
 
 The **overwrite variant** for Juelsy's Samoan George is George's **"Samoan"** variant. 
-This add-on pack is incompatible with DSV's beard options for George, so the *GeorgeBeard* option must be set to **"off"**. 
+This add-on pack is incompatible with DSV's beard options for George, so the **GeorgeBeard** option must be set to **"off"**. 
 [Download the add-on pack here!](https://www.dropbox.com/sh/1xrti5235t2povb/AADThJgRIrJZAgHWAcLlH2Iva?dl=0)
 
 [Back to top](#table-of-contents)
