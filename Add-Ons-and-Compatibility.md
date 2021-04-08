@@ -1,5 +1,3 @@
-# 🛠 This page is under construction. 🛠
-
 Diverse Stardew Valley offers additional content and compatibility with various mods. This page details the available options.
 
 # Table of Contents
@@ -84,19 +82,6 @@ Diverse Stardew Valley offers additional content and compatibility with various 
   * [Ranch Expansion](#ranch-expansion) (Work-In-Progress)
 
 </details>
-
-# Add-On Packs
-
-Welcome to Diverse Stardew Valley! This readme is a visual guide to all of the add-on character packs available in the Optional Files section of DSV. Each of these add-on packs is stand-alone and can be used without the main Diverse Stardew Valley content pack; for information about character variants contained within the main mod, please see the main readme instead. 
-
-Each add-on contains its own content.json code file and outfits for each season and festival, while several also have configuration options available through the config.json. 
-
-If you are also using the main Diverse Stardew Valley mod, any characters you would like to use an add-on pack for must be set to “off” in the DSV configuration. Otherwise SMAPI will try to load files for both versions of the character and will cause errors.
-
-<details>
-<summary>Show add-on details</summary>
-
-***
 
 ## Wedding Outfits
 
@@ -342,6 +327,26 @@ The wedding outfits add-on pack adds a number of alternate wedding outfits for y
 
 ***
 
+# Add-On Packs
+
+Welcome to Diverse Stardew Valley! This readme is a visual guide to all of the add-on character packs available. Some of these packs are alternate character variants from previous versions of Diverse Stardew Valley, while others are mods by other creators whose designs have been made compatible with DSV's seasonal outfits. Each one is set up to **overwrite a specific variant; please check the add-on description here for which variant it will replace**.
+
+**INSTALLATION INSTRUCTIONS:
+1. Download an add-on character pack you like the look of. Take note of the _overwrite variant_.
+2. Unzip the file. Inside, there will be a folder labelled "[CP] Diverse Stardew Valley"; take this folder and drop it into your Mods folder. Please see the [SMAPI beginner guide](https://www.stardewvalleywiki.com/Modding:Player_Guide/Getting_Started) if you are unsure what a Mods folder is or where it is located.
+3. Allow the add-on pack to overwrite the files inside the main Diverse Stardew Valley folder. If you are not asked to overwrite any files, you have likely installed the add-on character pack in the wrong location or have moved your DSV folder into a sub-folder inside Mods.
+4. Edit the DSV config.json, either manually or through [Generic Mod Config Menu](https://www.nexusmods.com/stardewvalley/mods/5098), so that the _character variant_ is the same as the _overwrite variant_. For example, the overwrite variant for Alkanthe's Modded Green Hair Caroline is Caroline's *modded** variant, so CarolineVariant must be set to "modded" in DSV's config in order for the add-on character pack to be visible.
+5. Play and enjoy! If you need any help, please ask in the comments of DSV's ModDrop page.
+
+<details>
+<summary>Show add-on details</summary>
+
+***
+
+
+
+***
+
 ## Abigail
 
 #### Lavender's Plus-Size Vanilla Abigail
@@ -356,7 +361,7 @@ Note: This add-on has less outfits than the main mod by design.
 
 ![image of Lavender's Abigail portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/Lavs_Abigail_portrait.png) ![image of Lavender's Abigail sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/Lavs_Abigail_sprite.png)
 
-[Download here!](https://www.dropbox.com/sh/2209stwe3thi6r0/AAD0WB8h8YUlJpu8wK-nQUaca?dl=0)
+The **overwrite variant** for Lavender's Plus-Size Vanilla Abigail is Abigail's **vanillaplussize** variant. [Download the add-on pack here!](https://www.dropbox.com/sh/2209stwe3thi6r0/AAD0WB8h8YUlJpu8wK-nQUaca?dl=0)
 
 [Back to top](#table-of-contents)
 
