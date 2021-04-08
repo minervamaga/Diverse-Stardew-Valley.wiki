@@ -519,7 +519,7 @@ An alternate version of modded non-Sikh Harvey where he has a pointed beard inst
 ![image of Alt NonSikh Harvey portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/NonSikhHarvey_portrait.png) ![image of Alt NonSikh Harvey sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/NonSikhHarvey_sprite.png)
 
 The **overwrite variant** for notsnufffie and Acerbicon's Alternate Non-Sikh Harvey is Harvey's **"ModdedNonSikh"** variant. 
-[Download the add-on pack here!](https://www.dropbox.com/sh/8uyzyzcthe3ei6o/AADp1hIYcNsyEa4JzisTTGvoa?dl=0)
+[Download the add-on pack here!](https://www.dropbox.com/sh/mudxkml0lywrzgf/AACY-A5etu3kjduUDQSgpJjoa?dl=0)
 
 [Back to top](#table-of-contents)
 
@@ -582,7 +582,7 @@ An alternate variant of DSV’s modded Jodi with lighter skin and a smaller nose
 ![image of HopefulFox's Jodi portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/LighterJodi_portrait.png) ![image of HopefulFox's Jodi sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/LighterJodi_sprite.png)
 
 The **overwrite variant** for HopefulFox's Jodi is Jodi's **"Modded"** variant. 
-[Download the add-on pack here!](https://www.dropbox.com/sh/9weewevxv1gq79g/AAD4yy99QCRVOf-_V5q-x532a?dl=0)
+[Download the add-on pack here!](https://www.dropbox.com/sh/6kt4am8r4lbg70y/AABhHZBhlhxOEPfy8QHOnWrJa?dl=0)
 
 [Back to top](#table-of-contents)
 
@@ -675,7 +675,7 @@ The add-on pack is incompatible with DSV's glasses sprite option for Maru, so **
 
 **Artist: Rubyquester**
 
-An alternate artstyle variant of vanilla Maru from Rubyquester’s [Maru with Twists](https://www.nexusmods.com/stardewvalley/mods/4044) with an ombre twist hairstyle. An option is available for whether or not her glasses are visible in her character sprites.
+An alternate artstyle variant of vanilla Maru from Rubyquester’s [Maru with Twists](https://www.nexusmods.com/stardewvalley/mods/4044) with an ombre twist hairstyle and freckles. An option is available for whether or not her glasses are visible in her character sprites.
 
 | With glasses | Without glasses |
 |--------------|-----------------|
