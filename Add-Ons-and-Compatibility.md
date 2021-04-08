@@ -969,7 +969,7 @@ Authors: Omegasis (Fall 28 Snow Day) / Sakorona (Climates of Ferngill)
 
 ***
 
-### [Platonic Partners and Friendships](https://www.nexusmods.com/stardewvalley/mods/8146)
+### [Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286) 
 Authors: Rafseazz and the RSV Team
 <details>
 <summary>Show details</summary>
@@ -982,12 +982,18 @@ Authors: Rafseazz and the RSV Team
 
 ***
 
-### [Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)
-Author: IllogicalMoodSwing
+### [Platonic Partners and Friendships](https://www.nexusmods.com/stardewvalley/mods/8146)
+Author: Amaranthacyan
 <details>
 <summary>Show details</summary>
 
-**Marnie Deserves Better** expands on Marnie and Lewis’s relationship by giving the player the option to encourage the pair to take things public and adds several events regarding the result of this decision, with added custom sprites. Compatibility with Marnie Deserves Better is built into Diverse Stardew Valley and doesn’t require a separate patch; if Marnie Deserves Better is installed, DSV will automatically detect it and patch the new custom sprites to reflect Marnie and Lewis’s vanilla or modded variants and their seasonal outfits.
+**Platonic Partners and Friendships** allows the player to set their relationship with Pelican Town’s bachelors and bachelorettes as being non-romantic, editing the selected vanilla 10-heart events to be platonic in nature and enabling the player to enter into a platonic life-partner relationship instead of a romantic marriage, among other things. 
+
+Compatibility with Platonic Partners and Friendships is built into Diverse Stardew Valley and doesn’t require a separate patch; to enable this feature, edit the “PlatonicNPCs” config option in the Diverse Stardew Valley configuration file and add the names of any marriage candidates you would like to be platonic. 
+
+For example: 
+
+**PlatonicNPCs: Abigail, Alex, Leah, Sam, Shane**
 
 [Back to top](#table-of-contents)
 
