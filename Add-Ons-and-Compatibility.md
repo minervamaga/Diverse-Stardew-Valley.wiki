@@ -342,6 +342,8 @@ Welcome to Diverse Stardew Valley! This readme is a visual guide to all of the a
 4. Edit the DSV config.json, either manually or through [Generic Mod Config Menu](https://www.nexusmods.com/stardewvalley/mods/5098), so that the **character variant** is the same as the **overwrite variant**. For example, the overwrite variant for Alkanthe's Modded Green Hair Caroline is Caroline's **modded** variant, so CarolineVariant must be set to **"modded"** in DSV's config in order for the add-on character pack to be visible.
 5. Play and enjoy! If you need any help, please feel free to ask in the comments of DSV's ModDrop page or on our Discord server.
 
+[**Note:** Add-on character packs are up-to-date with DSV 2.4.0 but main mod variant updates will take priority over add-on character packs and so add-on packs may not stay up-to-date. They will be updated as time permits.]
+
 <details>
 <summary>Show add-on details</summary>
 
