@@ -333,7 +333,7 @@ The wedding outfits add-on pack adds a number of alternate wedding outfits for y
 
 # Add-On Packs
 
-Welcome to Diverse Stardew Valley! This readme is a visual guide to all of the add-on character packs available. Some of these packs are alternate character variants from previous versions of Diverse Stardew Valley, while others are mods by other creators whose designs have been made compatible with DSV's seasonal outfits. Each one is set up to **overwrite a specific variant; please check the add-on description here for which variant it will replace**. Some characters may also have extra instructions about DSV's additional config options, so please check if this is applicable.
+Welcome to Diverse Stardew Valley! This readme is a visual guide to all of the add-on character packs available. Some of these packs are alternate character variants from previous versions of Diverse Stardew Valley, while others are mods by other creators whose designs have been made compatible with DSV's seasonal outfits. Add-on character packs **require Diverse Stardew Valley** as each one has been set up to **overwrite a specific variant; please check the add-on description here for which variant it will replace**. Some characters may also have extra instructions about DSV's additional config options, so please check if this is applicable.
 
 **INSTALLATION INSTRUCTIONS:**
 1. Download an add-on character pack you like the look of. Take note of the **overwrite variant**.
