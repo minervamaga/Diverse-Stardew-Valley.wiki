@@ -21,4 +21,4 @@ To uninstall the mod, simply move it out of the Mods folder in your game files.
 
 ## Suggestions and Joining the Team
 
-Anyone is welcome to join our [discord server](https://discord.gg/N9FqKZg)!  Please introduce yourself, I promise we don't bite.  For anyone who just wants to leave a suggestion, you can submit it via the [issues](https://github.com/minervamaga/SVO-for-DSV/issues) page.
+Anyone is welcome to join our [discord server](https://discordapp.com/invite/gYBJ9sc)!  Please introduce yourself, I promise we don't bite.  For anyone who just wants to leave a suggestion, you can submit it via the [issues](https://github.com/minervamaga/SVO-for-DSV/issues) page.
