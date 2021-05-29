@@ -923,7 +923,7 @@ Authors: FlashShifter & Poltergeister
 <details>
 <summary>Show details</summary>
 
-**Stardew Valley Expanded** makes changes to four characters: Sandy, Marlon, Morris, and Gunther. These changes conflict with or disrupt Diverse Stardew Valley's changes to these characters. SVE has a configuration option to disable SVE's portraits for Sandy if you would rather use DSV's modded or vanilla Sandy, but Marlon, Morris, and Gunther must be set to **`"off"`** in DSV’s configuration options.
+**Stardew Valley Expanded** makes changes to five characters: Sandy, Marlon, Morris, Gunther, and the Wizard. These changes conflict with or disrupt Diverse Stardew Valley's changes to these characters. SVE has a configuration option to disable SVE's portraits for Sandy if you would rather use DSV's modded or vanilla Sandy, but Marlon, Morris, and Gunther must be set to **`"off"`** in DSV’s configuration options.
 
 SVE also makes changes to Linus’s schedule. These changes interfere with the schedule data for Marigold, Linus’s service dog who is added to his modded variant. To avoid issues, set Linus to **`"off"`** or **`"vanilla"`** in DSV.
 
