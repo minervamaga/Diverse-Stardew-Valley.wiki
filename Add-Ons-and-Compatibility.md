@@ -929,7 +929,7 @@ SVE also makes changes to Linus’s schedule. These changes interfere with the s
 
 The rest of DSV's features should work fine with SVE.
 
-**Due to a conflict of values, we will not make a compatibility patch for SVE. Please do not ask.**
+**Due to a [conflict of values](https://minervamods.tumblr.com/WhyNoSVE), we will not make a compatibility patch for SVE. Please do not ask.**
 
 [Back to top](#table-of-contents)
 
