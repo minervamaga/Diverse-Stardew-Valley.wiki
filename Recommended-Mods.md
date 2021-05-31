@@ -429,7 +429,7 @@ Author: LavenderLight
 ### [Tolerable Pierre](https://www.moddrop.com/stardew-valley/mods/734913-tolerable-pierre)
 Author: LavenderLight
 
-**Tolerable Pierre* edits Pierre's dialogue and events to remove his sexism towards his daughter and to remove some of his business-centric attitude.
+**Tolerable Pierre** edits Pierre's dialogue and events to remove his sexism towards his daughter and to remove some of his business-centric attitude.
 
 ***
 
