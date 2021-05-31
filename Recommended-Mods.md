@@ -138,7 +138,7 @@ Here are some mod recommendations from the DSV team to further improve and expan
 ### [Jana's Hijabs and Turbans](https://www.nexusmods.com/stardewvalley/mods/6164)
 Author: janamods01
 
-**Jana's Hijabs and Turbans** adds a variety of coloured hijabs and different styles of turban for the player character. Requires Json Assets.
+***Jana's Hijabs and Turbans*** adds a variety of coloured hijabs and different styles of turban for the player character. Requires Json Assets.
 
 ### [Natural Hairstyles](https://www.nexusmods.com/stardewvalley/mods/7668)
 Author: mxstix
