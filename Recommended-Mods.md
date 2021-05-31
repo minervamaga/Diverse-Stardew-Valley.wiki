@@ -139,14 +139,16 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 ### [Jana's Hijabs and Turbans](https://www.nexusmods.com/stardewvalley/mods/6164)
 Author: janamods01
 
-**Jana's Hijabs and Turbans** adds a variety of coloured hijabs and different styles of turban for the player character. Requires Json Assets.
+**Jana's Hijabs and Turbans** adds a variety of coloured hijabs and different styles of turban for the player character. 
+**Requires:** Json Assets.
 
 ***
 
 ### [Natural Hairstyles](https://www.nexusmods.com/stardewvalley/mods/7668)
 Author: mxstix
 
-**Natural Hairstyles** adds 56 different styles of natural hairstyles for the player character, including afros, locs, crochet braids, puffs and more. Requires either Content Patcher or Get Glam.
+**Natural Hairstyles** adds 56 different styles of natural hairstyles for the player character, including afros, locs, crochet braids, puffs and more. 
+**Requires:** Either Content Patcher or Get Glam.
 
 ***
 
