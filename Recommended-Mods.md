@@ -5,7 +5,7 @@ Here are some mod recommendations from the DSV team to further improve and expan
 <details>
 <summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Recommended-Mods#race-and-culture">Race and Culture</a></summary>
 
-* Jama's Hijabs and Turbans
+* Jana's Hijabs and Turbans
 * Natural Hairstyles
 * Ethnic Skin Tones
 * Hippie Desert Trader
@@ -125,5 +125,39 @@ Here are some mod recommendations from the DSV team to further improve and expan
 - Farming Made Easy Suite
 - UI Info Suite
 - CJB Cheats Menu
+
+</details>
+
+***
+
+## Race and Culture
+
+<details>
+<summary>Show mods</summary>
+
+### [Jana's Hijabs and Turbans](https://www.nexusmods.com/stardewvalley/mods/6164)
+Author: janamods01
+
+**Jana's Hijabs and Turbans** adds a variety of coloured hijabs and different styles of turban for the player character. Requires Json Assets.
+
+### [Natural Hairstyles](https://www.nexusmods.com/stardewvalley/mods/7668)
+Author: mxstix
+
+**Natural Hairstyles** adds 56 different styles of natural hairstyles for the player character, including afros, locs, crochet braids, puffs and more. Requires either Content Patcher or Get Glam.
+
+### [Ethnic Skin Tones](https://www.nexusmods.com/stardewvalley/mods/7764)
+Author: MythicMoss
+
+**Ethnic Skin Tones** replaces the vanilla skintones with a wider and more diverse selection, allowing players of colour to have a more accurate representation of themselves. 
+
+### [Hippie Desert Trader](https://www.nexusmods.com/stardewvalley/mods/8706)
+Author: omena007
+
+**Hippie Desert Trader** changes the Calico Desert trader to remove exoticized stereotypical elements. While still dark-skinned, their turban has been changed for an afro, their tent is now a rainbow caravan, and their camel has been replaced by a giant python.
+
+### [Short-Nosed Goblin Henchman Replacement](https://www.nexusmods.com/stardewvalley/mods/3617)
+Author: StardewSpoonie
+
+**Short-Nosed Goblin Henchman Replacement** edits the goblin henchman's portraits so that he has a short nose, as the stereotypical depiction of goblins with long, hooked noses was born out of anti-Semitic caricatures. There are also options to change his skin colour to either a lighter green or yellow.
 
 </details>
