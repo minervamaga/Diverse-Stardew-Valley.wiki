@@ -53,7 +53,7 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 </details>
 
 <details>
-<summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Recommended-Mods#other">Other Inclusivity</a></summary>
+<summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Recommended-Mods#other-inclusivity">Other Inclusivity</a></summary>
 
 * Farmer Vitiligo
 * Pregnancy Role
@@ -78,7 +78,7 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 </details>
 
 <details>
-<summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Recommended-Mods#nonwestern-food">Non-Western Crops and Food</a></summary>
+<summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Recommended-Mods#nonwestern-crops-and-food">Non-Western Crops and Food</a></summary>
 
 * Ssaturn's Tropical Farm
 * Ssaturn's Oriental Kitchen
