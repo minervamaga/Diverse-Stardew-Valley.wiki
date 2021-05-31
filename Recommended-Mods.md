@@ -272,7 +272,7 @@ Author: PatientAllison
 ### [Custom NPC - Riley](https://www.nexusmods.com/stardewvalley/mods/5811)
 Author: EssGee
 
-**Custom NPC - Riley** adds a new marriageable custom NPC, Riley, who is genderfluid and switches between masculine and feminine presentation. They are friendly and cheerful, and friends with Sam, Sebastian, and Abigail. 
+**Custom NPC - Riley** adds a new marriageable custom NPC, Riley, who is genderfluid and switches between masculine and feminine presentation. They are friendly and cheerful, enjoy LARPing, music, and computer games, and are friends with Sam, Sebastian, and Abigail. 
 
 **Requires:** PyTK, TMXL, Pregnancy Role, and Custom NPC Fixes
 
