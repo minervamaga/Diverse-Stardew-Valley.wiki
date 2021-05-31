@@ -54,7 +54,6 @@ Here are some mod recommendations from the DSV team to further improve and expan
 <details>
 <summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Recommended-Mods#other">Other Inclusivity</a></summary>
 
-* Poly-Friendly Events
 * Farmer Vitiligo
 * Pregnancy Role
 
