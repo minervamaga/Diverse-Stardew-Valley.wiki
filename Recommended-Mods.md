@@ -46,9 +46,9 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 <details>
 <summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Recommended-Mods#polyamory">Polyamory</a></summary>
 
-* Poly-Friendly Events
-* Unique Jealousy
 * Multiple Spouses
+* Poly-Friendly Events
+* Unique Jealousy Responses
 
 </details>
 
@@ -66,13 +66,13 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 * George Dialogue Edits (No More Homophobia and Ableism)
 * No More Dialogue Differences
 * Demetrius's Tomato Dilemma
-* Tolerable Pierre
 * De-Creepyd Demetrius
+* Tolerable Pierre
 * SFG's No More War - Kent as Journalist
 * SFG's Farmer Age Dialogue Tweaks
 * Nicer Extra Dialogue
-* Wrong Idea Clint
 * Dammit Clint Stop Hitting On My Wife
+* Wrong Idea Clint
 * Redone Dialogue
 
 </details>
@@ -82,9 +82,9 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 
 * Ssaturn's Tropical Farm
 * Ssaturn's Oriental Kitchen
-* Bonster's Rare Crops and Oddi-trees
 * Bonster's Crops
 * Bonster's Recipes
+* Bonster's Rare Crops and Oddi-trees
 * Kaya Jam and South Asia Dessert
 * Regional Cuisine Korean Preserve
 * Korea Blossom
@@ -96,9 +96,9 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 
 * Trypophobia - Make Stardew Valley Less Holey
 * Misophonia Accessibility (Remove Eat or Drink or Keg Noises)
-* Lefty Mode
 * Sounds Patcher
 * Pelican TTS
+* Leftymode
 * Mouse Move Mode
 
 </details>
@@ -106,26 +106,26 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 <details>
 <summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Recommended-Mods#ease-of-play">Ease of Play</a></summary>
 
-- To-Dew
-- Stardew Notifications
-- Time Reminder
-- Time of the Prairie King
-- Running Late
-- Multiplayer Time
-- TimeSpeed
-- Custom Tracker
-- Numerical Health
-- Energy Count
-- Lookup Anything
-- Zoom Level
-- Simple Cursor
-- Crimson's Rock Crab Recolours
-- Combat Controls - Fixed Mouse Click
-- Fishing Made Easy Suite
-- Combat Made Easy Suite
-- Farming Made Easy Suite
-- UI Info Suite
-- CJB Cheats Menu
+* UI Info Suite
+* CJB Cheats Menu
+* Lookup Anything
+* To-Dew
+* Stardew Notifications
+* Time Reminder
+* Time of the Prairie King
+* Running Late
+* Multiplayer Time
+* TimeSpeed
+* Custom Tracker
+* Numerical Health
+* Energy Count
+* Zoom Level
+* Simple Cursor
+* Crimson's Rock Crab Recolours
+* Combat Controls - Fixed Mouse Click
+* Fishing Made Easy Suite
+* Combat Made Easy Suite
+* Farming Made Easy Suite
 
 </details>
 
@@ -281,3 +281,336 @@ Author: EssGee
 ***
 
 ## LGBTQ+ Items
+
+<details>
+<summary>Show mods</summary>
+
+### [LGBTQ Pride Flags for Custom Furniture](https://www.nexusmods.com/stardewvalley/mods/8276)
+Author: eorrl
+
+**LGBTQ Pride Flags** adds a variety of flat pride flags as 2-space wide wall hangings for the player's house, purchasable from Robin or the furniture catalogue.
+
+**Requires:** Custom Furniture
+
+***
+
+### [Autistic Pride Flags for Custom Furniture](https://www.nexusmods.com/stardewvalley/mods/8429)
+Author: eorrl
+
+**Autistic Pride Flags** adds a variety of flat flags with the autistic pride infinity symbol as 2-space wide wall hangings for the player's house, purchasable from Robin or the furniture catalogue.
+
+**Requires:** Custom Furniture
+
+***
+
+### [BananaBlaze187's Pride Flags for Custom Furniture](https://www.moddrop.com/stardew-valley/mods/734945-bananablaze187s-pride-flags-for-custom-furniture)
+Author: BananaBlaze187, ported by lavenderlight
+
+**BananaBlaze187's Pride Flags** adds a variety of draped pride flags as 2-space wide wall hangings for the player's house, purchasable from Robin or the furniture catalogue.
+
+**Requires:** Custom Furniture
+
+***
+
+### [LGBT Pride Shirts for Your Farmer](https://www.nexusmods.com/stardewvalley/mods/3701)
+Author: Mixter Moro
+
+**LGBT Pride Shirts** adds a variety of new clothing featuring different LGBTQ+ pride flags in their design.
+
+**Requires:** Json Assets
+
+***
+
+### [Macrame Pride Wall Hangings for Custom Furniture](https://www.nexusmods.com/stardewvalley/mods/4148)
+Author: Mycenia
+
+**Macrame Pride Wall Hangings** adds a selection of macrame wall hangings with subtle LGBTQ+ flag colours for the player's house.
+
+**Requires:** Custom Furniture
+
+***
+
+### [JA Colorful Tulip Pride Edition](https://www.nexusmods.com/stardewvalley/mods/6091)
+Author: KAYA
+
+**Colorful Tulip Pride Edition** adds tulip seed packets that bloom in a variety of colours matching a particular LGBTQ+ pride flag.
+
+**Requires:** Json Assets
+
+</details>
+
+***
+
+## Polyamory
+
+<details>
+<summary>Show mods</summary>
+
+### [Multiple Spouses](https://www.nexusmods.com/stardewvalley/mods/6227)
+Author: aedenthorn
+
+**Multiple Spouses** allows the player to marry more than one NPC and to continue dating while married. It also allows spouses to kiss each other, edits the player's bed to be larger, and extend the kids' room and spouse rooms. Possibly incompatible with minervamaga's Poly Friendly Events and Unique Jealousy Responses due to editing the same content.
+
+**Requires:** Custom Spouse Patio
+
+***
+
+### [Poly Friendly Events - Content Patcher](https://www.moddrop.com/stardew-valley/mods/580660-poly-friendly-events-content-patcher)
+Author: minervamaga
+
+**Poly Friendly Events** edits the group 10-heart events seen if dating all bachelors or bachelorettes to remove any negative effects and instead be a friendly acknowledgement of the player's polyamorous relationships.
+
+
+***
+
+### [Unique Jealousy Responses](https://www.moddrop.com/stardew-valley/mods/580757-unique-jealousy-responses)
+Author: minervamaga
+
+**Unique Jealousy Responses** edits the jealous spouse dialogue seen when gifting another NPC while married so that the player can either be honest with their spouse and gain heart points or lie and lose points. 
+
+</details>
+
+***
+
+## Other Inclusivity
+
+<details>
+<summary>Show mods</summary>
+
+### [Farmer Vitiligo](https://www.nexusmods.com/stardewvalley/mods/3678)
+Author: xaandiir
+
+**Farmer Vitiligo** changes the player's base skin to have vitiligo. Two style options are available and work with all skintones.
+
+***
+
+### [Pregnancy Role](https://www.nexusmods.com/stardewvalley/mods/5762)
+Author: kdau
+
+**Pregnancy Role** allows the player to select whether their character and each of the marriage candidates can become pregnant, can impregnate another, or whether they will always adopt. Instructions are also included for adding compatibility with custom NPCs.
+
+</details>
+
+***
+
+## Dialogue
+
+<details>
+<summary>Show mods</summary>
+
+### [George Dialogue Edits (No More Homophobia and Ableism)](https://www.nexusmods.com/stardewvalley/mods/4312)
+Author: infinity0001
+
+**George Dialogue Edits** changes George's dialogue to remove his homophobia regarding Alex's relationship with a male player-character and edits his dialogue regarding his wheelchair to add more nuance, while still keeping his general character intact. Each part can be selected separately.
+
+***
+
+### [No More Dialogue Differences](https://www.nexusmods.com/stardewvalley/mods/4459)
+Author: Isilily
+
+**No More Dialogue Differences** changes dialogue for many NPCs to remove unnecessary differences for a male or female player-character, removes heteronormative comments implying that a non-heterosexual relationship is unusual, and removes dialogue about a female player being pregnant or giving birth. Some of these edits have been included as part of Gender Neutrality.
+
+***
+
+### [Demetrius's Tomato Dilemma](https://www.nexusmods.com/stardewvalley/mods/7250)
+Author: Fuzzlepuzzle
+
+**Demetrius's Tomato Dilemma** edits Demetrius and Robin's tomato heart event to make it more autism-friendly and to add a more satisfying conclusion.
+
+***
+
+### [De-Creepyd Demetrius](https://www.moddrop.com/stardew-valley/mods/734909-de-creepyd-demetrius)
+Author: LavenderLight
+
+**De-Creepyd Demetrius** edits Maru's 2 heart event so that Demetrius tells an loving but embarrassing childhood story about Maru instead of threatening the player, as well as lessening the heart point loss if the player chooses to tell Maru about the discussion.
+
+***
+
+### [Tolerable Pierre](https://www.moddrop.com/stardew-valley/mods/734913-tolerable-pierre)
+Author: LavenderLight
+
+**Tolerable Pierre* edits Pierre's dialogue and events to remove his sexism towards his daughter and to remove some of his business-centric attitude.
+
+***
+
+### [SFG's No More War - Kent as Journalist](https://www.nexusmods.com/stardewvalley/mods/4217)
+Author: ShotFromGuns
+
+**No More War** edits dialogue and events so that the Ferngill Republic is not involved in the Gotoro Empire's war and Kent, instead of being a soldier, is instead a war journalist reporting on events. 
+
+***
+
+### [SFG's Farmer Age Dialogue Tweaks (Content Patcher)](https://www.nexusmods.com/stardewvalley/mods/4211)
+Author: ShotFromGuns
+
+**Farmer Age Dialogue Tweaks** edits dialogue and events so that the player-character is not treated like a young adult. Various age ranges are available, as is compatibility with Gender Neutrality.
+
+***
+
+### [Nicer Extra Dialogue](https://www.nexusmods.com/stardewvalley/mods/3761)
+Author: Vadie
+
+**Nicer Extra Dialogue** edits various miscellaneous dialogue lines, including softening NPCs' responses to the player searching through trash cans and changing NPCs' dialogue about items sold to Pierre.
+
+***
+
+### [Dammit Clint Stop Hitting on My Wife](https://www.nexusmods.com/stardewvalley/mods/2857)
+Author: Rubecula
+
+**Dammit Clint** edits Clint's dialogue and events about Emily to be more about his shyness in general rather than specifically with women and removes references to his crush on Emily. Married and non-married versions are available.
+
+***
+
+### [Wrong Idea Clint](https://www.nexusmods.com/stardewvalley/mods/3999)
+Author: blauwvis
+
+**Wrong Idea Clint** edits Clint's 3 and 6 heart events so that the player can address Clint's assumption that the player and Emily are involved, either encouraging or discouraging his crush.
+
+***
+
+### [Redone Dialogue](https://www.nexusmods.com/stardewvalley/mods/1447)
+Author: prettypinktardis
+
+**Redone Dialogue** edits dialogue for many characters to add new lines referencing characters as being transgender, bisexual, autistic, hard-of-hearing, or with OCD. The original mod uses xnb files, but a Content Patcher port by LavenderLight is available [here](https://community.playstarbound.com/threads/migrating-xnb-mods-to-content-patcher-packs.141577/page-113#post-3341805).
+
+</details>
+
+***
+
+## Non-Western Crops and Food
+
+<details>
+<summary>Show mods</summary>
+
+### [Ssaturn's Tropical Farm](https://www.nexusmods.com/stardewvalley/mods/5585)
+Author: SailorSaturn
+
+**Ssaturn's Tropical Farm** adds 20 new seeds and saplings, 6 new recipes, and 8 new cooking ingredients featuring plants and foods from tropical countries, particularly South-East Asia.
+
+**Requires:** Json Assets, Mail Framework Mod, Producer Framework Mod
+
+***
+
+### [Ssaturn's Oriental Kitchen](https://www.nexusmods.com/stardewvalley/mods/6010)
+Author: SailorSaturn
+
+**Ssaturn's Oriental Kitchen** adds 48 new recipes and 9 new cooking ingredients from East and South-East Asia.
+
+**Requires:** Json Assets, Mail Framework Mod, Producer Framework Mod, Ssaturn's Tropical Farm
+
+***
+
+### [Bonster's Crops](https://www.nexusmods.com/stardewvalley/mods/3438)
+Author: Bonster
+
+**Bonster's Crops** adds 27 new crops and 17 new trees from around the world, particularly South and South-East Asia and Central and South America.
+
+**Requires:** Json Assets
+
+***
+
+### [Bonster's Recipes](https://www.nexusmods.com/stardewvalley/mods/3468)
+Author: Bonster
+
+**Bonster's Recipes** adds 85 new recipes from around the world, particularly South and South-East Asia and Central and South America.
+
+**Requires:** Json Assets, Bonster's Crops
+
+***
+
+### [Bonster's Rare Crops and Oddi-Trees](https://www.nexusmods.com/stardewvalley/mods/8523)
+Author: Bonster
+
+**Bonster's Rare Crops and Oddi-Trees** adds 29 new crops and 51 new trees from around the world, particularly Australia and the Americas.
+
+**Requires:** Json Assets
+
+***
+
+### [Kaya Jam and South Asia Dessert](https://www.nexusmods.com/stardewvalley/mods/8831)
+Author: KAYA
+
+**Kaya Jam and South Asia Dessert** adds 4 new recipes from South and South-East Asia.
+
+**Requires:** Json Assets
+
+***
+
+### [Regional Cuisine Korean Preserves](https://www.nexusmods.com/stardewvalley/mods/6325)
+Author: KAYA
+
+**Regional Cuisine Korean Preserves** adds 10 new artisan machines and 27 new artisan goods from traditional Korean cuisine.
+
+**Requires:** Json Assets, PPJA Fruits and Veggies, PPJA More Trees, PPJA Artisan Valley, Producer Framework Mod
+
+***
+
+### [Korea Blossom](https://www.nexusmods.com/stardewvalley/mods/6064)
+Author: KAYA
+
+**Korea Blossom** adds 27 new crops & trees with flowers native to Korea. It also includes 2 new recipes and giant crops.
+
+**Requires:** Json Assets
+
+</details>
+
+***
+
+## Accessibility
+
+<details>
+<summary>Show mods</summary>
+
+### [Trypophobia - Make Stardew Valley Less Hole-y](https://www.nexusmods.com/stardewvalley/mods/7623)
+Author: Horcrux1994
+
+**Trypophobia - Make Stardew Valley Less Hole-y** retextures several sprites to remove holes that could trigger a trypophobia response.
+
+***
+
+### [Misophonia Accessibility (Remove Eat or Drink or Keg Sounds)](https://www.nexusmods.com/stardewvalley/mods/5691)
+Author: TheFluffyRobot
+
+**Misophonia Accessibility** disables the sound made while eating something, and optionally the sounds made when drinking or when accessing a keg.
+
+***
+
+### [Sounds Patcher](https://www.nexusmods.com/stardewvalley/mods/7465)
+Author: MindMeltMax
+
+**Sounds Patcher** allows the player to disable any currently playing music track or sound.
+
+***
+
+### [Pelican TTS](https://www.nexusmods.com/stardewvalley/mods/1079)
+Author: Platonymous
+
+**Pelican TTS** adds a text-to-speech function for dialogue, HUD messages, letters, and books. The mod supports all languages and voices for each character can be configured.
+
+**Requires:** An active internet connection
+
+***
+
+### [Leftymode](https://www.nexusmods.com/stardewvalley/mods/6199)
+Author: Max Vollmer
+
+**Leftymode** switches the left and right mouse button commands for left-handed players.
+
+***
+
+### [Mouse Move Mode](https://www.nexusmods.com/stardewvalley/mods/2614)
+Author: ylsama
+
+**Mouse Move Mode** makes the player-character move in the direction of the mouse pointer when right-clicking or holding the right mouse button, allowing players to minimise keyboard use.
+
+</details>
+
+***
+
+## Ease of Play
+
+<details>
+<summary>Show mods</summary>
+
+### [Trypophobia - Make Stardew Valley Less Hole-y](https://www.nexusmods.com/stardewvalley/mods/7623)
+Author: Horcrux1994
