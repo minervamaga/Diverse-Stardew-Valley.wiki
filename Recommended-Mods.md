@@ -107,8 +107,8 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 <summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Recommended-Mods#ease-of-play">Ease of Play</a></summary>
 
 * UI Info Suite
-* CJB Cheats Menu
 * Lookup Anything
+* NPC Map Locations
 * To-Dew
 * Stardew Notifications
 * Time Reminder
@@ -116,13 +116,13 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 * Running Late
 * Multiplayer Time
 * TimeSpeed
-* Custom Tracker
 * Numerical Health
-* Energy Count
+* Custom Tracker
 * Zoom Level
 * Simple Cursor
 * Crimson's Rock Crab Recolours
 * Combat Controls - Fixed Mouse Click
+* No Fence Decay
 * Fishing Made Easy Suite
 * Combat Made Easy Suite
 * Farming Made Easy Suite
@@ -612,5 +612,142 @@ Author: ylsama
 <details>
 <summary>Show mods</summary>
 
-### [Trypophobia - Make Stardew Valley Less Hole-y](https://www.nexusmods.com/stardewvalley/mods/7623)
-Author: Horcrux1994
+### [UI Info Suite](https://www.nexusmods.com/stardewvalley/mods/1150)
+Author: Cdaragorn
+
+**UI Info Suite** provides helpful information about a range of things in the game, particularly NPCs' birthdays, animals with produce or that haven't been patted, days until harvest, and items needed for Community Centre bundles.
+
+***
+
+### [Lookup Anything](https://www.nexusmods.com/stardewvalley/mods/541)
+Author: Pathoschild
+
+**Lookup Anything** provides detailed information about whatever is under the mouse cursor when the hotkey is pressed, such as days until harvest, NPC likes and dislikes, what bundles and achievements require a particular item, and how long until a machine is finished producing.
+
+***
+
+### [NPC Map Locations](https://www.nexusmods.com/stardewvalley/mods/239)
+Author: Bouhm, maintained by Pathoschild
+
+**NPC Map Locations** displays NPCs' current location on the map, making it easier to find them, and adds an optional minimap.
+
+***
+
+### [To-Dew](https://www.nexusmods.com/stardewvalley/mods/7409)
+Author: Jamie Taylor
+
+**To-Dew** adds a to-do list that can be edited in-game and optionally is visible outside of menus. Items can be configured to display only on certain days, seasons, or in certain weather.
+
+***
+
+### [Stardew Notifications](https://www.nexusmods.com/stardewvalley/mods/4713)
+Author: monopandora, maintained by Sakorona
+
+**Stardew Notifications** provides pop-up notifications for production, harvesting, and events in the game.
+
+***
+
+### [Time Reminder](https://www.nexusmods.com/stardewvalley/mods/1000)
+Author: Sakorona
+
+**Time Reminder** adds a configurable pop-up notification that alerts the player of the current system time.
+
+***
+
+### [Time of the Prairie King](https://www.nexusmods.com/stardewvalley/mods/5631)
+Author: TheFluffyRobot
+
+**Time of the Prairie King** displays the in-game clock while playing Journey of the Prairie King in multiplayer.
+
+***
+
+### [Running Late](https://www.nexusmods.com/stardewvalley/mods/3518)
+Author: Coll1234567
+
+**Running Late** changes the in-game clock to update every minute instead of every 10 mins, making it easier to track time.
+
+***
+
+### [Multiplayer Time](https://www.nexusmods.com/stardewvalley/mods/2543)
+Author: lolmaj
+
+**Multiplayer Time** makes time stop in a multiplayer game if all players are in menus, cutscenes, or playing a minigame.
+
+***
+
+### [TimeSpeed](https://www.nexusmods.com/stardewvalley/mods/169)
+Author: cantorsdust, maintained by Pathoschild
+
+**TimeSpeed** allows the player to configure the speed at which time passes in the game, including configuring separate values by location.
+
+***
+
+### [Numerical Health](https://www.nexusmods.com/stardewvalley/mods/4863)
+Author: Hydrox6
+
+**Numerical Health** adds a moveable and resizeable display showing the player's current health and stamina values as numerical figures.
+
+***
+
+### [Custom Tracker](https://www.nexusmods.com/stardewvalley/mods/5108)
+Author: Esca-MMC
+
+**Custom Tracker** replaces the default forage tracker icon with a larger customisable arrow, for ease of seeing.
+
+***
+
+### [Zoom Level](https://www.nexusmods.com/stardewvalley/mods/7363)
+Author: thespbgamer
+
+**Zoom Level** adds new hotkeys to adjust the game's zoom level and UI level past the game limit to a configurable setting.
+
+***
+
+### [Simple Cursor](https://www.nexusmods.com/stardewvalley/mods/7690)
+Author: h4man
+
+**Simple Cursor** redesigns the mouse pointer to a simpler shape with different colour options available.
+
+***
+
+### [SFG's Crab Monster Recolors (Content Patcher)](https://www.nexusmods.com/stardewvalley/mods/4199)
+Author: ShotFromGuns
+
+**SFG's Crab Monster Recolors** edits the sprites for the crab monsters so that they are easier to spot. Various levels of difference are available.
+
+***
+
+### [Combat Controls - Fixed Mouse Click](https://www.nexusmods.com/stardewvalley/mods/2590)
+Author: DJ-STLN
+
+**Combat Controls** changes the game controls so that the player turns in the direction of the mouse click when attacking, and optionally continues attacking if the mouse button is held down.
+
+***
+
+### [No Fence Decay](https://www.nexusmods.com/stardewvalley/mods/1180)
+Author: CatCattyCat
+
+**No Fence Decay** edits fences so that they will never be destroyed over time.
+
+***
+
+### [Fishing Made Easy Suite (Content Patcher)](https://www.nexusmods.com/stardewvalley/mods/3623)
+Author: Ericlegacy
+
+**Fishing Made Easy Suite** adds an array of options to make fishing easier, including reducing fishing difficulty and removing time, season, or weather restrictions for fish.
+
+***
+
+### [Combat Made Easy Suite (Content Patcher)](https://www.nexusmods.com/stardewvalley/mods/4227)
+Author: Ericlegacy
+
+**Combat Made Easy Suite** adds an array of options to make combat easier, including decreasing the health of monsters, decreasing damage taken, increasing experience gained, and increasing loot drops.
+
+***
+
+### [Farming Made Easy Suite (Content Patcher)](https://www.nexusmods.com/stardewvalley/mods/4130)
+Author: Ericlegacy
+
+**Farming Made Easy Suite** adds an array of options to make farming easier, including making crops grow faster or regrow, removing season restrictions, and making animals produce faster.
+
+</details>
