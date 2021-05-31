@@ -140,6 +140,7 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 Author: janamods01
 
 **Jana's Hijabs and Turbans** adds a variety of coloured hijabs and different styles of turban for the player character. 
+
 **Requires:** Json Assets.
 
 ***
@@ -148,6 +149,7 @@ Author: janamods01
 Author: mxstix
 
 **Natural Hairstyles** adds 56 different styles of natural hairstyles for the player character, including afros, locs, crochet braids, puffs and more. 
+
 **Requires:** Either Content Patcher or Get Glam.
 
 ***
@@ -192,7 +194,7 @@ Author: Hanatsuki
 ### [Mx. Qi](https://www.nexusmods.com/stardewvalley/mods/4310)
 Author: Isilily
 
-**Mx. Qi** changes Mr. Qi's prefix to the gender-neutral Mx., since mysterious casino owners don't need to follow the gender binary.
+**Mx. Qi** changes Mr. Qi's prefix to the gender-neutral Mx., because mysterious casino owners don't need to follow the gender binary.
 
 ***
 
@@ -206,7 +208,9 @@ Author: CherryChain
 ### [Platonic Partners and Friendships](https://www.nexusmods.com/stardewvalley/mods/8146)
 Author: Amaranthacyan
 
-*Platonic Partners and Relationships** allows the player to have a platonic relationship with selected marriage candidates and edits dialogue and heart events to be consistent with a close friendship. Players are also able to have a platonic partnership as an alternative to marriage, with a wide variety of customisable options. Recommended to use alongside Platonic Relationships and compatible with Gender Neutrality, amongst others.
+**Platonic Partners and Relationships** allows the player to have a platonic relationship with selected marriage candidates and edits dialogue and heart events to be consistent with a close friendship. Players are also able to have a platonic partnership as an alternative to marriage, with a wide variety of customisable options. Recommended to use alongside Platonic Relationships and compatible with Gender Neutrality, amongst others.
+
+**Requires:** Custom Fixed Dialogue
 
 ***
 
@@ -229,6 +233,8 @@ Author: nraittanna
 
 **Life Cycle** adds heart events for a number of selectable romantic couples. The majority of these are heterosexual relationships, but the mod also includes events for Haley and Leah to become girlfriends and later marry.
 
+**Requires:** Mail Framework Mod (for married version only, not required for dating version)
+
 ***
 
 ### [CP TheyThem Abigail](https://www.nexusmods.com/stardewvalley/mods/3891)
@@ -242,6 +248,8 @@ Author: sarahleia
 Author: SystemWorks
 
 **Doctor Hazel** changes Harvey's portraits, sprites, dialogue, and events into a transgender woman, Doctor Hazel, as well as changing some aspects of Harvey's character. Compatible with Gender Neutrality.
+
+**Requires:** SystemWorks' Flexible Framework
 
 ***
 
@@ -257,6 +265,8 @@ Author: PatientAllison
 
 **Beach Day** adds the option to wear flip-flops and includes a port of [Delta's Better Swimsuits](https://www.nexusmods.com/stardewvalley/mods/324?), which adds new nonbinary-friendly swimwear for all genders. Currently all swimsuits are paired with skirts.
 
+**Requires:** Json Assets
+
 ***
 
 ### [Custom NPC - Riley](https://www.nexusmods.com/stardewvalley/mods/5811)
@@ -264,6 +274,10 @@ Author: EssGee
 
 **Custom NPC - Riley** adds a new marriageable custom NPC, Riley, who is genderfluid and switches between masculine and feminine presentation. They are friendly and cheerful, and friends with Sam, Sebastian, and Abigail. 
 
+**Requires:** PyTK, TMXL, Pregnancy Role, and Custom NPC Fixes
+
 </details>
+
+***
 
 ## LGBTQ+ Items
