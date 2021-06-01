@@ -123,6 +123,7 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 * Crimson's Rock Crab Recolours
 * Combat Controls - Fixed Mouse Click
 * No Fence Decay
+* No Soil Decay on Farm
 * Fishing Made Easy Suite
 * Combat Made Easy Suite
 * Farming Made Easy Suite
@@ -728,6 +729,13 @@ Author: DJ-STLN
 Author: CatCattyCat
 
 **No Fence Decay** edits fences so that they will never be destroyed over time.
+
+***
+
+### [No Soil Decay on Farm](https://www.nexusmods.com/stardewvalley/mods/8071)
+Author: A_Dude
+
+**No Soil Decay on Farm** edits soil on the farm so that it always stays tilled instead of reverting to an untilled state.
 
 ***
 
