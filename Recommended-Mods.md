@@ -548,7 +548,7 @@ Author: KAYA
 ### [Korea Blossom](https://www.nexusmods.com/stardewvalley/mods/6064)
 Author: KAYA
 
-**Korea Blossom** adds 27 new crops & trees with flowers native to Korea. It also includes 2 new recipes and giant crops.
+**Korea Blossom** adds 27 new crops & trees with flowers from East and North-East Asia, particularly Korea. It also includes 2 new recipes and giant crops.
 
 **Requires:** Json Assets
 
