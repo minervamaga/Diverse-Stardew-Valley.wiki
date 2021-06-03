@@ -570,6 +570,8 @@ Author: evfredericksen
 
 **StardewSpeak** enables voice recognition commands, allowing for hands-free play. Still a work-in-progress as of June 2021, but most actions and menu navigation are included in a playable state. Can be used offline.
 
+***
+
 ### [Trypophobia - Make Stardew Valley Less Hole-y](https://www.nexusmods.com/stardewvalley/mods/7623)
 Author: Horcrux1994
 
