@@ -94,6 +94,7 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 <details>
 <summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Recommended-Mods#accessibility">Accessibility</a></summary>
 
+* StardewSpeak
 * Trypophobia - Make Stardew Valley Less Holey
 * Misophonia Accessibility (Remove Eat or Drink or Keg Noises)
 * Sounds Patcher
@@ -561,6 +562,13 @@ Author: KAYA
 
 <details>
 <summary>Show mods</summary>
+
+***
+
+### [StardewSpeak](https://github.com/evfredericksen/StardewSpeak)
+Author: evfredericksen
+
+**StardewSpeak** enables voice recognition commands, allowing for hands-free play. Still a work-in-progress as of June 2021, but most actions and menu navigation are included in a playable state. Can be used offline.
 
 ### [Trypophobia - Make Stardew Valley Less Hole-y](https://www.nexusmods.com/stardewvalley/mods/7623)
 Author: Horcrux1994
