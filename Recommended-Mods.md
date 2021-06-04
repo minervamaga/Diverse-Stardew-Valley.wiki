@@ -131,6 +131,23 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 
 </details>
 
+<details>
+<summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Recommended-Mods#translations">Translations</a></summary>
+
+* Gàidhlig / Scottish Gaelic
+* Polskie / Polish
+* Suomi / Finnish
+* українську / Ukrainian
+* Íslenska / Icelandic
+* Lenga d'òc / Occitan
+* 正體中文 / Traditional Chinese
+* ภาษาไทย / Thai
+* Bahasa Indonesia / Indonesian
+* Việt / Vietnamese
+* Chinuk Wawa / Chinook Jargon
+
+</details>
+
 ***
 
 ## Race and Culture
@@ -767,5 +784,50 @@ Author: Ericlegacy
 Author: Ericlegacy
 
 **Farming Made Easy Suite** adds an array of options to make farming easier, including making crops grow faster or regrow, removing season restrictions, and making animals produce faster.
+
+</details>
+
+***
+
+## Translations
+
+<details>
+
+Note: Some of these translations may not be completely compatible with Stardew Valley 1.5.
+
+<summary>Show mods</summary>
+
+### Gàidhlig / Scottish Gaelic - [Scottish Gaelic Language Pack](https://www.nexusmods.com/stardewvalley/mods/8442)
+Author: Trynda_E_Adair
+
+### Polskie / Polish - [(Spolszczenie) Polskie tlumaczenie Stardew Valley By DNKSH Team](https://www.nexusmods.com/stardewvalley/mods/3616)
+Author: DNKSH Team
+
+### Suomi / Finnish - [StardewFinnish](https://www.nexusmods.com/stardewvalley/mods/3974)
+Author: Quirinea
+
+### українську / Ukrainian - [Ukrainizacija(Ukrainian Localization for SV)](https://www.nexusmods.com/stardewvalley/mods/8427)
+Author: ChulkyBow
+
+### Íslenska / Icelandic - [Icelandic Translation](https://www.nexusmods.com/stardewvalley/mods/4008)
+Author: Petrea
+
+### Lenga d'òc / Occitan - [Vau Serena](https://www.nexusmods.com/stardewvalley/mods/5350)
+Author: TristanGahus
+
+### 正體中文 / Traditional Chinese - [Traditional Chinese Translation](https://www.nexusmods.com/stardewvalley/mods/8007)
+Author: DrWoose-Voico-Seacucu
+
+### ภาษาไทย / Thai - [Stardew Valley - THAI](https://www.nexusmods.com/stardewvalley/mods/7052)
+Author: Translator Army x ELL
+
+### Bahasa Indonesia / Indonesian - [(CP) Indonesian Language Mod](https://www.nexusmods.com/stardewvalley/mods/1057)
+Author: dragonregure and NinjaQuince
+
+### Việt / Vietnamese - [Stardew Valley - Vietnamese Translation](https://www.nexusmods.com/stardewvalley/mods/8409)
+Author: Luxanna and Kou
+
+### Chinuk Wawa / Chinook Jargon - [Chinook Jargon Translation](https://www.nexusmods.com/stardewvalley/mods/5118)
+Author: Sequoia
 
 </details>
