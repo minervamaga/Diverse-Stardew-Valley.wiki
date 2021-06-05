@@ -28,6 +28,7 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 * Bye Bye Clint Hello Clarice
 * Beach Day
 * Custom NPC - Riley
+* Professor Jasper Thomas
 
 </details>
 
@@ -296,6 +297,13 @@ Author: EssGee
 **Custom NPC - Riley** adds a new marriageable custom NPC, Riley, who is genderfluid and switches between masculine and feminine presentation. They are friendly and cheerful, enjoy LARPing, music, and computer games, and are friends with Sam, Sebastian, and Abigail. 
 
 **Requires:** PyTK, TMXL, Pregnancy Role, and Custom NPC Fixes
+
+***
+
+### [Professor Jasper Thomas](https://www.nexusmods.com/stardewvalley/mods/5599)
+Author: Lemurkat
+
+**Professor Jasper Thomas** adds a new marriageable custom NPC, Jasper, who is a geologist and scholar studying the lost dwarven race. He lives in an apartment above the museum and has an extensive storyline. One of his optional portrait files makes him transmasculine.
 
 </details>
 
