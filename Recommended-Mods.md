@@ -47,6 +47,8 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 <summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Recommended-Mods#polyamory">Polyamory</a></summary>
 
 * Multiple Spouses
+* Multiple Spouse Dialogs
+* Tia's Multiple Spouses Dialogue Pack
 * Poly-Friendly Events
 * Unique Jealousy Responses
 
@@ -371,6 +373,20 @@ Author: aedenthorn
 **Multiple Spouses** allows the player to marry more than one NPC and to continue dating while married. It also allows spouses to kiss each other, edits the player's bed to be larger, and extend the kids' room and spouse rooms. Possibly incompatible with minervamaga's Poly Friendly Events and Unique Jealousy Responses due to editing the same content.
 
 **Requires:** Custom Spouse Patio
+
+***
+
+### [Multiple Spouse Dialogs](https://www.nexusmods.com/stardewvalley/mods/8711)
+Author: ceruleandeep
+
+**Multiple Spouse Dialogs** adds the chance that spouses married via Multiple Spouses will speak with one another when they are close together. Currently includes specific dialogue packs for Abigail/Sebastian and Shane/Harvey, as well as assorted generic dialogue.
+
+***
+
+### [Tia's Multiple Spouses Dialogue Pack](https://www.nexusmods.com/stardewvalley/mods/8840)
+Author: tiakall
+
+**Tia's Multiple Spouses Dialogue Pack** adds the chance that spouses married via Multiple Spouses will speak with one another when they are close together. Currently includes specific dialogue packs for Sam/Sebastian, Alex/Haley, Abigail/Emily, and Leah/Elliott.
 
 ***
 
