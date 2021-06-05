@@ -303,7 +303,7 @@ Author: EssGee
 ### [Professor Jasper Thomas](https://www.nexusmods.com/stardewvalley/mods/5599)
 Author: Lemurkat
 
-**Professor Jasper Thomas** adds a new marriageable custom NPC, Jasper, who is a geologist and scholar studying the lost dwarven race. He lives in an apartment above the museum and has an extensive storyline. One of his optional portrait files makes him transmasculine.
+**Professor Jasper Thomas** adds a new marriageable custom NPC, Jasper, who is a geologist and scholar studying the lost dwarven race. He lives in an apartment above the museum and has an extensive storyline. One of his optional portrait files makes him transmasculine and a minor NPC in the same mod, Jasper's ex Cameron, is the same gender as the player, implying that Jasper may be bi or pansexual.
 
 </details>
 
