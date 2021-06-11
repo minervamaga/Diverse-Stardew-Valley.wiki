@@ -727,6 +727,8 @@ Author: whitebalverines
 
 **Asian Animal Pack** changes the default farm animals to look like species commonly found in East Asia and South Asia, including Japanese quails, mandarin ducks, and belted zebu. A BFAV version is also available.
 
+</details>
+
 ***
 
 ## Accessibility
