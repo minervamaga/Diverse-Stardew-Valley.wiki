@@ -499,7 +499,7 @@ Author: whitebalverines
 ### [College Boy Mike - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/6288)
 Author: Brimini
 
-**College Boy Mike** adds a new marriageable NPC, Mike, who is an engineering student at Zuzu University living with his uncle, Gus. On the surface, he appears to doing great, but a good friend will be able to help him when things start falling apart. Optional portraits make him Turkish to match DSV's Turkish Gus variant.
+**College Boy Mike** adds a new marriageable NPC, Mike, who is an engineering student at Zuzu University living with his uncle, Gus. On the surface, he appears to be doing well, but a good friend will be able to help him when things start falling apart. Optional portraits make him Turkish to match DSV's Turkish Gus variant.
 
 ***
 
