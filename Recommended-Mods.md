@@ -27,8 +27,6 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 * Systemworks' Doctor Hazel
 * Bye Bye Clint Hello Clarice
 * Beach Day
-* Custom NPC - Riley
-* Professor Jasper Thomas
 
 </details>
 
@@ -64,6 +62,25 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 </details>
 
 <details>
+<summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Recommended-Mods#custom-npcs">Custom NPCs</a></summary>
+
+* Custom NPC - Riley
+* Professor Jasper Thomas
+* Juliet and Jessie the Joja Clerks
+* Custom NPC Lyell
+* Isla - Custom NPC
+* Custom NPC - Denver
+* College Boy Mike - Custom NPC
+* New NPC Mona
+* Toshinori Yagi - All Might - NPC - Hero Academia
+* Custom NPC John
+* Custom NPC Nikolai
+* The Stray Catfe - Beta
+* Ridgeside Village
+
+</details>
+
+<details>
 <summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Recommended-Mods#dialogue">Dialogue</a></summary>
 
 * George Dialogue Edits (No More Homophobia and Ableism)
@@ -91,6 +108,14 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 * Kaya Jam and South Asia Dessert
 * Regional Cuisine Korean Preserve
 * Korea Blossom
+
+</details>
+
+<details>
+<summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Recommended-Mods#non-western-farm-animals">Non-Western Farm Animals</a></summary>
+
+* Indian Animal Pack
+* Asian Animal Pack
 
 </details>
 
@@ -291,24 +316,6 @@ Author: PatientAllison
 
 ***
 
-### [Custom NPC - Riley](https://www.nexusmods.com/stardewvalley/mods/5811)
-Author: EssGee
-
-**Custom NPC - Riley** adds a new marriageable custom NPC, Riley, who is genderfluid and switches between masculine and feminine presentation. They are friendly and cheerful, enjoy LARPing, music, and computer games, and are friends with Sam, Sebastian, and Abigail. 
-
-**Requires:** PyTK, TMXL, Pregnancy Role, and Custom NPC Fixes
-
-***
-
-### [Professor Jasper Thomas](https://www.nexusmods.com/stardewvalley/mods/5599)
-Author: Lemurkat
-
-**Professor Jasper Thomas** adds a new marriageable custom NPC, Jasper, who is a geologist and scholar studying the lost dwarven race. He lives in an apartment above the museum and has an extensive storyline. One of his optional portrait files makes him transmasculine and a minor NPC in the same mod, Jasper's ex Cameron, is the same gender as the player, implying that Jasper may be bi or pansexual.
-
-</details>
-
-***
-
 ## LGBTQ+ Items
 
 <details>
@@ -431,6 +438,108 @@ Author: xaandiir
 Author: kdau
 
 **Pregnancy Role** allows the player to select whether their character and each of the marriage candidates can become pregnant, can impregnate another, or whether they will always adopt. Instructions are also included for adding compatibility with custom NPCs.
+
+</details>
+
+***
+
+## Custom NPCs
+
+This is a short list of NPCs who are LGBTQ+, people of colour, or who have physical or mental disabilities.
+
+<details>
+<summary>Show mods</summary>
+
+### [Custom NPC - Riley](https://www.nexusmods.com/stardewvalley/mods/5811)
+Author: EssGee
+
+**Custom NPC - Riley** adds a new marriageable NPC, Riley, who is genderfluid and switches between masculine and feminine presentation. They are friendly and cheerful, enjoy LARPing, music, and computer games, and are friends with Sam, Sebastian, and Abigail. 
+
+**Requires:** PyTK, TMXL, Pregnancy Role, and Custom NPC Fixes
+
+***
+
+### [Professor Jasper Thomas](https://www.nexusmods.com/stardewvalley/mods/5599)
+Author: Lemurkat
+
+**Professor Jasper Thomas** adds a new marriageable NPC, Jasper, who is a geologist and scholar studying the lost dwarven race. He lives in an apartment above the museum and has an extensive storyline. One of his optional portrait files makes him transmasculine, and a minor NPC in the same mod, Jasper's ex Cameron, is the same gender as the player, implying that Jasper may be bi or pansexual.
+
+***
+
+### [Juliet and Jessie the Joja Clerks](https://www.nexusmods.com/stardewvalley/mods/6398)
+Author: Lemurkat
+
+**Juliet and Jessie** adds two new NPCs who work as shop clerks at JojaMart: Juliet, an irrepressible and sharp-tongued young woman, and her housemate Jessie, an empathetic older woman with a green thumb. Jessie is implied to be aromantic-asexual (confirmed by the mod author, with future events planned to expand on this in-game) and Juliet is female-leaning bisexual and becomes marriageable only after a certain point in her story.
+
+***
+
+### [Custom NPC Lyell](https://www.nexusmods.com/stardewvalley/mods/4499)
+Author: fellowclown
+
+**Custom NPC Lyell** adds a new marriageable NPC, Lyell Halkias, who is an older Black man from the Gotoro Empire with many secrets. He is quiet and prefers to keep to himself, tending to his chickens on his small farm. Part of his story involves a previous relationship with another man.
+
+***
+
+### [Isla - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/6931)
+Author: PaperNautilus
+
+**Isla - Custom NPC** adds a new marriageable NPC, Isla, who is a water spirit living off the shore of Pelican Town's beach. She is a lover of music and poetry, and performs with the mermaid troupe at the Night Market. An optional file changes her appearance to be non-white (race unspecified) with light tan skin and narrow dark eyes.
+
+***
+
+### [Custom NPC - Denver](https://www.nexusmods.com/stardewvalley/mods/4594)
+Author: whitebalverines
+
+**Custom NPC - Denver** adds a new marriageable NPC, Denver, who is easygoing and laidback but trying to deal with a secret complicated by the fact that Marlon of the Adventurer's Guild is their uncle. Denver has masculine or feminine portraits available and can be configured to use he/him or she/her pronouns, as well as having an optional romance storyline with another NPC by the same author, Cecilia. Optional portraits make them Mongolian to match DSV's Mongolian Marlon variant.
+
+***
+
+### [College Boy Mike - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/6288)
+Author: Brimini
+
+**College Boy Mike** adds a new marriageable NPC, Mike, who is an engineering student at Zuzu University living with his uncle, Gus. On the surface, he appears to doing great, but a good friend will be able to help him when things start falling apart. Optional portraits make him Turkish to match DSV's Turkish Gus variant.
+
+***
+
+### [New NPC Mona](https://www.nexusmods.com/stardewvalley/mods/3244)
+Author: Zilsara
+
+**New NPC Mona** adds a new marriageable NPC, Mona, who is a refugee from the Gotoro Empire staying with Emily and Haley while she is trying to work things out. She loves reading and works alongside Gunther, helping him with the library.
+
+***
+
+### [The Stray Catfe](https://www.nexusmods.com/stardewvalley/mods/5533)
+Author: alistairweekend
+
+**The Stray Catfe** adds two new marriageable NPCs, twins Theo and Tabitha, who run a small cafe south of the Pelican Town bus stop. Although they're quite different in personality - Tabitha is upbeat and bubbly, while Theo is pragmatic and somewhat reserved - the two care for each other and work as business partners. Theo uses a wheelchair and optional portraits make the pair mixed-race East Asian.
+
+***
+
+### [Toshinori Yagi - All Might - NPC - Hero Academia](https://www.nexusmods.com/stardewvalley/mods/6617)
+Author: AeolianMode
+
+**Toshinori Yagi - All Might** adds a new marriageable NPC, Toshinori, who is a gentle older man with a severe chronic illness. Although based on the character of the same name from My Hero Academia, no knowledge of the manga/anime is needed and parts of his story and character have been altered to suit the Stardew Valley universe. Please note the trigger warnings on the mod's page, as some aspects of his story may be distressing.
+
+***
+
+### [Custom NPC John](https://www.nexusmods.com/stardewvalley/mods/4500)
+Author: fellowclown
+
+**Custom NPC John** adds a new marriageable NPC, John, who is a older man moving from Zuzu City in the hopes of improving his physical and mental health. Shy and reserved, John takes time to warm up to strangers, but his unknown illness has taken a toll on him.
+
+***
+
+### [Custom NPC Nikolai](https://www.nexusmods.com/stardewvalley/mods/4882)
+Author: fellowclown
+
+**Custom NPC Nikolai** adds a new marriageable NPC, Nikolai, who is a goofy, extroverted man from the Fern Islands. Although he gets on well with many of the townspeople, particularly Sam and Abigail, and even helps to set up a new festival, he struggles with his mental illness.
+
+***
+
+### [Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)
+Authors: Rafseazz and Obamoose
+
+**Ridgeside Village** adds a new village located to the west of Pelican Town, accessible via cable car and with new forage, fish, festivals, and more. The village is home to 24 new NPCs, many of whom are people of colour from a wide variety of backgrounds, and the new villagers integrate with the vanilla game by visiting Pelican Town and attending its festivals.
 
 </details>
 
@@ -599,12 +708,29 @@ Author: KAYA
 
 ***
 
-## Accessibility
+## Non-Western Farm Animals
 
 <details>
 <summary>Show mods</summary>
 
+### [Indian Animal Pack](https://www.nexusmods.com/stardewvalley/mods/6941)
+Author: whitebalverines
+
+**Indian Animal Pack** changes the default farm animals to look like species commonly found in South Asia, including Indian runner ducks, Jamnapari goats, and black and brown dangi cattle. A BFAV version is also available.
+
 ***
+
+### [Asian Animal Pack](https://www.nexusmods.com/stardewvalley/mods/4518)
+Author: whitebalverines
+
+**Asian Animal Pack** changes the default farm animals to look like species commonly found in East Asia and South Asia, including Japanese quails, mandarin ducks, and belted zebu. A BFAV version is also available.
+
+***
+
+## Accessibility
+
+<details>
+<summary>Show mods</summary>
 
 ### [StardewSpeak](https://github.com/evfredericksen/StardewSpeak)
 Author: evfredericksen
