@@ -466,12 +466,16 @@ Author: Lemurkat
 
 **Professor Jasper Thomas** adds a new marriageable NPC, Jasper, who is a geologist and scholar studying the lost dwarven race. He lives in an apartment above the museum and has an extensive storyline. One of his optional portrait files makes him transmasculine, and a minor NPC in the same mod, Jasper's ex Cameron, is the same gender as the player, implying that Jasper may be bi or pansexual.
 
+**Requires:** TMXL, Custom NPC Fixes, and DaisyNiko's Tilesheets
+
 ***
 
 ### [Juliet and Jessie the Joja Clerks](https://www.nexusmods.com/stardewvalley/mods/6398)
 Author: Lemurkat
 
 **Juliet and Jessie** adds two new NPCs who work as shop clerks at JojaMart: Juliet, an irrepressible and sharp-tongued young woman, and her housemate Jessie, an empathetic older woman with a green thumb. Jessie is implied to be aromantic-asexual (confirmed by the mod author, with future events planned to expand on this in-game) and Juliet is female-leaning bisexual and becomes marriageable only after a certain point in her story.
+
+**Requires:** Anti-Social NPCs, Custom NPC Fixes, DaisyNiko's Tilesheets, Json Assets, and TMXL
 
 ***
 
@@ -480,12 +484,16 @@ Author: fellowclown
 
 **Custom NPC Lyell** adds a new marriageable NPC, Lyell Halkias, who is an older Black man from the Gotoro Empire with many secrets. He is quiet and prefers to keep to himself, tending to his chickens on his small farm. Part of his story involves a previous relationship with another man.
 
+**Requires:** Custom Music, Custom NPC Fixes, Custom NPC Exclusions, PyTK, and TMXL
+
 ***
 
 ### [Isla - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/6931)
 Author: PaperNautilus
 
 **Isla - Custom NPC** adds a new marriageable NPC, Isla, who is a water spirit living off the shore of Pelican Town's beach. She is a lover of music and poetry, and performs with the mermaid troupe at the Night Market. An optional file changes her appearance to be non-white (race unspecified) with light tan skin and narrow dark eyes.
+
+**Requires:** Custom NPC Fixes, Mail Framework Mod, PyTK, Spacecore, and TMXL
 
 ***
 
@@ -494,12 +502,16 @@ Author: whitebalverines
 
 **Custom NPC - Denver** adds a new marriageable NPC, Denver, who is easygoing and laidback but trying to deal with a secret complicated by the fact that Marlon of the Adventurer's Guild is their uncle. Denver has masculine or feminine portraits available and can be configured to use he/him or she/her pronouns, as well as having an optional romance storyline with another NPC by the same author, Cecilia. Optional portraits make them Mongolian to match DSV's Mongolian Marlon variant.
 
+**Requires:** Json Assets, Mail Framework Mod, PyTK, and TMXL
+
 ***
 
 ### [College Boy Mike - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/6288)
 Author: Brimini
 
 **College Boy Mike** adds a new marriageable NPC, Mike, who is an engineering student at Zuzu University living with his uncle, Gus. On the surface, he appears to be doing well, but a good friend will be able to help him when things start falling apart. Optional portraits make him Turkish to match DSV's Turkish Gus variant.
+
+**Requires:** PyTK and TMXL
 
 ***
 
@@ -510,10 +522,21 @@ Author: Zilsara
 
 ***
 
+### [Beatrice NPC](https://www.nexusmods.com/stardewvalley/mods/7042)
+Author: attonbomb
+
+**Beatrice NPC** adds a new NPC, Beatrice, an older Black woman who works as the keeper of East Scarpe's lighthouse. She always has a word of helpful advice or an ear for those who need someone to listen.
+
+**Requires:** Escape to East Scarpe
+
+***
+
 ### [The Stray Catfe](https://www.nexusmods.com/stardewvalley/mods/5533)
 Author: alistairweekend
 
 **The Stray Catfe** adds two new marriageable NPCs, twins Theo and Tabitha, who run a small cafe south of the Pelican Town bus stop. Although they're quite different in personality - Tabitha is upbeat and bubbly, while Theo is pragmatic and somewhat reserved - the two care for each other and work as business partners. Theo uses a wheelchair and optional portraits make the pair mixed-race East Asian.
+
+**Requires:** Custom NPC Fixes, Shop Tile Framework, PyTK, and TMXL
 
 ***
 
@@ -522,12 +545,16 @@ Author: AeolianMode
 
 **Toshinori Yagi - All Might** adds a new marriageable NPC, Toshinori, who is a gentle older man with a severe chronic illness. Although based on the character of the same name from My Hero Academia, no knowledge of the manga/anime is needed and parts of his story and character have been altered to suit the Stardew Valley universe. Please note the trigger warnings on the mod's page, as some aspects of his story may be distressing.
 
+**Requires:** Anti-Social NPCs, Custom NPC Fixes, Mail Framework Mod, PyTK, and TMXL
+
 ***
 
 ### [Custom NPC John](https://www.nexusmods.com/stardewvalley/mods/4500)
 Author: fellowclown
 
 **Custom NPC John** adds a new marriageable NPC, John, who is a older man moving from Zuzu City in the hopes of improving his physical and mental health. Shy and reserved, John takes time to warm up to strangers, but his unknown illness has taken a toll on him.
+
+**Requires:** Custom NPC Exclusions and TMXL
 
 ***
 
@@ -536,12 +563,16 @@ Author: fellowclown
 
 **Custom NPC Nikolai** adds a new marriageable NPC, Nikolai, who is a goofy, extroverted man from the Fern Islands. Although he gets on well with many of the townspeople, particularly Sam and Abigail, and even helps to set up a new festival, he struggles with his mental illness.
 
+**Requires:** Custom Music, Custom NPC Exclusions, Json Assets, Mail Framework Mod, Shop Tile Framework, and TMXL
+
 ***
 
 ### [Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)
 Authors: Rafseazz and Obamoose
 
 **Ridgeside Village** adds a new village located to the west of Pelican Town, accessible via cable car and with new forage, fish, festivals, and more. The village is home to 24 new NPCs, many of whom are people of colour from a wide variety of backgrounds, and the new villagers integrate with the vanilla game by visiting Pelican Town and attending its festivals.
+
+**Requires:** Anti-Social NPCs, Custom Music, Custom NPC Exclusions, Custom NPC Fixes, Json Assets, Event Repeater, Farm Type Manager, Shop Tile Framework, and TMXL
 
 </details>
 
