@@ -72,6 +72,7 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 * Custom NPC - Denver
 * College Boy Mike - Custom NPC
 * New NPC Mona
+* Beatrice NPC
 * Toshinori Yagi - All Might - NPC - Hero Academia
 * Custom NPC John
 * Custom NPC Nikolai
