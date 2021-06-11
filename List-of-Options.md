@@ -57,6 +57,8 @@ The **Additional Options** section contains detailed explanations of the various
 * [MaternitySprites](#maternitysprites)
 * [RandomFlowerQueen](#randomflowerqueen)
 * [Mermaids](#mermaids)
+* [MermaidPendants](#mermaidpendants)
+* [GiftTastesChange](#gifttasteschange)
 * [PlatonicNPCs](#platonicnpcs)
 * [AlexTattoos](#alextattoos)
 * [ClintScar](#clintscar)
@@ -845,11 +847,47 @@ This feature is similar to [Emyn's Diverse Mermaid Show](https://www.nexusmods.c
 
 </details>
 
+#### MermaidPendants
+<details>
+<summary>Description, options and preview</summary>
+
+Chooses whether or not fiancés and spouses will wear a mermaid pendant in their portraits after getting engaged or married. The pendant may not always be visible depending on the outfit.
+
+**Choices: `"true",  "false"`**
+
+| | |
+|:---:|:---:|
+| ![Modded plus-size Abigail wearing a mermaid pendant](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/mermaidpendant_abigail.png) | ![Modded non-Sikh Harvey wearing a mermaid pendant](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/mermaidpendant_harvey.png) |
+
+</details>
+
+#### GiftTastesChange
+<details>
+<summary>Description, options and preview</summary>
+
+Changes Sikh Harvey and Modded Jodi’s gift tastes so that all alcoholic drinks are now a disliked item, to reflect the fact that alcohol is prohibited for Sikh and Muslim people. If you are using [Custom Gift Dialogue Utility](https://www.nexusmods.com/stardewvalley/mods/7304), they will have custom dialogue if gifted with alcohol. This change is enabled by default, but the option to disable it is included for compatibility with other mods.
+
+**Choices: `"true",  "false"`**
+
+</details>
+
 #### PlatonicNPCs
 <details>
 <summary>Description, options and preview</summary>
 
-**This option will be available in version 2.4.0.**
+Chooses compatibility with [Platonic Partners and Friendships](https://www.nexusmods.com/stardewvalley/mods/8146) by Amaranthacyan for the characters selected to be platonic; if PPAF is not installed, it can be safely ignored. Any characters selected will have the blush removed from their love portraits and will have a unique platonic outfit for PPAF’s commitment ceremony.
+
+**Choices: `"Abigail",  "Emily”, “Haley”, “Leah”, “Maru”, “Penny”, “Alex”, “Elliott”, “Harvey”, “Sam”, “Sebastian”, “Shane”`**
+[**Note**: To use multiple options, type the options you want separated by a comma - e.g. “Abigail, Harvey, Leah, Shane”. To use none, leave the space blank.]
+
+| | | | |
+|:---:|:---:|:---:|:---:|
+| ![Non-platonic Latine Alex's love portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zAlex_PPAF_blush.png) | ![Platonic Latine Alex's love portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zAlex_PPAF_noblush.png) | ![Non-platonic Romani Haley's love portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHaley_PPAF_blush.png) | ![Platonic Romani Haley's love portrait](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHaley_PPAF_noblush.png) |
+
+| | | | | | |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| ![Abigail's commitment ceremony outfit](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zAbigail_PPAF_commit.png) | ![Emily's commitment ceremony outfit](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zEmily_PPAF_commit.png) | ![Haley's commitment ceremony outfit](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHaley_PPAF_commit.png) | ![Leah's commitment ceremony outfit](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zLeah_PPAF_commit.png) | ![Maru's commitment ceremony outfit](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zMaru_PPAF_commit.png) | ![Penny's commitment ceremony outfit](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zPenny_PPAF_commit.png) |
+| ![Alex's commitment ceremony outfit](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zAlex_PPAF_commit.png) | ![Elliott's commitment ceremony outfit](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zElliott_PPAF_commit.png) | ![Harvey's commitment ceremony outfit](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zHarvey_PPAF_commit.png) | ![Sam's commitment ceremony outfit](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSam_PPAF_commit.png) | ![Sebastian's commitment ceremony outfit](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSebastian_PPAF_commit.png) | ![Shane's commitment ceremony outfit](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zShane_PPAF_commit.png) |
 
 </details>
 
