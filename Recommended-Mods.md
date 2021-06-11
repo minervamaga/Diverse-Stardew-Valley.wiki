@@ -449,7 +449,6 @@ Author: kdau
 ## Custom NPCs
 
 This is a short list of NPCs who are LGBTQ+, people of colour, or who have physical or mental disabilities.
-
 <details>
 <summary>Show mods</summary>
 
