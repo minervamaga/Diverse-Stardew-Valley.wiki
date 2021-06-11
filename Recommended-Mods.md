@@ -314,6 +314,8 @@ Author: PatientAllison
 
 **Requires:** Json Assets
 
+</details>
+
 ***
 
 ## LGBTQ+ Items
