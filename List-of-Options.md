@@ -1052,11 +1052,11 @@ Chooses what outfit Maru wears while working in the hospital. If ‘noscrubs’ 
 #### SamEyes
 <details>
 <summary>Description, options and preview</summary>
-As vanilla Sam’s eyes are blue in his portrait but green in his sprites, Diverse Stardew Valley edits them to blue by default but offers an alternate option for green eyes. This is also available for Sam’s lighter modded variant, while an alternate dark blue option is available for his darker modded variant.
+As vanilla Sam’s eyes are blue in his portrait but green in his sprites, Diverse Stardew Valley edits them to blue by default but offers an alternate option for green eyes. This is also available for Sam’s lighter modded variant, while an alternate dark blue option is available for his darker modded variant. A heterochromia option is also available, where his left eye is the default colour and his right is the alternate.
 <br>
 <br>
 
-**Choices: `"default",  "alternate"`**
+**Choices: `"default",  "alternate", "heterochromia"`**
 
 | | | |
 |:---:|:---:|:---:|
@@ -1121,21 +1121,36 @@ Chooses whether Sebastian wears a helmet when he rides his motorbike or not. Thi
 [Back to top](#table-of-contents)
 </details>
 
-#### SebExtras
+#### SebGlasses
 <details>
 <summary>Description, options and preview</summary>
-Chooses whether or not Sebastian wears glasses and/or has a lip piercing and multiple ear piercings. Both can be used together. This option applies to all of Sebastian's variants.
+Chooses whether or not Sebastian wears glasses. If ‘dynamic’ is selected, he will only wear them in private.
 <br>
 <br>
 
-**Choices: `"glasses",  "piercings"`**
+**Choices: `"dynamic", "glasses",  "noglasses"`**
 
-**Note:** To use multiple options, type the options you want separated by a comma - e.g. `"glasses, piercings"`. To use none, leave the space blank.
+| |
+|:---:|
+| ![Sebastian's portrait with glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSebastian_portrait_glasses.png) ![Sebastian's character with glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSebastian_sprite_glasses.png) | 
+| `glasses` |
 
-| | |
-|:---:|:---:|
-| ![Sebastian's portrait with glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSebastian_portrait_glasses.png) ![Sebastian's character with glasses](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSebastian_sprite_glasses.png) | ![Sebastian's portrait with piercings](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSebastian_portrait_piercings.png) |
-| `glasses` | `piercings` (portrait only) |
+[Back to top](#table-of-contents)
+</details>
+
+#### SebPiercings
+<details>
+<summary>Description, options and preview</summary>
+Chooses whether or not Sebastian has lip and ear piercings.
+<br>
+<br>
+
+**Choices: `"piercings", "nopiercings"`**
+
+| |
+|:---:|
+|![Sebastian's portrait with piercings](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zSebastian_portrait_piercings.png) |
+| `piercings` (portrait only) |
 
 [Back to top](#table-of-contents)
 </details>
