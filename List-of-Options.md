@@ -73,7 +73,8 @@ The **Additional Options** section contains detailed explanations of the various
 * [SamExtras](#samextras)
 * [SamBinder](#sambinder)
 * [SebSafety](#sebsafety)
-* [SebExtras](#sebextras)
+* [SebGlasses](#sebglasses)
+* [SebPiercings](#sebpiercings)
 * [ShaneSelfCare](#shaneselfcare)
 * [WizardFamiliars](#wizardfamiliars)
 
