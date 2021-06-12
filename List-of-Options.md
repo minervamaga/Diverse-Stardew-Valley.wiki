@@ -904,7 +904,7 @@ Chooses whether or not Alex’s Samoan variant has traditional chest and shoulde
 
 | | |
 |:---:|:---:|
-| ![Alex's portrait without tattoos](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/zAlex_portrait_samoan.png) ![Alex's character without tattoos](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/Variants/zAlex_sprite_samoan.png) | ![Alex's portrait with tattoos](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zAlex_portrait_samoantattooed.png) ![Alex's character with tattoos](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zAlex_sprite_samoantattooed.png) |
+| ![Alex's portrait without tattoos](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zAlex_portrait_samoan.png) ![Alex's character without tattoos](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zAlex_sprite_samoan.png) | ![Alex's portrait with tattoos](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zAlex_portrait_samoantattooed.png) ![Alex's character with tattoos](https://github.com/minervamaga/Diverse-Stardew-Valley/blob/master/previews/AdditionalOptions/zAlex_sprite_samoantattooed.png) |
 | `notattoos` | `tattoos` |
 
 
