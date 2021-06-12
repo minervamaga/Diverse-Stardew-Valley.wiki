@@ -758,6 +758,8 @@ The Diverse Stardew Valley version of Wizard Rasmodius is Chinese. The Wizard ha
 
 The Wizard’s modded variant was created by DesertDove.
 
+[Note: DSV’s version of the Wizard conflicts with SVE. If you use SVE, you must set the Wizard to “off”.]
+
 **Choices: `"vanilla",  "modded",  "off"`**
 
 | | |
