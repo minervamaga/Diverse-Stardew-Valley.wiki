@@ -48,6 +48,7 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 * Multiple Spouses
 * Multiple Spouse Dialogs
 * Tia's Multiple Spouses Dialogue Pack
+* Sebastian Abigail and Farmer Poly Events
 * Poly-Friendly Events
 * Unique Jealousy Responses
 
@@ -405,6 +406,13 @@ Author: ceruleandeep
 Author: tiakall
 
 **Tia's Multiple Spouses Dialogue Pack** adds the chance that spouses married via Multiple Spouses will speak with one another when they are close together. Currently includes specific dialogue packs for Sam/Sebastian, Alex/Haley, Abigail/Emily, and Leah/Elliott.
+
+***
+
+### [Sebastian Abigail and Farmer Poly Events](https://www.nexusmods.com/stardewvalley/mods/8945)
+Author: zoedoll
+
+**Sebastian Abigail and Farmer Poly Events** adds two new events if the farmer is dating both Abigail and Sebastian where the three discuss their relationship. The events are also available if married to one of them. 
 
 ***
 
