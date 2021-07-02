@@ -30,7 +30,7 @@ We recommend downloading Diverse Stardew Valley from our [ModDrop page](https://
 <details>
 <summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Downloads#add-on-files">Add-On Files</a></summary>
 
-** [Abigail](#abigail)
+* [Abigail](#abigail)
   - Lavender's Plus-Size Vanilla Abigail
 * [Caroline](#caroline)
   - Alkanthe's Modded Green Hair Caroline
