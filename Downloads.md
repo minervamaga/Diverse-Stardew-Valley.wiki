@@ -89,7 +89,7 @@ If you're enjoying the mod, please visit our ModDrop page and endorse or leave a
 
 These are the main files needed to run the mod. 
 
-If you have never used Diverse Stardew Valley before or are upgrading from a version which is older than one update prior, download Diverse Stardew Valley Main and follow the instructions either in the read-me or at [Configuring the Mod](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Configuring-the-Mod). 
+If you have never used Diverse Stardew Valley before or are upgrading from a version which is older than one update prior, download Diverse Stardew Valley Main and follow the instructions either in the read-me or at [Configuring the Mod](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Configuring-the-Mod) and [List of Options](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options). 
 
 * [Diverse Stardew Valley Main]()
 
