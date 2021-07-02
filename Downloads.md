@@ -1,6 +1,8 @@
 🛠️ THIS PAGE IS UNDER CONSTRUCTION 🛠️
 
-We recommend downloading Diverse Stardew Valley from our [ModDrop page](https://www.moddrop.com/stardew-valley/mods/580603-diverse-stardew-valley-dsv-seasonal/), but for people who are unable or unwilling to do so, Diverse Stardew Valley and all additional files are also available to download here. If you're enjoying the mod, please visit our ModDrop page and endorse or leave a comment! If you find a bug or need help troubleshooting, please use the Bugs tab on ModDrop, the Issues tab on Github, or drop a message on our Discord server.
+We recommend downloading Diverse Stardew Valley from our [ModDrop page](https://www.moddrop.com/stardew-valley/mods/580603-diverse-stardew-valley-dsv-seasonal/), but for people who are unable or unwilling to do so, Diverse Stardew Valley and all additional files are also available to download here. Specific details about each of these files can be found on the [List of Options](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options) and [Add-Ons and Compatibility](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility) pages.
+
+If you're enjoying the mod, please visit our ModDrop page and endorse or leave a comment! If you find a bug or need help troubleshooting, please use the Bugs tab on ModDrop, the Issues tab on Github, or drop a message on our Discord server.
 
 # Table of Contents
 
@@ -30,6 +32,7 @@ We recommend downloading Diverse Stardew Valley from our [ModDrop page](https://
 <details>
 <summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Downloads#add-on-files">Add-On Files</a></summary>
 
+* Alternate Wedding Outfits
 * [Abigail](#abigail)
   - Lavender's Plus-Size Vanilla Abigail
 * [Caroline](#caroline)
@@ -76,3 +79,5 @@ We recommend downloading Diverse Stardew Valley from our [ModDrop page](https://
   - Airyn's Long-haired Tongan Willy (Disabled)
 
 </details>
+
+***
