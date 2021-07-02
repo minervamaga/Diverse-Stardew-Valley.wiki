@@ -103,7 +103,7 @@ If you are an Android player or if you find that the main mod causes lag, downlo
 
 If you want the diverse character variants but don't want seasonal & festival outfits, download DSV Non-Seasonal.
 
-* [DSV Non-Seasonal]()
+* [DSV Non-Seasonal](https://www.dropbox.com/s/156lielvh97tab9/DSV-CP-NonSeasonal-1-0-0.zip?dl=0)
 
 If you want to see the read-me without downloading the main mod, download Downloadable Read-Me for DSV.
 
