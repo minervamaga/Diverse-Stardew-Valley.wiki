@@ -143,13 +143,13 @@ These are files needed to ensure compatibility between Diverse Stardew Valley an
 
 These are files that add new wedding outfits or character variants which were not included in the main Diverse Stardew Valley mod for scope or size reasons. Please see [Add-Ons and Compatibility](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility) for more information.
 
-* [Alternate Wedding Outfits](https://www.dropbox.com/s/llzt1okdfj1pvae/DSV-CP-WeddingAlts-1-2-0.zip?dl=0)
+* [Alternate Wedding Outfits](https://www.dropbox.com/s/y5ji2v1pjmd5xso/%5BCP%5D%20Diverse%20Stardew%20Valley%20Wedding%20Add-ons.zip?dl=0)
 
 * Abigail
-  - [Lavender's Plus-Size Vanilla Abigail](https://www.dropbox.com/s/xwu6ptz1a6yaswt/%5BCP%5D%20%5BAbigail%5D%20Plus-Size%20Vanilla%20Abigail%20by%20Lavender.zip?dl=0)
+  - [Lavender's Plus-Size Vanilla Abigail](https://www.dropbox.com/s/7xuckugxmo32ru0/%5BCP%5D%20%5BAbigail%5D%20Plus-Size%20Vanilla%20Abigail%20by%20Lavender.zip?dl=0)
 
 * Caroline
-  - [Alkanthe's Modded Green Hair Caroline](https://www.dropbox.com/s/5dobkrjcjifpkoy/%5BCP%5D%20%5BCaroline%5D%20Modded%20Green%20Hair%20Caroline%20by%20Alkanthe.zip?dl=0)
+  - [Alkanthe's Modded Green Hair Caroline](https://www.dropbox.com/s/33g12xaiudf52bo/%5BCP%5D%20%5BCaroline%5D%20Modded%20Green%20Hair%20Caroline%20by%20Alkanthe.zip?dl=0)
   - [Airyn's Vanilla Brown Hair Caroline](https://www.dropbox.com/s/eylg40j1bocx9be/%5BCP%5D%20%5BCaroline%5D%20Vanilla%20Natural%20Hair%20Caroline%20by%20Airyn.zip?dl=0)
 
 * Elliott
