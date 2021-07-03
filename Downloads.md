@@ -186,7 +186,7 @@ These are files that add new wedding outfits or character variants which were no
   - [Rubyquester's Maru with Twists](https://www.dropbox.com/s/p08olc3laeo8l7r/%5BCP%5D%20%5BMaru%5D%20Maru%20with%20Twists%20by%20Rubyquester.zip?dl=0)
 
 * Pam
-  - [Siv's Younger Pam](https://www.dropbox.com/s/fbrou81nm8eac2a/%5BCP%5D%20%5BPam%5D%20Younger%20Pam%20by%20Siv.zip?dl=0)
+  - [Siv's Younger Pam](https://www.dropbox.com/s/hucfiy64s92u9cb/%5BCP%5D%20%5BPam%5D%20Younger%20Pam%20by%20Siv.zip?dl=0)
 
 * Penny
   - [bitty-bee's Brunette Penny](https://www.dropbox.com/s/hea16jgl1vkdll6/%5BCP%5D%20%5BPenny%5D%20Brunette%20Penny%20by%20Bitty-bee.zip?dl=0)
