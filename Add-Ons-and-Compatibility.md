@@ -1,4 +1,4 @@
-Diverse Stardew Valley offers additional content and compatibility with various mods. This page details the available options.
+Diverse Stardew Valley offers additional content and compatibility with various mods. This page details the available options. Download links for add-on packs have been moved to the [Downloads](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Downloads) page.
 
 # Table of Contents
 
