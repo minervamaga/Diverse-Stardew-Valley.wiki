@@ -823,7 +823,7 @@ An alternate variant of disabled Tongan Willy with long hair.
 
 **Artist: Airyn**
 
-An alternate variant of the vanilla Wizard with a more handsome but still age-appropriate appearance. Sprites are the same as standard vanilla Wizard. Compatible with Romanceable Rasmodius and Looking for Love (see config settings).
+An alternate variant of the vanilla Wizard with a more handsome but still age-appropriate appearance from Airyn's [Handsome Mature Wizard](https://www.moddrop.com/stardew-valley/mods/985557-handsome-mature-wizard). Sprites are the same as standard vanilla Wizard. Compatible with Romanceable Rasmodius and Looking for Love (see config settings).
 
 ![image of Handsome Mature Wizard portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AirynWizard_portrait.png) ![image of vanilla Wizard sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AirynWizard_sprite.png)
 
