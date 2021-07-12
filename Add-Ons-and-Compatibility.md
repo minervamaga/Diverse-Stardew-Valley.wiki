@@ -809,6 +809,10 @@ An alternate variant of disabled Tongan Willy with long hair.
 
 ![image of Long-hair Disabled Willy portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zwilly_portrait_tonganlongdisabled.png) ![image of Long-hair Disabled Willy sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zwilly_sprite_tonganlongdisabled.png)
 
+[Back to top](#table-of-contents)
+
+</details>
+
 ***
 
 ## Wizard
