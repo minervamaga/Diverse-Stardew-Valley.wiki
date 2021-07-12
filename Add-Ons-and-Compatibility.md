@@ -807,6 +807,22 @@ An alternate variant of disabled Tongan Willy with long hair.
 
 ![image of Long-hair Disabled Willy portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zwilly_portrait_tonganlongdisabled.png) ![image of Long-hair Disabled Willy sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/zwilly_sprite_tonganlongdisabled.png)
 
+***
+
+## Wizard
+
+#### Airyn's Handsome Mature Wizard
+<details>
+<summary>Show details</summary>
+
+**Artist: Airyn**
+
+An alternate variant of the vanilla Wizard with a more handsome but still age-appropriate appearance. Sprites are the same as standard vanilla Wizard. Compatible with Romanceable Rasmodius and Looking for Love (see config settings).
+
+![image of Handsome Mature Wizar portrait](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AirynWizard_portrait.png) ![image of vanilla Wizard sprite](https://raw.githubusercontent.com/minervamaga/Diverse-Stardew-Valley/master/previews/Addons/AirynWizard_sprite.png)
+
+</details>
+
 [Back to top](#table-of-contents)
 
 </details>
