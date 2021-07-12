@@ -51,6 +51,8 @@ Diverse Stardew Valley offers additional content and compatibility with various 
 * [Willy](#willy)
   - Airyn's Long-haired Tongan Willy (Abled)
   - Airyn's Long-haired Tongan Willy (Disabled)
+* [Wizard](#wizard)
+  - Airyn's Handsome Mature Wizard
 
 </details>
 
