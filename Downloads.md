@@ -75,6 +75,8 @@ If you're enjoying the mod, please visit our ModDrop page and endorse or leave a
 * Willy
   - Airyn's Long-haired Tongan Willy (Abled)
   - Airyn's Long-haired Tongan Willy (Disabled)
+* Wizard
+  - Airyn's Handsome Mature Wizard
 
 </details>
 
@@ -204,5 +206,8 @@ These are files that add new wedding outfits or character variants which were no
 * Willy
   - [Airyn's Long-haired Tongan Willy (Abled)](https://www.dropbox.com/s/4ikbb7a846u7jd0/%5BCP%5D%20%5BWilly%5D%20Long-Hair%20Tongan%20Willy%20Abled%20by%20Airyn.zip?dl=0)
   - [Airyn's Long-haired Tongan Willy (Disabled)](https://www.dropbox.com/s/8nelxy96eb2mxl7/%5BCP%5D%20%5BWilly%5D%20Long-Hair%20Tongan%20Willy%20Disabled%20by%20Airyn.zip?dl=0)
+
+* Wizard
+  - [Airyn's Handsome Mature Wizard](https://www.dropbox.com/s/1v4way9tux8w1hy/%5BCP%5D%20%5BWizard%5D%20Handsome%20Mature%20Wizard%20by%20Airyn.zip?dl=0)
 
 </details>
