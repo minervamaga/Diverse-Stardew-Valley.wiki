@@ -37,8 +37,11 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 * Autistic Pride Flags for Custom Furniture
 * BananaBlaze187's Pride Flags for Custom Furniture
 * Macrame Pride Wall Hangings for Custom Furniture
+* Lumisteria Flower Pride Banner
 * LGBT Pride Shirts for Your Farmer
+* Prismatic Pride
 * JA Colorful Tulip Pride Edition
+* Pride Pastries
 
 </details>
 
@@ -361,6 +364,15 @@ Author: Mixter Moro
 
 ***
 
+### [Prismatic Pride](https://www.nexusmods.com/stardewvalley/mods/9019)
+Author: kdau
+
+**Prismatic Pride** edits the prismatic clothing items so that they cycle through the colours of a configurable pride flag.
+
+**Requires:** Json Assets
+
+***
+
 ### [Macrame Pride Wall Hangings for Custom Furniture](https://www.nexusmods.com/stardewvalley/mods/4148)
 Author: Mycenia
 
@@ -370,10 +382,28 @@ Author: Mycenia
 
 ***
 
+### [Lumisteria Flower Pride Banner](https://www.nexusmods.com/stardewvalley/mods/9021)
+Author: Lumisteria
+
+**Lumisteria Flower Pride Banner** adds a selection of floral banner wall hangings, inspired by the LGBTQ+ flags, for the player's house.
+
+**Requires:** Custom Furniture
+
+***
+
 ### [JA Colorful Tulip Pride Edition](https://www.nexusmods.com/stardewvalley/mods/6091)
 Author: KAYA
 
 **Colorful Tulip Pride Edition** adds tulip seed packets that bloom in a variety of colours matching a particular LGBTQ+ pride flag.
+
+**Requires:** Json Assets
+
+***
+
+### [Pride Pastries](https://www.nexusmods.com/stardewvalley/mods/9039)
+Author: acearohippo
+
+**Pride Pastries** adds new pride-flag-themed food items such as cheesecake, cookies, donuts, smoothies, ice cream, waffles, sodas, and the ingredients necessary to cook them.
 
 **Requires:** Json Assets
 
