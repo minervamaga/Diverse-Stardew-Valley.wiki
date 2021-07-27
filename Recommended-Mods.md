@@ -261,7 +261,7 @@ Author: CherryChain
 ### [Platonic Partners and Friendships](https://www.nexusmods.com/stardewvalley/mods/8146)
 Author: Amaranthacyan
 
-**Platonic Partners and Relationships** allows the player to have a platonic relationship with selected marriage candidates and edits dialogue and heart events to be consistent with a close friendship. Players are also able to have a platonic partnership as an alternative to marriage, with a wide variety of customisable options. Recommended to use alongside Platonic Relationships and compatible with Gender Neutrality, amongst others.
+**Platonic Partners and Relationships** allows the player to have a platonic relationship with selected marriage candidates and edits dialogue and heart events to be consistent with a close friendship. Players are also able to have a platonic partnership as an alternative to marriage, with a wide variety of customisable options. Recommended to use alongside Platonic Relationships and compatible with Gender Neutrality, amongst others. Compatible with Multiple Spouses.
 
 **Requires:** Custom Fixed Dialogue
 
@@ -270,7 +270,7 @@ Author: Amaranthacyan
 ### [No Cooties](https://www.nexusmods.com/stardewvalley/mods/9000)
 Author: ceruleandeep
 
-**No Cooties** changes the default kiss and heart emote with the player's spouse to instead be a hug and a smile emote, designed to be used alongside Platonic Partners and Friendships for housemates and aromantic relationships.
+**No Cooties** changes the default kiss and heart emote with the player's spouse to instead be a hug and a smile emote, designed to be used alongside Platonic Partners and Friendships for housemates and aromantic relationships. Compatible with Multiple Spouses.
 
 ***
 
