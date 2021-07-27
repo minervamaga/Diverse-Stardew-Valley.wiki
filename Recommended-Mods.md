@@ -19,6 +19,7 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 * Gender Neutrality Mod
 * Platonic Relationships
 * Platonic Partners and Friendships
+* No Cooties
 * Rival Events for Maru and Penny - Optional Poly
 * Rival Events for Sam and Sebastian
 * Life Cycle
@@ -263,6 +264,13 @@ Author: Amaranthacyan
 **Platonic Partners and Relationships** allows the player to have a platonic relationship with selected marriage candidates and edits dialogue and heart events to be consistent with a close friendship. Players are also able to have a platonic partnership as an alternative to marriage, with a wide variety of customisable options. Recommended to use alongside Platonic Relationships and compatible with Gender Neutrality, amongst others.
 
 **Requires:** Custom Fixed Dialogue
+
+***
+
+### [No Cooties](https://www.nexusmods.com/stardewvalley/mods/9000)
+Author: ceruleandeep
+
+**No Cooties** changes the default kiss and heart emote with the player's spouse to instead be a hug and a smile emote, designed to be used alongside Platonic Partners and Friendships for housemates and aromantic relationships.
 
 ***
 
