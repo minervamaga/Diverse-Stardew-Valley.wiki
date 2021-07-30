@@ -78,10 +78,11 @@ Here are some mod suggestions from the DSV team to further improve and expand di
 * College Boy Mike - Custom NPC
 * New NPC Mona
 * Beatrice NPC
+* The Stray Catfe - Beta
+* Shouko Nishimiya NPC
 * Toshinori Yagi - All Might - NPC - Hero Academia
 * Custom NPC John
 * Custom NPC Nikolai
-* The Stray Catfe - Beta
 * Ridgeside Village
 
 </details>
@@ -583,6 +584,13 @@ Author: alistairweekend
 **The Stray Catfe** adds two new marriageable NPCs, twins Theo and Tabitha, who run a small cafe south of the Pelican Town bus stop. Although they're quite different in personality - Tabitha is upbeat and bubbly, while Theo is pragmatic and somewhat reserved - the two care for each other and work as business partners. Theo uses a wheelchair and optional portraits make the pair mixed-race East Asian.
 
 **Requires:** Custom NPC Fixes, Shop Tile Framework, PyTK, and TMXL
+
+***
+
+### [Shouko Nishimiya NPC](https://www.nexusmods.com/stardewvalley/mods/5511)
+Author: Arcane
+
+**Shouko Nishimiya NPC** adds a new NPC, Shouko, a young Deaf woman who is staying with Pierre, Caroline, and Abigail as her host family. The player interacts with her via their initially rusty sign language skills, slowly improving their ability to communicate with her as they become friends. Based on the character by the same name from [Koe no Katachi](https://en.wikipedia.org/wiki/A_Silent_Voice_(film)).
 
 ***
 
