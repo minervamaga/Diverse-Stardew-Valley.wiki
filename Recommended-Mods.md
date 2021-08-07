@@ -275,14 +275,14 @@ Author: ceruleandeep
 
 ***
 
-### [Rival Events for Maru and Penny - Optional Poly](https://www.nexusmods.com/stardewvalley/mods/3857)
+### [Rival Events for Maru and Penny - Optional Poly](https://community.playstarbound.com/threads/updated-rival-events-for-maru-and-penny-now-includes-poly-options.154635/)
 Author: brinthehufflepuff
 
 **Rival Events for Maru and Penny** adds 6 new events for Maru and Penny where they become a couple over time. Includes options for the player to join them in a polyamorous relationship.
 
 ***
 
-### [Rival Events for Sam and Sebastian](https://www.nexusmods.com/stardewvalley/mods/4088/)
+### [Rival Events for Sam and Sebastian](https://community.playstarbound.com/threads/rival-events-for-sam-and-sebastian.155517/)
 Author: brinthehufflepuff
 
 **Rival Events for Sam and Sebastian** adds 6 new events for Sam and Sebastian where they become a couple over time.
@@ -400,7 +400,7 @@ Author: Lumisteria
 
 ***
 
-### [JA Colorful Tulip Pride Edition](https://www.nexusmods.com/stardewvalley/mods/6091)
+### [JA Colorful Tulip Pride Edition](https://kayainsdv.postype.com/post/10227438)
 Author: KAYA
 
 **Colorful Tulip Pride Edition** adds tulip seed packets that bloom in a variety of colours matching a particular LGBTQ+ pride flag.
@@ -766,7 +766,7 @@ Author: Bonster
 
 ***
 
-### [Kaya Jam and South Asia Dessert](https://www.nexusmods.com/stardewvalley/mods/8831)
+### [Kaya Jam and South Asia Dessert](https://kayainsdv.postype.com/post/10330397)
 Author: KAYA
 
 **Kaya Jam and South Asia Dessert** adds 4 new recipes from South and South-East Asia.
@@ -775,7 +775,7 @@ Author: KAYA
 
 ***
 
-### [Regional Cuisine Korean Preserves](https://www.nexusmods.com/stardewvalley/mods/6325)
+### [Regional Cuisine Korean Preserves](https://kayainsdv.postype.com/post/10242650)
 Author: KAYA
 
 **Regional Cuisine Korean Preserves** adds 10 new artisan machines and 27 new artisan goods from traditional Korean cuisine.
@@ -784,7 +784,7 @@ Author: KAYA
 
 ***
 
-### [Korea Blossom](https://www.nexusmods.com/stardewvalley/mods/6064)
+### [Korea Blossom](https://kayainsdv.postype.com/post/10224305)
 Author: KAYA
 
 **Korea Blossom** adds 27 new crops & trees with flowers from East and North-East Asia, particularly Korea. It also includes 2 new recipes and giant crops.
