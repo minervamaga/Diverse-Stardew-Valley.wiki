@@ -511,7 +511,7 @@ Author: EssGee
 ### [Professor Jasper Thomas](https://www.nexusmods.com/stardewvalley/mods/5599)
 Author: Lemurkat
 
-**Professor Jasper Thomas** adds a new marriageable NPC, Jasper, who is a geologist and scholar studying the lost dwarven race. He lives in an apartment above the museum and has an extensive storyline. One of his optional portrait files makes him transmasculine, and a minor NPC in the same mod, Jasper's ex Cameron, is the same gender as the player, implying that Jasper may be bi or pansexual.
+**Professor Jasper Thomas** adds a new marriageable NPC, Jasper, who is a geologist and scholar studying the lost dwarven race. He lives in an apartment above the museum and has an extensive storyline. One of his optional portrait files makes him transmasculine; a minor NPC in the same mod, Jasper's ex Cameron, is the same gender as the player, implying that Jasper may be bi or pansexual; and part of his storyline involves coming to terms with a physical disability.
 
 **Requires:** TMXL, Custom NPC Fixes, and DaisyNiko's Tilesheets
 
@@ -566,6 +566,20 @@ Author: Brimini
 Author: Zilsara
 
 **New NPC Mona** adds a new marriageable NPC, Mona, who is a refugee from the Gotoro Empire staying with Emily and Haley while she is trying to work things out. She loves reading and works alongside Gunther, helping him with the library.
+
+***
+
+### [Jade NPC](https://www.nexusmods.com/stardewvalley/mods/5559)
+Author: malic
+
+**Jade NPC** adds a new marriageable NPC, Jade, a young Han Hwech'in woman who is an entomologist and lover of all things magical. If Juliet & Jessie the Joja Clerks is also installed, she will live with them and she also has interactions with many other mods.***
+
+***
+
+### [Leilani (NPC for Ridgeside Village)](https://www.nexusmods.com/stardewvalley/mods/9375)
+Author: Zoedoll
+
+**Leilani (NPC for Ridgeside Village)** edits Ridgeside Village so that Leilani, Keahi's mother and Pika's wife, is not dead and is instead a non-friendable NPC. She works abroad as a researcher for most of the year, but visits Pelican Town and Ridgeside Village during summer to spend time with her family.
 
 ***
 
@@ -648,6 +662,13 @@ Author: infinity0001
 Author: Isilily
 
 **No More Dialogue Differences** changes dialogue for many NPCs to remove unnecessary differences for a male or female player-character, removes heteronormative comments implying that a non-heterosexual relationship is unusual, and removes dialogue about a female player being pregnant or giving birth. Some of these edits have been included as part of Gender Neutrality.
+
+***
+
+### [Harvey Apologizes](https://www.nexusmods.com/stardewvalley/mods/9433)
+Author: Lumisteria
+
+**Harvey Apologizes** adds a followup letter and event if during Harvey's 2 heart event, you agree with George that he knows what's best for his body. It does not remove the loss of friendship points with Harvey, but involves Harvey reflecting on the event and his decisions as a doctor.
 
 ***
 
