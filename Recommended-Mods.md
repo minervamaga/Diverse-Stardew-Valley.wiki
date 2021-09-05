@@ -572,7 +572,7 @@ Author: Zilsara
 ### [Jade NPC](https://www.nexusmods.com/stardewvalley/mods/5559)
 Author: malic
 
-**Jade NPC** adds a new marriageable NPC, Jade, a young Han Hwech'in woman who is an entomologist and lover of all things magical. If Juliet & Jessie the Joja Clerks is also installed, she will live with them and she also has interactions with many other mods.
+**Jade NPC** adds a new marriageable NPC, Jade, an entomologist and lover of all things magical. If Juliet & Jessie the Joja Clerks is also installed, she will live with them and she also has interactions with many other mods. In her default portraits she is Han Chinese, while an alternate portrait set by Airyn makes her Han Hwech'in.
 
 ***
 
