@@ -996,6 +996,19 @@ Authors: Omegasis (Fall 28 Snow Day)
 
 ***
 
+### [Isla - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/6931) 
+Authors: PaperNautilus
+<details>
+<summary>Show details</summary>
+
+**Isla - Custom NPC** adds a new custom NPC, Isla, and also makes slight changes to the mermaid show. Diverse Stardew Valley will automatically detect if Isla is installed and disable some of its mermaid edits so that Isla's changes will apply instead. No configuration is needed.
+
+[Back to top](#table-of-contents)
+
+</details>
+
+***
+
 ### [Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286) 
 Authors: Rafseazz and the RSV Team
 <details>
