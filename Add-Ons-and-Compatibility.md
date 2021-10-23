@@ -80,7 +80,6 @@ Diverse Stardew Valley offers additional content and compatibility with various 
   * [Romanceable Rasmodius](#romanceable-rasmodius)
   * [Rival Events for Sam and Sebastian](#rival-events-for-sam-and-sebastian)
   * [Museum Expansion](#museum-expansion)
-  * [Gunther to NPC](#gunther-to-npc) (Work-In-Progress)
   * [Looking For Love](#looking-for-love) (Work-In-Progress)
   * [Mister Ginger](#mister-ginger) (Work-In-Progress)
   * [Ranch Expansion](#ranch-expansion) (Work-In-Progress)
