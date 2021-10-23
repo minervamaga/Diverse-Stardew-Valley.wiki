@@ -1148,26 +1148,6 @@ Choices in "DSV for Museum Expansion":
 
 ***
 
-### [Gunther to NPC](https://www.nexusmods.com/stardewvalley/mods/6992) (Work-In-Progress)
-Author: ChicoLopes
-<details>
-<summary>Show details</summary>
-
-**Gunther to NPC** turns Gunther into a full, non-marriageable NPC and expands on his character. DSV’s compatibility patch enables seasonal outfits for Gunther to NPC’s version of Gunther; either modded or vanilla Gunther can be selected in the configuration options.
-
-Gunther to NPC is incompatible with Make Gunther Real and Museum Expansion and the DSV patches for these two mods cannot be used together.
-
-To use Gunther to NPC, set Gunther to **`"off"`** in Diverse Stardew Valley’s **`config.json`**.
-
-Choices in "DSV for Gunther to NPC":
-* **`GuntherVariant: "modded", "vanilla"`**
-
-[Back to top](#table-of-contents)
-
-</details>
-
-***
-
 ### [Looking for Love](https://www.nexusmods.com/stardewvalley/mods/3054) (Work-In-Progress)
 Authors: Sivolobwho & Foggywizard
 <details>
