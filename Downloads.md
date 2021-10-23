@@ -189,7 +189,7 @@ These are files that add new wedding outfits or character variants which were no
   - [Siv's Younger Pam](https://www.dropbox.com/s/hucfiy64s92u9cb/%5BCP%5D%20%5BPam%5D%20Younger%20Pam%20by%20Siv.zip?dl=0)
 
 * Penny
-  - [bitty-bee's Brunette Penny](https://www.dropbox.com/s/heyumki56cj9a22/%5BCP%5D%20%5BPenny%5D%20Brunette%20Penny%20by%20Bitty-bee.zip?dl=0)
+  - [bitty-bee's Brunette Penny](https://www.dropbox.com/s/lfss4wvygx7zwny/%5BCP%5D%20%5BPenny%5D%20Brunette%20Penny%20by%20Bitty-bee.zip?dl=0)
 
 * Sam
   - [Ches's Sam](https://www.dropbox.com/s/91dbpby7gxegr0e/%5BCP%5D%20%5BSam%5D%20Sam%20by%20Ches.zip?dl=0)
