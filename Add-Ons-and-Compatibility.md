@@ -75,6 +75,7 @@ Diverse Stardew Valley offers additional content and compatibility with various 
   * [Ridgeside Village](#ridgeside-village)
   * [Platonic Partners and Friendships](#platonic-partners-and-friendships)
 * [**Downloadable Compatibility Patches**](#downloadable-compatibility-patches)
+  * [Ridgeside Village](#ridgeside-village)
   * [Make Gunther Real](#make-gunther-real)
   * [Make Marlon Real](#make-marlon-real)
   * [Romanceable Rasmodius](#romanceable-rasmodius)
