@@ -7,11 +7,11 @@ If you're enjoying the mod, please visit our ModDrop page and endorse or leave a
 <details>
 <summary><b><a href="https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Downloads#main-files">Main Files</a></summary>
 
-* Diverse Stardew Valley Main
-* DSV Update Files Only
-* DSV Lightweight
-* DSV Non-Seasonal
-* Downloadable Read-Me for DSV
+* Diverse Stardew Valley Main [2.7.0]
+* DSV Update Files Only [2.7.0]
+* DSV Lightweight [1.1.0]
+* DSV Non-Seasonal [1.0.0]
+* Downloadable Read-Me for DSV [2.7.0]
 
 </details>
 
@@ -91,15 +91,15 @@ These are the main files needed to run the mod.
 
 If you have never used Diverse Stardew Valley before or are upgrading from a version which is older than the previous update, download Diverse Stardew Valley Main and follow the instructions either in the read-me or at [Configuring the Mod](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Configuring-the-Mod) and [List of Options](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/List-of-options). 
 
-* [Diverse Stardew Valley Main](https://www.dropbox.com/s/0d5dbu6kk0i6uh7/DSV-CP-2-6-1.zip?dl=0)
+* [Diverse Stardew Valley Main](https://www.dropbox.com/s/opxcyzshu1uwtl1/DSV-CP-2-7-0.zip?dl=0)
 
 If you are updating from the previous version, download DSV Update Files Only and overwrite your current mod files, unless otherwise noted.
 
-* [DSV Update Files Only](https://www.dropbox.com/s/fvy9f7jwelkq0bz/DSV-CP-2-6-1-UpdateOnly.zip?dl=0)
+* [DSV Update Files Only](https://www.dropbox.com/s/4qd7zi49bvfkykv/DSV-CP-2-7-0-UpdateFilesOnly.zip?dl=0)
 
 If you are an Android player or if you find that the main mod causes lag, download DSV Lightweight.
 
-* [DSV Lightweight](https://www.dropbox.com/s/54sikbw0k6ij4vh/DSV-CP-Lightweight-1-0-0.zip?dl=0)
+* [DSV Lightweight](https://www.dropbox.com/s/jhv6ios6gnrjy0o/DSV-CP-Lightweight-1-1-0.zip?dl=0)
 
 If you want the diverse character variants but don't want seasonal & festival outfits, download DSV Non-Seasonal.
 
@@ -107,7 +107,7 @@ If you want the diverse character variants but don't want seasonal & festival ou
 
 If you want to see the read-me without downloading the main mod, download Downloadable Read-Me for DSV.
 
-* [Downloadable Read-Me for DSV](https://www.dropbox.com/s/mkp20p7253cke56/DSV-CP-2-6-0-ReadMe.zip?dl=0)
+* [Downloadable Read-Me for DSV](https://www.dropbox.com/s/mezrr32ucs1fpb6/DSV-CP-2-7-0-Readme.zip?dl=0)
 
 </details>
 
@@ -120,9 +120,11 @@ If you want to see the read-me without downloading the main mod, download Downlo
 
 These are files needed to ensure compatibility between Diverse Stardew Valley and certain other mods. Please see [Add-Ons and Compatibility](https://github.com/minervamaga/Diverse-Stardew-Valley/wiki/Add-Ons-and-Compatibility) for more information.
 
-* [Make Gunther Real](https://www.dropbox.com/s/ijikxwid446w4n8/DSV-CP-MakeGuntherReal-1-0-0.zip?dl=0)
+* [Ridgeside Village](https://www.dropbox.com/s/153ma3lz0254wy3/DSV-CP-Ridgeside-1-0-0.zip?dl=0)
 
-* [Make Marlon Real](https://www.dropbox.com/s/bkvrcoyss7c175w/DSV-CP-MakeMarlonReal-1-0-0.zip?dl=0)
+* [Make Gunther Real](https://www.dropbox.com/s/fk9trxseaeh98yj/DSV-CP-MakeGuntherReal-1-1-0.zip?dl=0)
+
+* [Make Marlon Real](https://www.dropbox.com/s/en1qx0wjwpv4b2q/DSV-CP-MakeMarlonReal-1-1-0.zip?dl=0)
 
 * [Romanceable Rasmodius](https://www.dropbox.com/s/t2jle1i7ocaq1mt/DSV-CP-RomanceableRasmodius-1-0-0.zip?dl=0)
 
