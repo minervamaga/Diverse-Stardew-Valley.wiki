@@ -115,9 +115,9 @@ The original modded straight-size version of Abigail was created by notsnufffie,
 <details>
 <summary>Show options and preview</summary>
 
-Alex has two Diverse Stardew Valley variants, along with his grandparents, George and Evelyn. He is either Samoan or Latino, and his Samoan variant has an option for a traditional Samoan shoulder and chest tattoo in Additional Options.
+Alex has two Diverse Stardew Valley variants, along with his grandparents, George and Evelyn. He is either Samoan or Mexican, and his Samoan variant has an option for a traditional Samoan shoulder and chest tattoo in Additional Options.
 
-The Samoan version of Alex was created by notsnufffie; the Latino version was created by Lavender; Samoan Alex's tattoos were created by Airyn.
+The Samoan version of Alex was created by notsnufffie; the Mexican version was created by Lavender; Samoan Alex's tattoos were created by Airyn.
 
 **Choices: `"vanilla",  "latine",  "samoan",  "off"`**
 
@@ -224,9 +224,9 @@ The Black variant of Emily was created by notsnufffie and Acerbicon, while the R
 <details>
 <summary>Show options and preview</summary>
 
-Evelyn has two Diverse Stardew Valley variants, along with her husband George and grandson Alex. She is either Samoan or Latina.
+Evelyn has two Diverse Stardew Valley variants, along with her husband George and grandson Alex. She is either Samoan or Mexican.
 
-Both the Samoan and the Latina variants were created by Airyn.
+Both the Samoan and the Mexican variants were created by Airyn.
 
 **Choices: `"vanilla",  "latine",  "samoan",  "off"`**
 
@@ -242,9 +242,9 @@ Both the Samoan and the Latina variants were created by Airyn.
 <details>
 <summary>Show options and preview</summary>
 
-George has two Diverse Stardew Valley variants, along with his wife Evelyn and grandson Alex. He is either Samoan or Latino. George has the option of being bearded, clean-shaven, or seasonally bearded in Additional Options.
+George has two Diverse Stardew Valley variants, along with his wife Evelyn and grandson Alex. He is either Samoan or Mexican. George has the option of being bearded, clean-shaven, or seasonally bearded in Additional Options.
 
-His Samoan variant was created by tenthousandcats, while the Latino variant was created by Airyn.
+His Samoan variant was created by tenthousandcats, while the Mexican variant was created by Airyn.
 
 **Choices: `"vanilla",  "latine",  "samoan",  "off"`**
 
@@ -334,7 +334,7 @@ The Sikh version of Harvey was created by notsnufffie and the non-Sikh variant b
 <details>
 <summary>Show options and preview</summary>
 
-Jas is Afro-Latina and lives with her aunt Marnie and godfather Shane, who are both Latine.
+Jas is Afro-Latina Ecuadorian and lives with her aunt Marnie and godfather Shane, who are both Ecuadorian.
 
 The DSV variant of Jas was created by tenthousandcats based on daeranilen’s work.
 
@@ -446,7 +446,7 @@ Lewis’s modded variant was created by Airyn.
 The Diverse Stardew Valley version of Linus has a seizure alert service dog, a golden retriever called Marigold. She is a very good girl. 
 
 
-**Note:** Linus doesn’t yet have dialogue about Marigold and she doesn't have festival dialogue. By default, the game will add Marigold as a potential message board requester and Winter Star secret gifter; this can be disabled by installing [Custom NPC Exclusions](https://www.nexusmods.com/stardewvalley/mods/7089) by EscaMMC. As Marigold is a custom NPC, if you remove her from an existing save by removing DSV or changing Linus’s variant to `"off"` or `"vanilla"`, you will get a warning from SMAPI. This can be safely ignored. 
+**Note:** Linus doesn’t yet have dialogue about Marigold and she doesn't have festival dialogue. While not required, it is heavily recommended to install [Custom NPC Exclusions](https://www.nexusmods.com/stardewvalley/mods/7089) by EscaMMC in order to avoid potential errors with Marigold being added as a potential message board requester and Winter Star secret gifter. As Marigold is a custom NPC, if you remove her from an existing save by removing DSV or changing Linus’s variant to `"off"` or `"vanilla"`, you will get a warning from SMAPI. This can be safely ignored. 
 
 Linus’s modded variant makes edits to his heart events so that Marigold is present; if you use other mods that edit the same events, you can disable DSV’s edits for compatibility in Additional Options.
 
@@ -489,7 +489,7 @@ Marlon’s modded variant was created by Airyn.
 <details>
 <summary>Show options and preview</summary>
 
-The Diverse Stardew Valley version of Marnie is Latina, along with her nephew Shane; her niece Jas is Afro-Latina.
+The Diverse Stardew Valley version of Marnie is Ecuadorian, along with her nephew Shane; her niece Jas is Afro-Latina Ecuadorian.
 
 Marnie’s variant was created by hugbeam.
 
@@ -565,7 +565,7 @@ Pam’s variant was created by fellowclown.
 <details>
 <summary>Show options and preview</summary>
 
-Penny has multiple variants available: one is mixed-race Black and white with natural coily hair, while the others are white. Penny is a transgender woman in all of her Diverse Stardew Valley variants.
+Penny has multiple variants available: one is mixed-race Black and white with natural coily hair, while the others are white. Penny is a transgender woman in all of her Diverse Stardew Valley variants and players in a heterosexual relationship with her will adopt children unless [Pregnancy Role](https://www.nexusmods.com/stardewvalley/mods/5762) by kdau is installed.
 
 The mixed-race variant of Penny was created by lezbo.ivy. The two white variants of Penny were created originally by notsnufffie and edited for better representation by Airyn; she has options for either a larger or smaller chest.  
 
@@ -624,7 +624,7 @@ Choices: `"vanilla", "modded", "disable"`
 <details>
 <summary>Show options and preview</summary>
 
-Sam is mixed-race West Asian and white, like his brother Vincent; he has a lighter or a darker-skinned version to match his mother Jodi, who is Iranian. Sam is a transgender man in all of his Diverse Stardew Valley variants. He has options for a beard, stubble, facial piercings, a binder, and alternate eye colours in Additional Options.
+Sam is mixed-race West Asian and white, like his brother Vincent; he has a lighter or a darker-skinned version to match his mother Jodi, who is Iranian. Sam is a transgender man in all of his Diverse Stardew Valley variants and players in a heterosexual relationship with him will adopt children unless [Pregnancy Role](https://www.nexusmods.com/stardewvalley/mods/5762) by kdau is installed. He has options for a beard, stubble, facial piercings, a binder, and alternate eye colours in Additional Options.
 
 Both modded versions of Sam were created by Airyn.
 
@@ -680,7 +680,7 @@ The purple-haired variant of Sebastian was created by notsnufffie, while the bla
 <details>
 <summary>Show options and preview</summary>
 
-The Diverse Stardew Valley version of Shane is Latine, along with his aunt Marnie. Shane has options for different clothing styles available in Additional Options.
+The Diverse Stardew Valley version of Shane is Ecuadorian, along with his aunt Marnie. Shane has options for different clothing styles available in Additional Options.
 
 Shane’s variant was created by hugbeam.
 
@@ -796,16 +796,16 @@ Enables maternity outfits for your wife while she is pregnant. If set to "true",
 #### RandomFlowerQueen
 <details>
 <summary>Description, options and preview</summary>
-Chooses whether other villagers besides Haley can be the Flower Queen. If false, Haley will wear the Flower Queen’s crown every year.
+Chooses whether other villagers besides Haley can be the Flower Queen. If false, Haley will wear the Flower Queen’s crown every year. If ‘everyone’ is chosen, all eligible townspeople will wear flower crowns.
 
 <details>
 <summary><b>Click the to reveal the details about the Flower Queen selection:</b></summary>
-If true, Haley will be the Flower Queen in the first year, but one of the bachelors or bachelorettes will be randomly selected as Flower Queen from Year 2 onwards. Jas and Vincent also have a chance of being selected as Flower Queen from Year 4 onwards.
+If true, Haley will be the Flower Queen in the first year, but one of the bachelors or bachelorettes will be randomly selected as Flower Queen from Year 2 onwards. Jas and Vincent also have a chance of being selected as Flower Queen from Year 3 onwards.
 </details>
 
-The Random Flower Queen feature was inspired by the mod Random Flower Queen by candidus42 and included with permission.
+The Random Flower Queen feature was inspired by the mod [Random Flower Queen](https://www.nexusmods.com/stardewvalley/mods/5218) by candidus42 and included with permission. Please endorse their work!
 
-**Choices: `"true",  "false"`**
+**Choices: `"true",  "false", "everyone"`**
 
 | | |
 |:---:|:---:|
