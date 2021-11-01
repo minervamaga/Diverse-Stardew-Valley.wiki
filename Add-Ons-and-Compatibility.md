@@ -1014,7 +1014,7 @@ Authors: Rafseazz and the RSV Team
 <details>
 <summary>Show details</summary>
 
-**Ridgeside Village** adds a new location (the eponymous Ridgeside Village), 24 new NPCs, custom festivals, and much more. Two of these festivals are attended by Pelican Town's residents; Diverse Stardew Valley will automatically detect if Ridgeside Village is installed and give Stardew Valley's NPCs festival outfits to wear at Ridgeside Village's festivals. No configuration is needed. 
+**Ridgeside Village** adds a new location (the eponymous Ridgeside Village), 24 new NPCs, custom festivals, and much more. Two of these festivals are attended by Pelican Town's residents; Diverse Stardew Valley will automatically detect if Ridgeside Village is installed and give Stardew Valley's NPCs festival outfits to wear at Ridgeside Village's festivals and formalwear at Ridgeside's wedding event. No configuration is needed. 
 
 [Back to top](#table-of-contents)
 
@@ -1050,6 +1050,25 @@ This section describes mods that require you to download additional files to mak
 Here, we'll explain the changes made by each non-DSV mod, how the DSV compatibility patch adapts to fit, and which options to select in DSV, the parent mod, and the downloadable compat patch. Generally, any characters affected by a downloaded compatibility patch must be set to `"off"` in the main Diverse Stardew Valley’s **`config.json`** - if you encounter any issues, please check that your options are set correctly before submitting a bug report!
 
 The downloadable compatibility patches can be found on [DSV's ModDrop page](https://www.moddrop.com/stardew-valley/mods/580603-diverse-stardew-valley-dsv-seasonal), and more detailed instructions can be found below.
+
+***
+
+### [Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286) 
+Authors: Rafseazz and the RSV Team
+<details>
+<summary>Show details</summary>
+
+**Ridgeside Village** adds a new location (the eponymous Ridgeside Village), 24 new NPCs, custom festivals, and much more. Several of Ridgeside's new NPCs are related to Pelican Town residents: Lenny is Lewis's older sister, Bert is Caroline's cousin, and Trinnie is Caroline's niece. DSV's compatibility patch adds new portraits and sprites for these characters to match DSV's racial variants of Lewis and Caroline, along with either a black or green hair colour option for Trinnie.
+
+Choices in "DSV for Ridgeside Village":
+
+* **`LennyVariant: "modded", "off"`**
+* **`BertVariant: "modded", "off"`**
+* **`TrinnieVariant: "moddedblack", "moddedgreen", "off"`**
+
+[Back to top](#table-of-contents)
+
+</details>
 
 ***
 
@@ -1132,8 +1151,6 @@ After configuring Rival Events for Sam and Sebastian, you can configure **DSV fo
 * **`"SebExtras": "glasses", "piercings"`**
 
 **Note:** Match your configuration options to your Diverse Stardew Valley configuration options. To use multiple options, type the options you want separated by a comma - e.g. `"stubble, piercings"`. To use none, leave the space blank.
-
-We're working with brinthehufflepuff to incorporate compatibility directly into the main DSV mod.
 
 [Back to top](#table-of-contents)
 
