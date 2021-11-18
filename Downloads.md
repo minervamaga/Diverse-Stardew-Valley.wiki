@@ -167,8 +167,8 @@ These are files that add new wedding outfits or character variants which were no
 
 * Harvey
   - [notsnufffie and Acerbicon's Alternate Non-Sikh Harvey](https://www.dropbox.com/s/4lmjd6cwgecb7s3/%5BCP%5D%20%5BHarvey%5D%20Non-Sikh%20Harvey%20by%20Acerbicon.zip?dl=0)
-  - [Medinaquirin and Pinzol's No Moustache Harvey (With Glasses)](https://www.dropbox.com/s/l2kdhhatfyyl27o/%5BCP%5D%20%5BHarvey%5D%20No%20Moustache%20No%20Glasses%20Vanilla%20Harvey.zip?dl=0)
-  - [Medinaquirin and Pinzol's No Moustache Harvey (Without Glasses)](https://www.dropbox.com/s/lle7rgqd1g1vzy4/%5BCP%5D%20%5BHarvey%5D%20No%20Moustache%20Yes%20Glasses%20Vanilla%20Harvey.zip?dl=0)
+  - [Medinaquirin and Pinzol's No Moustache Harvey (With Glasses)](https://www.dropbox.com/s/lle7rgqd1g1vzy4/%5BCP%5D%20%5BHarvey%5D%20No%20Moustache%20Yes%20Glasses%20Vanilla%20Harvey.zip?dl=0)
+  - [Medinaquirin and Pinzol's No Moustache Harvey (Without Glasses)](https://www.dropbox.com/s/l2kdhhatfyyl27o/%5BCP%5D%20%5BHarvey%5D%20No%20Moustache%20No%20Glasses%20Vanilla%20Harvey.zip?dl=0)
 
 * Jas
   - [SarahSyna's Jas](https://www.dropbox.com/s/2czq6v7x2ytcmtl/%5BCP%5D%20%5BJas%5D%20Afro-Latine%20Jas%20by%20SarahSyna.zip?dl=0)
